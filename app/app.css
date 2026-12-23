@@ -1147,9 +1147,17 @@ legend { color: var(--acento-2); padding: 0 6px; font-weight: 700; }
 :root[data-claro="si"] button.chip:not(.on) { opacity: .55; }
 :root[data-claro="si"] .estrella.on { text-shadow: none; }
 
+/* ---------- Pie global ---------- */
+.pie-global { border-top: 1px solid var(--borde); background: color-mix(in srgb, var(--panel) 85%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); margin-top: 2rem; padding: 1.4rem 1.2rem; }
+.pie-global-interior { max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .9rem 1.4rem; }
+.pie-global-enlaces { display: flex; flex-wrap: wrap; gap: .5rem 1rem; }
+.pie-global-enlaces a { color: var(--texto-2); text-decoration: none; font-size: .86rem; font-weight: 500; padding: .35rem .7rem; border-radius: 9px; border: 1px solid var(--borde); background: var(--panel); transition: border-color .15s, color .15s, transform .15s; }
+.pie-global-enlaces a:hover { color: var(--acento); border-color: var(--acento); transform: translateY(-1px); }
+.pie-global-copy { font-size: .84rem; color: var(--tenue); }
+
 /* ---------- Imprimir (la chuleta de Mis frases) ---------- */
 @media print {
-  #cabecera, #lateral, .arriba, .parar-voz, .barra-tema, .migas, .voz, .estrella, .fondo, #velo { display: none !important; }
+  #cabecera, #lateral, .arriba, .parar-voz, .barra-tema, .migas, .voz, .estrella, .fondo, #velo, .pie-global { display: none !important; }
   body { background: #fff; color: #000; font-size: 12px; }
   .marco { display: block; }
   main { padding: 0; max-width: none; }

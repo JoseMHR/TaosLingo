@@ -72,72 +72,11 @@ python3 -m http.server 8642      # o: npm run servir
 
 > El micrófono y los avisos de racha dependen del navegador: funcionan en Chrome, Edge y Safari; Firefox no ofrece reconocimiento de voz.
 
-## Estructura
+---
 
-```
-├── index.html            la web (página única)
-├── sw.js · manifest      instalación y modo sin conexión
-├── sitemap.xml           mapa del sitio para buscadores (generado)
-├── app/                  interfaz y lógica (JavaScript sin frameworks)
-├── datos/                todo el contenido: catálogo, ruta, frases, vocabulario,
-│                         estructuras, diálogos, alfabetos y fichas
-├── _herramientas/        validadores y pruebas de navegador
-└── docs/                 guía de contenido y capturas
-```
+## 🌐 Web Oficial
+👉 **[https://josemhr.github.io/TaosLingo/](https://josemhr.github.io/TaosLingo/)**
 
-Sin build, sin bundler y sin dependencias: HTML, CSS y JavaScript que se leen tal cual.
+---
 
-## Decisiones de diseño
-
-| Decisión | Motivo |
-|---|---|
-| **El concepto es la unidad**, no la palabra ni el idioma | Los idiomas no casan 1:1; `aprox`, `alt` y `nota` absorben las diferencias. |
-| Forma principal **cortés y segura**, la informal como variante | Nunca queda mal con un desconocido o un cliente. |
-| Dos ejes: **importancia** (1-3) y **nivel MCER** (A1/A2) | «Imprescindible» y «básico» no significan lo mismo que A1 y A2. |
-| **Referencias** entre temas en vez de copias | Una idea existe una sola vez y se practica y cuenta una vez. |
-| Todo el contenido se carga al abrir | ~220 ms en un móvil lento simulado con 2.392 conceptos; `probar` avisa si pasa de 900 ms. |
-| Audio y micrófono con las APIs del navegador | Cero dependencias y cero ficheros de audio. |
-| **A1 y A2, de momento** | En B1 la gramática diverge mucho y los errores de IA son sutiles: antes hace falta revisión nativa. |
-
-La web da la base: reconocer, decir, pronunciar y recordar. Conversar a velocidad real exige practicar con personas, y leer japonés, coreano o chino exige aprender su escritura.
-
-## Calidad del contenido
-
-El contenido se ha creado con asistencia de IA y **pasado por una segunda revisión forma a forma** (romanización, naturalidad, notas culturales y equivalencias de sentido). Es una base muy cuidada, pero **todavía no la ha validado un panel de hablantes nativos**. Las dudas que quedan están marcadas en el propio texto como `Comprobar con un nativo` y se listan con:
-
-```bash
-grep -rn "Comprobar con un nativo" datos/
-```
-
-Si encuentras un error, el botón **⚠ Algo está mal aquí** de cada concepto te ayuda a anotarlo, y las correcciones son bienvenidas.
-
-## Desarrollo
-
-Necesitas **Node.js 22 o superior**. Las pruebas de navegador usan Google Chrome (define `CHROME` si no está en la ruta por defecto de macOS).
-
-```bash
-npm run revisar        # valida estructura y cobertura; regenera la lista de datos y sitemap.xml
-npm run auditar        # consistencia lingüística: géneros, kana, pinyin, puntuación
-npm run probar         # pruebas de navegador en escritorio y móvil (file://)
-npm run probar:todo    # además abre los 135 temas uno a uno
-```
-
-Antes de aceptar contenido nuevo, `revisar` debe terminar en `RESULTADO: OK`, `auditar` sin problemas y `probar` en `PRUEBAS: OK`.
-
-**Añadir contenido:** cada tema es un fichero en `datos/` y `revisar` lo publica. Las reglas (formas, romanización, registro, ejemplos y referencias entre temas) están en [`docs/GUIA-CONTENIDO.md`](docs/GUIA-CONTENIDO.md).
-
-
-## Siguientes pasos
-
-- Revisión por hablantes nativos, empezando por la romanización coreana y las dudas marcadas.
-- Exportar un tema a CSV para que lo revise alguien sin tocar código.
-- Un modo de práctica para ordenar las palabras de una frase.
-- Nivel B1, cuando A1 y A2 estén validados. Y portugués, una vez decidido cómo abarcar PT-PT y PT-BR.
-
-## Autoría
-
-Diseñado y creado por **José Manuel Heredia Reyes**, con asistencia de IA para generar y revisar parte del contenido.
-
-## Licencia
-
-Publicado bajo la [licencia MIT](LICENSE): puedes usarlo, copiarlo y adaptarlo manteniendo el aviso de autoría.
+*Creado y mantenido por [José Manuel Heredia (Taos)](https://github.com/JoseMHR).*
