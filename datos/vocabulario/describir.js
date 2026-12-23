@@ -1,0 +1,348 @@
+/* Vocabulario · Describir */
+LINGO.tema('describir', {
+  claves: {
+    es: 'Los adjetivos concuerdan con el sustantivo: el coche grande / la casa grande. Aquí van en masculino singular.',
+    en: 'Nunca cambian de forma: ni por género ni por plural. Delante del sustantivo o detrás del verbo, la misma palabra: a big car / the car is big.',
+    fr: 'Concuerdan como en español y suelen añadir -e en femenino, a veces con cambio de sonido: grand/grande, petit/petite. Aquí van en masculino.',
+    it: 'Concuerdan en género y número: piccolo/piccola/piccoli/piccole. Aquí van en masculino singular.',
+    de: 'Después de "sein" no cambian: das Auto ist schnell. Solo llevan terminación delante del sustantivo: das schnelle Auto.',
+    ja: 'Los adjetivos en -い conjugan como verbos: 大きいです en cortés, 大きくない en negativo. Otros, de tipo な (きれい, 簡単), llevan な delante del sustantivo.',
+    ko: 'Los adjetivos conjugan como verbos: aquí van en forma de diccionario (크다); en predicado cortés añaden -요: 커요, 좋아요.',
+    zh: 'Para describir se pone 很 (hěn) delante del adjetivo aunque no signifique "muy": 他很高 (tā hěn gāo), es alto. Sin 很 sonaría a comparación.'
+  },
+  rev: { es: 'repasado', en: 'repasado', fr: 'repasado', it: 'repasado', de: 'repasado', ja: 'repasado', ko: 'repasado', zh: 'repasado' },
+  items: [
+    {
+      id: 'grande', nivel: 1,
+      es: { t: 'grande', ej: 'Esta maleta es muy grande.', nota: 'Delante del sustantivo se acorta: un gran día.' },
+      en: { t: 'big', ej: 'This suitcase is really big.', alt: [{ t: 'large', nota: 'Más formal o de tamaño objetivo.' }] },
+      fr: { t: 'grand', ej: 'Ce sac est très grand.' },
+      it: { t: 'grande', ej: 'Questa valigia è molto grande.' },
+      de: { t: 'groß', ej: 'Der Koffer ist sehr groß.' },
+      ja: { t: '大きい', lec: 'おおきい', rom: 'ōkii', ej: 'このかばんは大きいです。', ejrom: 'kono kaban wa ōkii desu' },
+      ko: { t: '크다', rom: 'keuda', ej: '이 가방은 너무 커요.', ejrom: 'i gabangeun neomu keoyo' },
+      zh: { t: '大', rom: 'dà', ej: '这个包很大。', ejrom: 'zhège bāo hěn dà' }
+    },
+    {
+      id: 'pequeno', nivel: 1,
+      es: { t: 'pequeño', ej: 'Mi piso es pequeño.' },
+      en: { t: 'small', ej: 'My apartment is small.', alt: [{ t: 'little', nota: 'Más afectivo o de tamaño relativo.' }] },
+      fr: { t: 'petit', ej: 'Mon appartement est petit.' },
+      it: { t: 'piccolo', ej: 'Il mio appartamento è piccolo.' },
+      de: { t: 'klein', ej: 'Meine Wohnung ist klein.' },
+      ja: { t: '小さい', lec: 'ちいさい', rom: 'chiisai', ej: '私の部屋は小さいです。', ejrom: 'watashi no heya wa chiisai desu' },
+      ko: { t: '작다', rom: 'jakda', ej: '제 방은 작아요.', ejrom: 'je bangeun jagayo' },
+      zh: { t: '小', rom: 'xiǎo', ej: '我的房间很小。', ejrom: 'wǒ de fángjiān hěn xiǎo' }
+    },
+    {
+      id: 'bueno', nivel: 1,
+      es: { t: 'bueno', ej: 'Este vino es muy bueno.', nota: 'Delante de un sustantivo masculino se acorta: un buen día.' },
+      en: { t: 'good', ej: 'This wine is very good.' },
+      fr: { t: 'bon', ej: 'Ce vin est très bon.', nota: 'Femenino: bonne.' },
+      it: { t: 'buono', ej: 'Questo vino è molto buono.' },
+      de: { t: 'gut', ej: 'Dieser Wein ist sehr gut.' },
+      ja: { t: 'いい', rom: 'ii', ej: 'この辞書はとてもいいです。', ejrom: 'kono jisho wa totemo ii desu', nota: 'Irregular: el negativo es よくない (yoku nai), de よい, la forma más formal o escrita.' },
+      ko: { t: '좋다', rom: 'jota', ej: '이 사전은 아주 좋아요.', ejrom: 'i sajeoneun aju joayo' },
+      zh: { t: '好', rom: 'hǎo', ej: '这本词典很好。', ejrom: 'zhè běn cídiǎn hěn hǎo' }
+    },
+    {
+      id: 'malo', nivel: 1,
+      es: { t: 'malo', ej: 'Fumar es malo para la salud.', nota: 'Delante de un sustantivo masculino se acorta: un mal día.' },
+      en: { t: 'bad', ej: 'Smoking is bad for your health.' },
+      fr: { t: 'mauvais', ej: 'Fumer est mauvais pour la santé.', nota: 'Femenino: mauvaise.' },
+      it: { t: 'cattivo', ej: 'Questo caffè è proprio cattivo.', alt: [{ t: 'brutto', nota: 'Para tiempo, películas, noticias: che brutto film.' }] },
+      de: { t: 'schlecht', ej: 'Rauchen ist schlecht für die Gesundheit.', alt: [{ t: 'schlimm', nota: 'Más fuerte: grave, serio.' }] },
+      ja: { t: '悪い', lec: 'わるい', rom: 'warui', ej: 'たばこは体に悪いです。', ejrom: 'tabako wa karada ni warui desu' },
+      ko: { t: '나쁘다', rom: 'nappeuda', ej: '담배는 건강에 나빠요.', ejrom: 'dambaeneun geongange nappayo' },
+      zh: { t: '坏', rom: 'huài', ej: '他不是坏人。', ejrom: 'tā bú shì huàirén' }
+    },
+    {
+      id: 'caro', nivel: 1,
+      es: { t: 'caro', ej: 'Este hotel es muy caro.' },
+      en: { t: 'expensive', ej: 'This hotel is very expensive.' },
+      fr: { t: 'cher', ej: 'Cet hôtel est très cher.', nota: 'Femenino: chère.' },
+      it: { t: 'caro', ej: 'Questo albergo è molto caro.', nota: 'Ojo: también significa "querido", como en español literario.' },
+      de: { t: 'teuer', ej: 'Das Hotel ist sehr teuer.' },
+      ja: { t: '高い', lec: 'たかい', rom: 'takai', ej: 'このホテルは高いです。', ejrom: 'kono hoteru wa takai desu', nota: 'La misma palabra que "alto": el precio "está alto".' },
+      ko: { t: '비싸다', rom: 'bissada', lit: 'es caro', ej: '이 호텔은 너무 비싸요.', ejrom: 'i hotereun neomu bissayo' },
+      zh: { t: '贵', rom: 'guì', ej: '这家酒店很贵。', ejrom: 'zhè jiā jiǔdiàn hěn guì' }
+    },
+    {
+      id: 'barato', nivel: 1,
+      es: { t: 'barato', ej: 'El menú del día es barato.' },
+      en: { t: 'cheap', ej: 'The food here is cheap.' },
+      fr: { t: 'bon marché', ej: 'Ce restaurant est bon marché.', nota: 'Invariable: no cambia ni en femenino ni en plural.', alt: [{ t: 'pas cher', lit: 'no caro', nota: 'Muy habitual en la conversación.' }] },
+      it: { t: 'economico', ej: 'Questo ristorante è economico.', alt: [{ t: 'a buon mercato', lit: 'a buen mercado' }] },
+      de: { t: 'billig', ej: 'Das Essen hier ist billig.', alt: [{ t: 'günstig', nota: 'Suena más positivo: "a buen precio".' }] },
+      ja: { t: '安い', lec: 'やすい', rom: 'yasui', ej: 'ここの料理は安いです。', ejrom: 'koko no ryōri wa yasui desu' },
+      ko: { t: '싸다', rom: 'ssada', ej: '여기 음식은 싸요.', ejrom: 'yeogi eumsigeun ssayo' },
+      zh: { t: '便宜', rom: 'piányi', ej: '这里的菜很便宜。', ejrom: 'zhèlǐ de cài hěn piányi', nota: 'Ojo a la pronunciación: piányi, no biànyí (que es "conveniente").' }
+    },
+    {
+      id: 'alto', nivel: 1, sentido: 'de estatura, personas',
+      nota: 'Varios idiomas usan "grande/pequeño" para la estatura: francés y alemán (grand, groß) y coreano (키가 크다, "grande de estatura"). El japonés dice "alto de estatura" (背が高い).',
+      es: { t: 'alto', ej: 'Mi hermano es muy alto.' },
+      en: { t: 'tall', ej: 'My brother is very tall.' },
+      fr: { t: 'grand', ej: 'Mon frère est très grand.', nota: 'El francés no distingue: alto de persona = grand.' },
+      it: { t: 'alto', ej: 'Mio fratello è molto alto.' },
+      de: { t: 'groß', ej: 'Mein Bruder ist sehr groß.', nota: 'Como en francés: para personas se usa groß/klein.' },
+      ja: { t: '背が高い', lec: 'せがたかい', rom: 'se ga takai', lit: 'alto de estatura', ej: '兄は背がとても高いです。', ejrom: 'ani wa se ga totemo takai desu' },
+      ko: { t: '키가 크다', rom: 'kiga keuda', lit: 'grande de estatura', ej: '저희 형은 키가 아주 커요.', ejrom: 'jeohui hyeong-eun kiga aju keoyo', nota: '형 es el hermano mayor de un hombre; una mujer dice 오빠.' },
+      zh: { t: '高', rom: 'gāo', ej: '我哥哥很高。', ejrom: 'wǒ gēge hěn gāo' }
+    },
+    {
+      id: 'bajo', nivel: 1, sentido: 'de estatura, personas',
+      es: { t: 'bajo', ej: 'Mi abuelo es bastante bajo.' },
+      en: { t: 'short', ej: 'My grandfather is quite short.' },
+      fr: { t: 'petit', ej: 'Mon grand-père est assez petit.' },
+      it: { t: 'basso', ej: 'Mio nonno è piuttosto basso.' },
+      de: { t: 'klein', ej: 'Mein Opa ist ziemlich klein.' },
+      ja: { t: '背が低い', lec: 'せがひくい', rom: 'se ga hikui', lit: 'bajo de estatura', ej: '祖父は背が低いです。', ejrom: 'sofu wa se ga hikui desu' },
+      ko: { t: '키가 작다', rom: 'kiga jakda', lit: 'pequeño de estatura', ej: '할아버지는 키가 작아요.', ejrom: 'harabeojineun kiga jagayo' },
+      zh: { t: '矮', rom: 'ǎi', ej: '我爷爷有点矮。', ejrom: 'wǒ yéye yǒudiǎn ǎi', nota: 'Solo para personas y animales; para objetos bajos se usa 低 (dī).' }
+    },
+    {
+      id: 'rapido', nivel: 1,
+      es: { t: 'rápido', ej: 'El tren es muy rápido.' },
+      en: { t: 'fast', ej: 'The train is very fast.' },
+      fr: { t: 'rapide', ej: 'Le train est très rapide.' },
+      it: { t: 'veloce', ej: 'Il treno è molto veloce.', alt: [{ t: 'rapido', nota: 'Correcto, pero menos cotidiano.' }] },
+      de: { t: 'schnell', ej: 'Der Zug ist sehr schnell.' },
+      ja: { t: '速い', lec: 'はやい', rom: 'hayai', ej: '新幹線は速いです。', ejrom: 'shinkansen wa hayai desu', nota: 'Suena igual que 早い (temprano); el contexto y el kanji los distinguen.' },
+      ko: { t: '빠르다', rom: 'ppareuda', ej: '이 기차는 아주 빨라요.', ejrom: 'i gichaneun aju ppallayo' },
+      zh: { t: '快', rom: 'kuài', ej: '高铁很快。', ejrom: 'gāotiě hěn kuài' }
+    },
+    {
+      id: 'lento', nivel: 1,
+      es: { t: 'lento', ej: 'El autobús es muy lento.' },
+      en: { t: 'slow', ej: 'The bus is really slow.' },
+      fr: { t: 'lent', ej: 'Le bus est très lent.', nota: 'Femenino: lente.' },
+      it: { t: 'lento', ej: 'L\'autobus è molto lento.' },
+      de: { t: 'langsam', ej: 'Der Bus ist sehr langsam.' },
+      ja: { t: '遅い', lec: 'おそい', rom: 'osoi', ej: 'このバスは遅いです。', ejrom: 'kono basu wa osoi desu', nota: 'También significa "tarde" (llegar tarde).' },
+      ko: { t: '느리다', rom: 'neurida', ej: '이 버스는 너무 느려요.', ejrom: 'i beoseuneun neomu neuryeoyo' },
+      zh: { t: '慢', rom: 'màn', ej: '这路公交车很慢。', ejrom: 'zhè lù gōngjiāochē hěn màn' }
+    },
+    {
+      id: 'caliente', nivel: 1, sentido: 'de cosas: sopa caliente',
+      nota: 'Para el calor del ambiente o del clima varios idiomas usan otra palabra (japonés 暑い, coreano 덥다).',
+      es: { t: 'caliente', ej: 'Cuidado, el café está caliente.', nota: 'Una sola forma para masculino y femenino: el café caliente, la sopa caliente.' },
+      en: { t: 'hot', ej: 'Careful, the soup is hot.' },
+      fr: { t: 'chaud', ej: 'Attention, le café est chaud.', nota: 'Femenino: chaude.' },
+      it: { t: 'caldo', ej: 'Attenzione, il caffè è caldo.' },
+      de: { t: 'heiß', ej: 'Vorsicht, der Kaffee ist heiß.' },
+      ja: { t: '熱い', lec: 'あつい', rom: 'atsui', ej: '気をつけて、スープが熱いです。', ejrom: 'ki o tsukete, sūpu ga atsui desu', nota: 'Caliente al tacto. El calor del ambiente es 暑い, con el mismo sonido.' },
+      ko: { t: '뜨겁다', rom: 'tteugeopda', ej: '조심하세요, 국이 뜨거워요.', ejrom: 'josimhaseyo, gugi tteugeowoyo' },
+      zh: { t: '热', rom: 'rè', ej: '汤还是热的。', ejrom: 'tāng hái shì rè de' }
+    },
+    {
+      id: 'frio', nivel: 1, sentido: 'de cosas: agua fría',
+      es: { t: 'frío', ej: 'El agua está muy fría.' },
+      en: { t: 'cold', ej: 'This water is very cold.' },
+      fr: { t: 'froid', ej: 'Le jus est bien froid.', nota: 'Femenino: froide.' },
+      it: { t: 'freddo', ej: 'Il succo è molto freddo.' },
+      de: { t: 'kalt', ej: 'Das Wasser ist sehr kalt.' },
+      ja: { t: '冷たい', lec: 'つめたい', rom: 'tsumetai', ej: '水がとても冷たいです。', ejrom: 'mizu ga totemo tsumetai desu', nota: 'Frío al tacto. El frío del ambiente es 寒い (samui).' },
+      ko: { t: '차갑다', rom: 'chagapda', ej: '물이 아주 차가워요.', ejrom: 'muri aju chagawoyo', nota: 'Frío al tacto. El frío que se siente o del clima es 춥다 (chupda).' },
+      zh: { t: '冷', rom: 'lěng', ej: '这水太冷了。', ejrom: 'zhè shuǐ tài lěng le', alt: [{ t: '凉', rom: 'liáng', nota: 'frío o fresco al tacto: 水很凉' }] }
+    },
+    {
+      id: 'cerca', nivel: 1,
+      es: { t: 'cerca', ej: 'La estación está muy cerca.', nota: 'Con "de": cerca de la estación.' },
+      en: { t: 'near', ej: 'The station is near here.', alt: [{ t: 'close', nota: 'Igual de habitual: it\'s close.' }] },
+      fr: { t: 'près', ej: 'La gare est près d\'ici.', nota: 'Con "de": près de la gare.', alt: [{ t: 'proche', nota: 'Como adjetivo: la station est proche.' }] },
+      it: { t: 'vicino', ej: 'La stazione è qui vicino.' },
+      de: { t: 'nah', ej: 'Der Bahnhof ist ganz nah.', alt: [{ t: 'in der Nähe', lit: 'en la cercanía', nota: 'Muy habitual: es ist in der Nähe.' }] },
+      ja: { t: '近い', lec: 'ちかい', rom: 'chikai', ej: '駅はとても近いです。', ejrom: 'eki wa totemo chikai desu' },
+      ko: { t: '가깝다', rom: 'gakkapda', ej: '역이 아주 가까워요.', ejrom: 'yeogi aju gakkawoyo' },
+      zh: { t: '近', rom: 'jìn', ej: '车站很近。', ejrom: 'chēzhàn hěn jìn' }
+    },
+    {
+      id: 'lejos', nivel: 1,
+      es: { t: 'lejos', ej: 'El aeropuerto está lejos.' },
+      en: { t: 'far', ej: 'The airport is far from here.' },
+      fr: { t: 'loin', ej: 'L\'aéroport est loin d\'ici.' },
+      it: { t: 'lontano', ej: 'L\'aeroporto è lontano.' },
+      de: { t: 'weit', ej: 'Der Flughafen ist weit weg.' },
+      ja: { t: '遠い', lec: 'とおい', rom: 'tōi', ej: '空港は遠いです。', ejrom: 'kūkō wa tōi desu' },
+      ko: { t: '멀다', rom: 'meolda', ej: '공항은 멀어요.', ejrom: 'gonghangeun meoreoyo' },
+      zh: { t: '远', rom: 'yuǎn', ej: '机场很远。', ejrom: 'jīchǎng hěn yuǎn' }
+    },
+    {
+      id: 'nuevo', nivel: 2,
+      es: 'nuevo',
+      en: 'new',
+      fr: { t: 'nouveau', nota: 'Irregular: femenino nouvelle; delante de vocal masculina, nouvel.' },
+      it: 'nuovo',
+      de: 'neu',
+      ja: { t: '新しい', lec: 'あたらしい', rom: 'atarashii' },
+      ko: { t: '새롭다', rom: 'saeropda', nota: 'Delante de sustantivo lo habitual es 새 (sae): 새 차 (coche nuevo). 새롭다 suena a "novedoso".' },
+      zh: { t: '新', rom: 'xīn' }
+    },
+    {
+      id: 'viejo', nivel: 2, sentido: 'de cosas: un coche viejo',
+      es: 'viejo',
+      en: 'old',
+      fr: { t: 'vieux', nota: 'Irregular: femenino vieille; delante de vocal masculina, vieil.', alt: [{ t: 'ancien', nota: 'Más fino o para cosas con historia.' }] },
+      it: 'vecchio',
+      de: 'alt',
+      ja: { t: '古い', lec: 'ふるい', rom: 'furui', nota: 'Solo para cosas; una persona mayor es 年配 (nenpai) o お年寄り (otoshiyori).' },
+      ko: { t: '오래되다', rom: 'oraedoeda', lit: 'lleva mucho tiempo', nota: 'Para cosas desgastadas también 낡다 (nakda).' },
+      zh: { t: '旧', rom: 'jiù', nota: 'Para cosas. Una persona mayor es 老 (lǎo).' }
+    },
+    {
+      id: 'facil', nivel: 2,
+      es: { t: 'fácil', nota: 'Una sola forma: el examen fácil, la pregunta fácil.' },
+      en: 'easy',
+      fr: 'facile',
+      it: 'facile',
+      de: { t: 'einfach', lit: 'simple', alt: [{ t: 'leicht', lit: 'ligero' }] },
+      ja: { t: '簡単', lec: 'かんたん', rom: 'kantan', nota: 'Adjetivo de tipo な: 簡単な問題 (kantan na mondai), un problema fácil.', alt: [{ t: '易しい', lec: 'やさしい', rom: 'yasashii', nota: 'Fácil de entender; suena igual que 優しい (amable), pero con otro kanji.' }] },
+      ko: { t: '쉽다', rom: 'swipda' },
+      zh: { t: '容易', rom: 'róngyì' }
+    },
+    {
+      id: 'dificil', nivel: 2,
+      es: { t: 'difícil', nota: 'Una sola forma para ambos géneros.' },
+      en: { t: 'difficult', alt: [{ t: 'hard', nota: 'Más cotidiano: it\'s hard.' }] },
+      fr: 'difficile',
+      it: 'difficile',
+      de: { t: 'schwierig', alt: [{ t: 'schwer', lit: 'pesado', nota: 'Muy habitual en la conversación.' }] },
+      ja: { t: '難しい', lec: 'むずかしい', rom: 'muzukashii' },
+      ko: { t: '어렵다', rom: 'eoryeopda' },
+      zh: { t: '难', rom: 'nán' }
+    },
+    {
+      id: 'largo', nivel: 2, sentido: 'de longitud',
+      es: 'largo',
+      en: 'long',
+      fr: { t: 'long', nota: 'Femenino irregular: longue.' },
+      it: 'lungo',
+      de: 'lang',
+      ja: { t: '長い', lec: 'ながい', rom: 'nagai' },
+      ko: { t: '길다', rom: 'gilda' },
+      zh: { t: '长', rom: 'cháng' }
+    },
+    {
+      id: 'corto', nivel: 2, sentido: 'de longitud',
+      es: 'corto',
+      en: { t: 'short', nota: 'La misma palabra que para persona baja: el inglés no distingue.' },
+      fr: { t: 'court', nota: 'Femenino: courte.' },
+      it: 'corto',
+      de: 'kurz',
+      ja: { t: '短い', lec: 'みじかい', rom: 'mijikai' },
+      ko: { t: '짧다', rom: 'jjalda' },
+      zh: { t: '短', rom: 'duǎn' }
+    },
+    {
+      id: 'bonito', nivel: 2,
+      es: 'bonito',
+      en: { t: 'pretty', alt: [{ t: 'beautiful', nota: 'Más fuerte: precioso.' }] },
+      fr: { t: 'beau', nota: 'Irregular: femenino belle; delante de vocal masculina, bel.', alt: [{ t: 'joli', nota: 'Más cotidiano y regular: jolie en femenino.' }] },
+      it: { t: 'bello', nota: 'Delante del sustantivo cambia como el artículo: un bel libro, una bella casa.' },
+      de: 'schön',
+      ja: { t: 'きれい', lec: 'きれい', rom: 'kirei', nota: 'Adjetivo de tipo な aunque no lo parezca: きれいな花. También significa "limpio".', alt: [{ t: '美しい', lec: 'うつくしい', rom: 'utsukushii', nota: 'Más fuerte: bello, hermoso.' }] },
+      ko: { t: '예쁘다', rom: 'yeppeuda', alt: [{ t: '아름답다', rom: 'areumdapda', nota: 'Más fuerte: bello, hermoso.' }] },
+      zh: { t: '漂亮', rom: 'piàoliang' }
+    },
+    {
+      id: 'feo', nivel: 2,
+      es: 'feo',
+      en: 'ugly',
+      fr: { t: 'laid', alt: [{ t: 'moche', reg: 'informal', nota: 'Muy usado en la conversación.' }] },
+      it: 'brutto',
+      de: 'hässlich',
+      ja: { t: '醜い', lec: 'みにくい', rom: 'minikui', nota: 'Fuerte y algo literario; al hablar se suaviza o se reformula.', alt: [{ t: 'かっこ悪い', lec: 'かっこわるい', rom: 'kakko warui', nota: 'que queda mal, poco estético' }] },
+      ko: { t: '못생기다', rom: 'motsaenggida', lit: 'haber nacido mal de forma', nota: 'Sobre todo de personas y su aspecto; también se oye para cosas: 못생긴 과일 (fruta fea).' },
+      zh: { t: '难看', rom: 'nánkàn', lit: 'difícil de mirar' }
+    },
+    {
+      id: 'limpio', nivel: 2,
+      es: 'limpio',
+      en: 'clean',
+      fr: { t: 'propre', nota: 'Ojo: antes del sustantivo significa "propio": mes propres mains, mis propias manos.' },
+      it: 'pulito',
+      de: 'sauber',
+      ja: { t: 'きれい', lec: 'きれい', rom: 'kirei', nota: 'El mismo que "bonito": el japonés no distingue limpio de bonito.', alt: [{ t: '清潔', lec: 'せいけつ', rom: 'seiketsu', nota: 'Higiénico, impecable; más formal.' }] },
+      ko: { t: '깨끗하다', rom: 'kkaekkeutada' },
+      zh: { t: '干净', rom: 'gānjìng' }
+    },
+    {
+      id: 'sucio', nivel: 2,
+      es: 'sucio',
+      en: 'dirty',
+      fr: 'sale',
+      it: 'sporco',
+      de: 'schmutzig',
+      ja: { t: '汚い', lec: 'きたない', rom: 'kitanai', nota: 'También significa "grosero" o "tramposo" según el contexto.' },
+      ko: { t: '더럽다', rom: 'deoreopda' },
+      zh: { t: '脏', rom: 'zāng' }
+    },
+    {
+      id: 'lleno', nivel: 2,
+      es: 'lleno',
+      en: 'full',
+      fr: 'plein',
+      it: 'pieno',
+      de: 'voll',
+      ja: { t: 'いっぱい', rom: 'ippai', nota: 'No es adjetivo: se usa tal cual con です: いっぱいです, está lleno.', alt: [{ t: '満杯', lec: 'まんぱい', rom: 'manpai', nota: 'Lleno hasta arriba: recipientes, aparcamientos, cubos de basura.' }] },
+      ko: { t: '가득하다', rom: 'gadeukada', alt: [{ t: '꽉 차다', rom: 'kkwak chada', lit: 'estar lleno a tope' }] },
+      zh: { t: '满', rom: 'mǎn' }
+    },
+    {
+      id: 'vacio', nivel: 2,
+      es: 'vacío',
+      en: 'empty',
+      fr: { t: 'vide', nota: 'Una sola forma para masculino y femenino.' },
+      it: 'vuoto',
+      de: 'leer',
+      ja: { t: '空っぽ', lec: 'からっぽ', rom: 'karappo', nota: 'No es adjetivo: 空っぽです, está vacío.' },
+      ko: { t: '비어 있다', rom: 'bieo itda', lit: 'estar vacío', nota: 'Como verbo/adjetivo de estado; en predicado cortés: 비어 있어요.' },
+      zh: { t: '空', rom: 'kōng' }
+    },
+    {
+      id: 'claro-color', nivel: 3, sentido: 'de color o de luz',
+      es: 'claro',
+      en: 'light',
+      fr: { t: 'clair', nota: 'Femenino: claire.' },
+      it: 'chiaro',
+      de: 'hell',
+      ja: { t: '明るい', lec: 'あかるい', rom: 'akarui', nota: 'Luminoso; también de carácter alegre.' },
+      ko: { t: '밝다', rom: 'bakda' },
+      zh: { t: '亮', rom: 'liàng', nota: 'De luz o ambiente. Para un color claro se usa 浅 (qiǎn): 浅蓝色, azul claro.' }
+    },
+    {
+      id: 'oscuro', nivel: 3, sentido: 'de color o de luz',
+      es: 'oscuro',
+      en: 'dark',
+      fr: { t: 'foncé', nota: 'Para colores. Un cuarto oscuro o la noche: sombre.' },
+      it: 'scuro',
+      de: 'dunkel',
+      ja: { t: '暗い', lec: 'くらい', rom: 'kurai', nota: 'También de ánimo sombrío.' },
+      ko: { t: '어둡다', rom: 'eodupda' },
+      zh: { t: '暗', rom: 'àn', nota: 'De luz o ambiente. Para un color oscuro se usa 深 (shēn): 深蓝色, azul oscuro.' }
+    },
+    {
+      id: 'fuerte', nivel: 2,
+      es: { t: 'fuerte', nota: 'Una sola forma: el hombre fuerte, la mujer fuerte.' },
+      en: 'strong',
+      fr: { t: 'fort', nota: 'Femenino: forte. También "fuerte" de café o especias.' },
+      it: 'forte',
+      de: 'stark',
+      ja: { t: '強い', lec: 'つよい', rom: 'tsuyoi' },
+      ko: { t: '강하다', rom: 'ganghada' },
+      zh: { t: '强', rom: 'qiáng' }
+    },
+    {
+      id: 'debil', nivel: 2,
+      es: { t: 'débil', nota: 'Una sola forma para ambos géneros.' },
+      en: 'weak',
+      fr: 'faible',
+      it: 'debole',
+      de: 'schwach',
+      ja: { t: '弱い', lec: 'よわい', rom: 'yowai' },
+      ko: { t: '약하다', rom: 'yakada' },
+      zh: { t: '弱', rom: 'ruò' }
+    }
+  ]
+});

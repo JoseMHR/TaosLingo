@@ -1,0 +1,345 @@
+/* Vocabulario · Tiendas y dinero */
+LINGO.tema('tiendas-dinero', {
+  claves: {
+    ja: 'Los números grandes se leen por diezmiles: 1万 (ichiman) es 10.000 y 10万 (jūman), 100.000. Y el yen no tiene céntimos: 100円 es ya muy poco. Muchas tiendas se forman con 屋 (-ya): 本屋, librería; 肉屋, carnicería; en compuestos más comerciales aparece 店 (-ten), tienda.',
+    ko: 'Los precios suenan altísimos: 1.000 won son menos de 1 € (aprox., comprueba el cambio). También se cuenta por diezmiles: 만 (man) = 10.000. 가게 es "tienda"; muchas tiendas concretas usan -집 o -점: 빵집, panadería; 서점, librería.',
+    zh: 'Se cuenta por diezmiles: 一万 (yí wàn) = 10.000. Y el descuento se dice al revés que en España: 八折 (bā zhé) es pagar el 80 %. Los tipos de tienda suelen acabar en 店 (diàn), "tienda": 书店, librería; 面包店, panadería.'
+  },
+  rev: { es: 'repasado', en: 'repasado', fr: 'repasado', it: 'repasado', de: 'repasado', ja: 'repasado', ko: 'repasado', zh: 'repasado' },
+  items: [
+    {
+      id: 'dinero', nivel: 1,
+      es: { t: 'el dinero', gen: 'm', ej: 'El dinero no lo es todo.' },
+      en: { t: 'money', ej: 'Money isn\'t everything.' },
+      fr: { t: 'l\'argent', gen: 'm', ej: 'L\'argent ne fait pas le bonheur.' },
+      it: { t: 'il denaro', gen: 'm', ej: 'Il denaro non è tutto.', alt: [{ t: 'i soldi', gen: 'm', nota: 'lo habitual en la calle, en plural' }] },
+      de: { t: 'das Geld', gen: 'n', pl: 'die Gelder', ej: 'Geld ist nicht alles.', nota: 'El plural existe pero es raro: casi siempre va en singular.' },
+      ja: { t: 'お金', lec: 'おかね', rom: 'okane', ej: 'お金が足りません。', ejrom: 'okane ga tarimasen', nota: 'Casi siempre con el prefijo cortés お; a secas, 金 (kane), suena rudo.' },
+      ko: { t: '돈', rom: 'don', ej: '돈이 없어요.', ejrom: 'doni eopseoyo' },
+      zh: { t: '钱', rom: 'qián', ej: '我没有钱了。', ejrom: 'wǒ méiyǒu qián le' }
+    },
+    {
+      id: 'precio', nivel: 1,
+      es: { t: 'el precio', gen: 'm', ej: 'El precio es demasiado alto.' },
+      en: { t: 'price', ej: 'The price is too high.' },
+      fr: { t: 'le prix', gen: 'm', ej: 'Le prix est trop élevé.', nota: 'Invariable en plural: les prix.' },
+      it: { t: 'il prezzo', gen: 'm', ej: 'Il prezzo è troppo alto.' },
+      de: { t: 'der Preis', gen: 'm', pl: 'die Preise', ej: 'Der Preis ist zu hoch.' },
+      ja: { t: '値段', lec: 'ねだん', rom: 'nedan', ej: '値段が高いです。', ejrom: 'nedan ga takai desu' },
+      ko: { t: '가격', rom: 'gagyeok', ej: '가격이 너무 비싸요.', ejrom: 'gagyeogi neomu bissayo', alt: [{ t: '값', rom: 'gap' }] },
+      zh: { t: '价格', rom: 'jiàgé', ej: '这个价格太高了。', ejrom: 'zhège jiàgé tài gāo le', alt: [{ t: '价钱', rom: 'jiàqian', nota: 'más hablado' }] }
+    },
+    {
+      id: 'tarjeta', nivel: 1, sentido: 'de pago',
+      es: { t: 'la tarjeta', gen: 'f', ej: '¿Puedo pagar con tarjeta?' },
+      en: { t: 'card', ej: 'Can I pay by card?' },
+      fr: { t: 'la carte', gen: 'f', ej: 'Je peux payer par carte ?', alt: [{ t: 'la carte bancaire', gen: 'f', nota: 'para distinguirla de otras cartas' }] },
+      it: { t: 'la carta', gen: 'f', ej: 'Posso pagare con la carta?', alt: [{ t: 'la carta di credito', gen: 'f', nota: 'la de crédito' }] },
+      de: { t: 'die Karte', gen: 'f', pl: 'die Karten', ej: 'Kann ich mit Karte zahlen?', nota: 'Ojo: en Alemania algunas tiendas pequeñas y bares todavía solo aceptan efectivo.' },
+      ja: { t: 'カード', rom: 'kādo', ej: 'カードで払えますか。', ejrom: 'kādo de haraemasu ka', alt: [{ t: 'クレジットカード', rom: 'kurejitto kādo', nota: 'la de crédito' }] },
+      ko: { t: '카드', rom: 'kadeu', ej: '카드로 계산할 수 있어요?', ejrom: 'kadeuro gyesanhal su isseoyo' },
+      zh: { t: '卡', rom: 'kǎ', ej: '可以刷卡吗？', ejrom: 'kěyǐ shuā kǎ ma', alt: [{ t: '银行卡', rom: 'yínhángkǎ', nota: 'la bancaria' }] }
+    },
+    {
+      id: 'efectivo', nivel: 1,
+      es: { t: 'el efectivo', gen: 'm', ej: 'Pago en efectivo.' },
+      en: { t: 'cash', ej: 'I\'ll pay in cash.' },
+      fr: { t: 'le liquide', gen: 'm', ej: 'Je paie en liquide.', alt: [{ t: 'les espèces', gen: 'f', nota: 'solo en plural' }] },
+      it: { t: 'i contanti', gen: 'm', ej: 'Pago in contanti.', nota: 'Se usa casi siempre en plural.', alt: [{ t: 'il contante', gen: 'm', nota: 'en singular, más técnico' }] },
+      de: { t: 'das Bargeld', gen: 'n', ej: 'Ich habe kein Bargeld dabei.', nota: 'Sustantivo de masa: sin plural en uso común.', alt: [{ t: 'bar', nota: 'en la frase "bar zahlen", pagar en efectivo' }] },
+      ja: { t: '現金', lec: 'げんきん', rom: 'genkin', ej: '現金で払います。', ejrom: 'genkin de haraimasu' },
+      ko: { t: '현금', rom: 'hyeongeum', ej: '현금으로 낼게요.', ejrom: 'hyeongeumeuro naelgeyo' },
+      zh: { t: '现金', rom: 'xiànjīn', ej: '我用现金付。', ejrom: 'wǒ yòng xiànjīn fù', nota: 'En China se paga casi todo con el móvil; el efectivo es cada vez más raro.' }
+    },
+    {
+      id: 'cambio', nivel: 1, sentido: 'el dinero que te devuelven',
+      es: { t: 'el cambio', gen: 'm', ej: 'Quédese con el cambio.', alt: [{ t: 'la vuelta', gen: 'f' }] },
+      en: { t: 'change', ej: 'Keep the change.' },
+      fr: { t: 'la monnaie', gen: 'f', ej: 'Gardez la monnaie.' },
+      it: { t: 'il resto', gen: 'm', ej: 'Tenga il resto.' },
+      de: { t: 'das Wechselgeld', gen: 'n', ej: 'Hier ist Ihr Wechselgeld.', nota: 'Sustantivo de masa: sin plural en uso común.', alt: [{ t: 'das Rückgeld', gen: 'n' }] },
+      ja: { t: 'お釣り', lec: 'おつり', rom: 'otsuri', ej: 'お釣りはいりません。', ejrom: 'otsuri wa irimasen' },
+      ko: { t: '거스름돈', rom: 'geoseureumdon', ej: '거스름돈은 괜찮아요.', ejrom: 'geoseureumdoneun gwaenchanayo', alt: [{ t: '잔돈', rom: 'jandon', nota: 'el dinero suelto' }] },
+      zh: { t: '找零', rom: 'zhǎolíng', lit: 'devolver lo suelto', ej: '不用找零了。', ejrom: 'búyòng zhǎolíng le' }
+    },
+    {
+      id: 'cuenta', nivel: 1, sentido: 'la del restaurante',
+      es: { t: 'la cuenta', gen: 'f', ej: 'La cuenta, por favor.' },
+      en: { t: 'check', ej: 'Can we get the check, please?', alt: [{ t: 'bill', zona: 'Reino Unido' }] },
+      fr: { t: 'l\'addition', gen: 'f', ej: 'L\'addition, s\'il vous plaît.' },
+      it: { t: 'il conto', gen: 'm', ej: 'Il conto, per favore.' },
+      de: { t: 'die Rechnung', gen: 'f', pl: 'die Rechnungen', ej: 'Die Rechnung, bitte.', nota: 'En Alemania y Austria es normal pagar por separado: «Getrennt, bitte».' },
+      ja: { t: 'お会計', lec: 'おかいけい', rom: 'okaikei', ej: 'お会計お願いします。', ejrom: 'okaikei onegaishimasu', alt: [{ t: 'お勘定', lec: 'おかんじょう', rom: 'okanjō' }] },
+      ko: { t: '계산서', rom: 'gyesanseo', ej: '계산서 주세요.', ejrom: 'gyesanseo juseyo', nota: 'En Corea se paga casi siempre en la caja de la entrada, no en la mesa.' },
+      zh: { t: '账单', rom: 'zhàngdān', ej: '服务员，请给我账单。', ejrom: 'fúwùyuán, qǐng gěi wǒ zhàngdān', nota: 'Para pedirla se dice 买单 (mǎidān), literalmente "comprar la lista".' }
+    },
+    {
+      id: 'recibo', nivel: 2,
+      es: { t: 'el recibo', gen: 'm', alt: [{ t: 'el ticket', gen: 'm', nota: 'el de la compra' }] },
+      en: 'receipt',
+      fr: { t: 'le reçu', gen: 'm', alt: [{ t: 'le ticket de caisse', gen: 'm', nota: 'el de la compra' }] },
+      it: { t: 'lo scontrino', gen: 'm', alt: [{ t: 'la ricevuta', gen: 'f', nota: 'más formal' }] },
+      de: { t: 'die Quittung', gen: 'f', pl: 'die Quittungen', alt: [{ t: 'der Kassenbon', gen: 'm', pl: 'die Kassenbons', nota: 'el ticket de caja' }] },
+      ja: { t: 'レシート', rom: 'reshīto', alt: [{ t: '領収書', lec: 'りょうしゅうしょ', rom: 'ryōshūsho', nota: 'el recibo formal que piden las empresas' }] },
+      ko: { t: '영수증', rom: 'yeongsujeung' },
+      zh: { t: '收据', rom: 'shōujù', alt: [{ t: '小票', rom: 'xiǎopiào', nota: 'el ticket de la compra' }] }
+    },
+    {
+      id: 'oferta', nivel: 2, sentido: 'precio especial',
+      es: { t: 'la oferta', gen: 'f' },
+      en: { t: 'sale', nota: 'También es "las rebajas"; una oferta concreta es a deal.', alt: [{ t: 'deal' }] },
+      fr: { t: 'la promotion', gen: 'f', alt: [{ t: 'les soldes', gen: 'm', nota: 'las rebajas, en plural' }] },
+      it: { t: 'l\'offerta', gen: 'f', alt: [{ t: 'i saldi', gen: 'm', nota: 'las rebajas, en plural' }] },
+      de: { t: 'das Angebot', gen: 'n', pl: 'die Angebote' },
+      ja: { t: 'セール', rom: 'sēru', alt: [{ t: '特価', lec: 'とっか', rom: 'tokka', nota: 'precio especial, en carteles' }] },
+      ko: { t: '세일', rom: 'seil', alt: [{ t: '할인', rom: 'harin', nota: 'vale para oferta y descuento' }] },
+      zh: { t: '特价', rom: 'tèjià', lit: 'precio especial', alt: [{ t: '促销', rom: 'cùxiāo', nota: 'la promoción' }] }
+    },
+    {
+      id: 'descuento', nivel: 2,
+      es: { t: 'el descuento', gen: 'm' },
+      en: 'discount',
+      fr: { t: 'la réduction', gen: 'f', alt: [{ t: 'le rabais', gen: 'm' }] },
+      it: { t: 'lo sconto', gen: 'm' },
+      de: { t: 'der Rabatt', gen: 'm', pl: 'die Rabatte' },
+      ja: { t: '割引', lec: 'わりびき', rom: 'waribiki', nota: 'Se cuenta en décimas: 2割引 (niwaribiki) es un 20 % menos (割 = 10 %). Hoy también es muy común ver 20%オフ (nijuppāsento ofu).' },
+      ko: { t: '할인', rom: 'harin' },
+      zh: { t: '折扣', rom: 'zhékòu', nota: 'Al revés que en España: 八折 (bā zhé) es pagar el 80 %, es decir, un 20 % de descuento.' }
+    },
+    {
+      id: 'gratis', nivel: 1, tipo: 'palabra', nota: 'Palabra invariable en español e italiano; en otras lenguas es adjetivo o sustantivo.',
+      es: { t: 'gratis', ej: 'El museo es gratis.' },
+      en: { t: 'free', ej: 'The museum is free.' },
+      fr: { t: 'gratuit', gen: 'm', ej: 'Le musée est gratuit.', nota: 'Adjetivo: gratuite en femenino. "Es gratis" = c\'est gratuit.' },
+      it: { t: 'gratis', ej: 'Il museo è gratis.', nota: 'Invariable; también gratuito/a como adjetivo.' },
+      de: { t: 'kostenlos', ej: 'Der Eintritt ist kostenlos.', alt: [{ t: 'gratis', nota: 'también se usa tal cual' }] },
+      ja: { t: '無料', lec: 'むりょう', rom: 'muryō', lit: 'sin coste', ej: '入場は無料です。', ejrom: 'nyūjō wa muryō desu', nota: 'Es un sustantivo-adjetivo: 無料です (muryō desu), "es gratis". Su contrario, 有料 (yūryō), "de pago".' },
+      ko: { t: '무료', rom: 'muryo', ej: '입장은 무료예요.', ejrom: 'ipjangeun muryoyeyo', nota: '무료예요 (muryo-yeyo), "es gratis". Su contrario: 유료 (yuryo), de pago.' },
+      zh: { t: '免费', rom: 'miǎnfèi', lit: 'evitar coste', ej: '这个博物馆免费。', ejrom: 'zhège bówùguǎn miǎnfèi' }
+    },
+    {
+      id: 'moneda', nivel: 2, sentido: 'la pieza de metal',
+      es: { t: 'la moneda', gen: 'f' },
+      en: 'coin',
+      fr: { t: 'la pièce', gen: 'f', alt: [{ t: 'la monnaie', gen: 'f', nota: 'las monedas en general, como conjunto' }] },
+      it: { t: 'la moneta', gen: 'f' },
+      de: { t: 'die Münze', gen: 'f', pl: 'die Münzen' },
+      ja: { t: '硬貨', lec: 'こうか', rom: 'kōka' },
+      ko: { t: '동전', rom: 'dongjeon' },
+      zh: { t: '硬币', rom: 'yìngbì', lit: 'duro moneda' }
+    },
+    {
+      id: 'euro', nivel: 2,
+      es: { t: 'el euro', gen: 'm' },
+      en: 'euro',
+      fr: { t: 'l\'euro', gen: 'm' },
+      it: { t: 'l\'euro', gen: 'm', nota: 'Invariable en plural: due euro.' },
+      de: { t: 'der Euro', gen: 'm', pl: 'die Euros', nota: 'En plural contado se oye también sin -s: zwei Euro.' },
+      ja: { t: 'ユーロ', rom: 'yūro' },
+      ko: { t: '유로', rom: 'yuro' },
+      zh: { t: '欧元', rom: 'ōuyuán', lit: 'Europa moneda' }
+    },
+    {
+      id: 'dolar', nivel: 2,
+      es: { t: 'el dólar', gen: 'm' },
+      en: 'dollar',
+      fr: { t: 'le dollar', gen: 'm' },
+      it: { t: 'il dollaro', gen: 'm' },
+      de: { t: 'der Dollar', gen: 'm', pl: 'die Dollars' },
+      ja: { t: 'ドル', rom: 'doru' },
+      ko: { t: '달러', rom: 'dalleo' },
+      zh: { t: '美元', rom: 'měiyuán', lit: 'América moneda', alt: [{ t: '美金', rom: 'měijīn', nota: 'más hablado' }] }
+    },
+    {
+      id: 'yen', nivel: 2,
+      es: { t: 'el yen', gen: 'm' },
+      en: 'yen',
+      fr: { t: 'le yen', gen: 'm' },
+      it: { t: 'lo yen', gen: 'm', nota: 'Invariable en plural.' },
+      de: { t: 'der Yen', gen: 'm', pl: 'die Yen' },
+      ja: { t: '円', lec: 'えん', rom: 'en', nota: 'La moneda de Japón, sin céntimos: los precios acaban en cero y 100円 ≈ menos de 1 € (aprox., comprueba el cambio).' },
+      ko: { t: '엔', rom: 'en', alt: [{ t: '일본 엔', rom: 'ilbon en', nota: 'para dejar claro que es la japonesa' }] },
+      zh: { t: '日元', rom: 'rìyuán', lit: 'Japón moneda', nota: '円 (yen) y 元 (yuan) son en origen la misma palabra, 圓, «moneda redonda»; en chino 元 la sustituye por sonar igual.' }
+    },
+    {
+      id: 'won', nivel: 2,
+      es: { t: 'el won', gen: 'm' },
+      en: 'won',
+      fr: { t: 'le won', gen: 'm' },
+      it: { t: 'il won', gen: 'm' },
+      de: { t: 'der Won', gen: 'm', pl: 'die Won' },
+      ja: { t: 'ウォン', rom: 'won', alt: [{ t: '韓国ウォン', lec: 'かんこくウォン', rom: 'kankoku won', nota: 'para distinguirlo del de Corea del Norte' }] },
+      ko: { t: '원', rom: 'won', nota: '1.000원 ≈ menos de 1 € (aprox., comprueba el cambio): los precios de verdad van en decenas de miles.' },
+      zh: { t: '韩元', rom: 'hányuán', lit: 'Corea moneda' }
+    },
+    {
+      id: 'yuan', nivel: 2,
+      es: { t: 'el yuan', gen: 'm' },
+      en: 'yuan',
+      fr: { t: 'le yuan', gen: 'm' },
+      it: { t: 'lo yuan', gen: 'm' },
+      de: { t: 'der Yuan', gen: 'm', pl: 'die Yuan' },
+      ja: { t: '元', lec: 'げん', rom: 'gen', nota: 'Ojo: 元 se lee gen, no como el yen, que es 円 (en). Para distinguir la moneda china se dice 人民元 (jinmingen) o 中国元.', alt: [{ t: '人民元', lec: 'じんみんげん', rom: 'jinmingen' }] },
+      ko: { t: '위안화', rom: 'wianhwa', alt: [{ t: '위안', rom: 'wian', nota: 'más corto, en las noticias' }] },
+      zh: { t: '人民币', rom: 'rénmínbì', lit: 'pueblo moneda', nota: 'La unidad es 元 (yuán), pero en la calle se dice 块 (kuài): 十块钱 (shí kuài qián), diez yuanes.' }
+    },
+    {
+      id: 'propina', nivel: 2,
+      nota: 'La costumbre cambia mucho: en EE. UU. es casi obligatoria (15-20 %), en España e Italia opcional y redondeando, en Alemania se redondea, en Francia viene incluida, y en Japón, Corea y China NO se deja: puede hasta resultar extraño o descortés.',
+      es: { t: 'la propina', gen: 'f' },
+      en: 'tip',
+      fr: { t: 'le pourboire', gen: 'm', nota: 'En Francia el servicio ya va incluido en la cuenta; el pourboire es un extra voluntario.' },
+      it: { t: 'la mancia', gen: 'f', nota: 'Plural: le mance.' },
+      de: { t: 'das Trinkgeld', gen: 'n', pl: 'die Trinkgelder', lit: 'dinero de beber', nota: 'Lo normal es redondear o dejar un 5-10 %, diciéndolo al pagar, no dejándolo en la mesa.' },
+      ja: { t: 'チップ', rom: 'chippu', aprox: true, nota: 'En Japón no se deja propina: no hay costumbre y puede descolocar. El servicio se considera parte del precio.' },
+      ko: { t: '팁', rom: 'tip', aprox: true, nota: 'En Corea no se deja propina en restaurantes ni taxis; no está en la cultura.' },
+      zh: { t: '小费', rom: 'xiǎofèi', lit: 'pequeño gasto', aprox: true, nota: 'En China continental no es costumbre dejarla, aunque en hoteles internacionales se acepta.' }
+    },
+    {
+      id: 'cajero-automatico', nivel: 1,
+      es: { t: 'el cajero automático', gen: 'm', ej: '¿Hay un cajero automático cerca?', nota: 'En la conversación basta el cajero.' },
+      en: { t: 'ATM', ej: 'Is there an ATM near here?' },
+      fr: { t: 'le distributeur', gen: 'm', lit: 'el distribuidor', ej: 'Il y a un distributeur près d\'ici ?', alt: [{ t: 'le guichet automatique', gen: 'm', nota: 'forma completa' }] },
+      it: { t: 'il bancomat', gen: 'm', ej: 'C\'è un bancomat qui vicino?', nota: 'Es la palabra habitual en Italia para el cajero.' },
+      de: { t: 'der Geldautomat', gen: 'm', pl: 'die Geldautomaten', lit: 'dinero-autómata', ej: 'Wo ist der nächste Geldautomat?' },
+      ja: { t: 'ATM', rom: 'ētīemu', ej: '近くにATMはありますか。', ejrom: 'chikaku ni ētīemu wa arimasu ka', nota: 'Se escribe en alfabeto y se lee a la inglesa. Los de konbini son los más cómodos para tarjetas extranjeras.' },
+      ko: { t: 'ATM', rom: 'eitiem', ej: '근처에 ATM 있어요?', ejrom: 'geuncheoe eitiem isseoyo', alt: [{ t: '현금인출기', rom: 'hyeongeuminchulgi', nota: 'el nombre formal: máquina de sacar efectivo' }] },
+      zh: { t: '自动取款机', rom: 'zìdòng qǔkuǎnjī', lit: 'máquina automática de sacar dinero', ej: '附近有自动取款机吗？', ejrom: 'fùjìn yǒu zìdòng qǔkuǎnjī ma', alt: [{ t: 'ATM机', rom: 'ATM jī', nota: 'en la conversación' }] }
+    },
+    {
+      id: 'panaderia', nivel: 2, grupo: 'Tipos de tienda',
+      es: { t: 'la panadería', gen: 'f' },
+      en: { t: 'bakery', alt: [{ t: "baker's", zona: 'Reino Unido' }] },
+      fr: { t: 'la boulangerie', gen: 'f' },
+      it: { t: 'la panetteria', gen: 'f', alt: [{ t: 'il panificio', gen: 'm' }] },
+      de: { t: 'die Bäckerei', gen: 'f', pl: 'die Bäckereien' },
+      ja: { t: 'パン屋', lec: 'パンや', rom: 'pan\'ya', lit: 'tienda de pan', alt: [{ t: 'ベーカリー', rom: 'bēkarī' }] },
+      ko: { t: '빵집', rom: 'ppangjip', lit: 'local de pan', alt: [{ t: '베이커리', rom: 'beikeri' }] },
+      zh: { t: '面包店', rom: 'miànbāodiàn', lit: 'tienda de pan' }
+    },
+    {
+      id: 'carniceria', nivel: 2, grupo: 'Tipos de tienda',
+      es: { t: 'la carnicería', gen: 'f' },
+      en: { t: 'butcher shop', alt: [{ t: "butcher's", zona: 'Reino Unido' }] },
+      fr: { t: 'la boucherie', gen: 'f' },
+      it: { t: 'la macelleria', gen: 'f' },
+      de: { t: 'die Metzgerei', gen: 'f', pl: 'die Metzgereien', alt: [{ t: 'die Fleischerei', gen: 'f', pl: 'die Fleischereien', nota: 'sobre todo en el norte de Alemania' }] },
+      ja: { t: '肉屋', lec: 'にくや', rom: 'nikuya', lit: 'tienda de carne' },
+      ko: { t: '정육점', rom: 'jeongyukjeom', lit: 'tienda de carne' },
+      zh: { t: '肉店', rom: 'ròudiàn', lit: 'tienda de carne' }
+    },
+    {
+      id: 'libreria', nivel: 2, grupo: 'Tipos de tienda',
+      nota: 'No confundir con biblioteca: en librería se compran libros.',
+      es: { t: 'la librería', gen: 'f' },
+      en: { t: 'bookstore', zona: 'EE. UU.', alt: [{ t: 'bookshop', zona: 'Reino Unido' }] },
+      fr: { t: 'la librairie', gen: 'f', nota: 'Falso amigo: la bibliothèque es la biblioteca.' },
+      it: { t: 'la libreria', gen: 'f', nota: 'Biblioteca significa biblioteca, no librería: cognados cruzados.' },
+      de: { t: 'die Buchhandlung', gen: 'f', pl: 'die Buchhandlungen' },
+      ja: { t: '本屋', lec: 'ほんや', rom: 'hon\'ya', lit: 'tienda de libros', nota: 'No es la biblioteca, que es 図書館 (toshokan).' },
+      ko: { t: '서점', rom: 'seojeom' },
+      zh: { t: '书店', rom: 'shūdiàn', lit: 'tienda de libros' }
+    },
+    {
+      id: 'quiosco', nivel: 2, grupo: 'Tipos de tienda', sentido: 'de prensa y pequeños artículos',
+      nota: 'El formato cambia por país: quiosco de prensa en España, Kiosk alemán como tienda pequeña de barrio y edicola italiana sobre todo de prensa.',
+      es: { t: 'el quiosco', gen: 'm' },
+      en: { t: 'newsstand', zona: 'EE. UU.', alt: [{ t: "newsagent's", zona: 'Reino Unido', nota: 'normalmente una tienda pequeña, no solo un puesto' }] },
+      fr: { t: 'le kiosque', gen: 'm', alt: [{ t: 'le kiosque à journaux', gen: 'm', nota: 'explícito' }] },
+      it: { t: "l'edicola", gen: 'f' },
+      de: { t: 'der Kiosk', gen: 'm', pl: 'die Kioske', nota: 'En Alemania vende prensa, pero también tabaco, bebidas y snacks.' },
+      ja: { t: '売店', lec: 'ばいてん', rom: 'baiten', aprox: true, nota: 'Puesto pequeño de estación u hospital; el quiosco de prensa como tal es mucho menos habitual que en España.' },
+      ko: { t: '매점', rom: 'maejeom', aprox: true, nota: 'Pequeño puesto o tienda en estaciones, escuelas y edificios; no es específicamente de prensa.' },
+      zh: { t: '报刊亭', rom: 'bàokāntíng', lit: 'quiosco de prensa' }
+    },
+    {
+      id: 'ferreteria', nivel: 2, grupo: 'Tipos de tienda',
+      es: { t: 'la ferretería', gen: 'f' },
+      en: 'hardware store',
+      fr: { t: 'la quincaillerie', gen: 'f' },
+      it: { t: 'la ferramenta', gen: 'f' },
+      de: { t: 'das Eisenwarengeschäft', gen: 'n', pl: 'die Eisenwarengeschäfte', alt: [{ t: 'der Baumarkt', gen: 'm', pl: 'die Baumärkte', nota: 'gran superficie de bricolaje, no la ferretería de barrio' }] },
+      ja: { t: '金物店', lec: 'かなものてん', rom: 'kanamonoten', alt: [{ t: 'ホームセンター', rom: 'hōmu sentā', nota: 'gran tienda de bricolaje, muy habitual en Japón' }] },
+      ko: { t: '철물점', rom: 'cheolmuljeom', lit: 'tienda de artículos de hierro' },
+      zh: { t: '五金店', rom: 'wǔjīndiàn', lit: 'tienda de los cinco metales' }
+    },
+    {
+      id: 'carrito', nivel: 2, grupo: 'En la tienda', sentido: 'de la compra',
+      es: { t: 'el carrito', gen: 'm' },
+      en: { t: 'shopping cart', zona: 'EE. UU.', alt: [{ t: 'trolley', zona: 'Reino Unido' }] },
+      fr: { t: 'le chariot', gen: 'm', alt: [{ t: 'le caddie', gen: 'm', nota: 'muy habitual en el habla cotidiana' }] },
+      it: { t: 'il carrello', gen: 'm' },
+      de: { t: 'der Einkaufswagen', gen: 'm', pl: 'die Einkaufswagen', lit: 'carro de compras' },
+      ja: { t: 'カート', rom: 'kāto' },
+      ko: { t: '카트', rom: 'kateu' },
+      zh: { t: '购物车', rom: 'gòuwùchē', lit: 'carro de comprar cosas' }
+    },
+    {
+      id: 'cesta', nivel: 2, grupo: 'En la tienda', sentido: 'de la compra',
+      es: { t: 'la cesta', gen: 'f' },
+      en: 'basket',
+      fr: { t: 'le panier', gen: 'm' },
+      it: { t: 'il cestino', gen: 'm' },
+      de: { t: 'der Einkaufskorb', gen: 'm', pl: 'die Einkaufskörbe', lit: 'cesta de compras' },
+      ja: { t: '買い物かご', lec: 'かいものかご', rom: 'kaimono kago', lit: 'cesta de compras' },
+      ko: { t: '장바구니', rom: 'jangbaguni', nota: 'También es la cesta de hacer la compra en general.' },
+      zh: { t: '购物篮', rom: 'gòuwùlán', lit: 'cesta de comprar cosas' }
+    },
+    {
+      id: 'caja-tienda', nivel: 1, grupo: 'En la tienda', sentido: 'la caja donde se paga',
+      es: { t: 'la caja', gen: 'f', ej: 'Se paga en la caja.' },
+      en: { t: 'checkout', ej: 'Please pay at the checkout.', alt: [{ t: 'cash register', nota: 'la máquina registradora más que el mostrador' }] },
+      fr: { t: 'la caisse', gen: 'f', ej: 'On paie à la caisse.' },
+      it: { t: 'la cassa', gen: 'f', ej: 'Si paga alla cassa.' },
+      de: { t: 'die Kasse', gen: 'f', pl: 'die Kassen', ej: 'Bitte zahlen Sie an der Kasse.' },
+      ja: { t: 'レジ', rom: 'reji', ej: 'レジはどこですか。', ejrom: 'reji wa doko desu ka', nota: 'Recorte de register: vale para la máquina y para el punto donde pagas.' },
+      ko: { t: '계산대', rom: 'gyesandae', lit: 'mostrador de calcular', ej: '계산대가 어디예요?', ejrom: 'gyesandaega eodiyeyo' },
+      zh: { t: '收银台', rom: 'shōuyíntái', lit: 'mostrador de recibir dinero', ej: '请到收银台付款。', ejrom: 'qǐng dào shōuyíntái fùkuǎn' }
+    },
+    {
+      id: 'probador', nivel: 2, grupo: 'En la tienda',
+      es: { t: 'el probador', gen: 'm' },
+      en: { t: 'fitting room', alt: [{ t: 'changing room', zona: 'Reino Unido' }] },
+      fr: { t: "la cabine d'essayage", gen: 'f' },
+      it: { t: 'il camerino', gen: 'm' },
+      de: { t: 'die Umkleidekabine', gen: 'f', pl: 'die Umkleidekabinen', alt: [{ t: 'die Umkleide', gen: 'f', pl: 'die Umkleiden', nota: 'forma corta habitual' }] },
+      ja: { t: '試着室', lec: 'しちゃくしつ', rom: 'shichakushitsu' },
+      ko: { t: '탈의실', rom: 'taruisil', lit: 'sala de desvestirse' },
+      zh: { t: '试衣间', rom: 'shìyījiān', lit: 'cuarto de probar ropa' }
+    },
+    {
+      id: 'factura', nivel: 2, grupo: 'En la tienda',
+      nota: 'No es lo mismo que el recibo o ticket: la factura suele identificar al comprador y servir para contabilidad o impuestos.',
+      es: { t: 'la factura', gen: 'f' },
+      en: 'invoice',
+      fr: { t: 'la facture', gen: 'f' },
+      it: { t: 'la fattura', gen: 'f' },
+      de: { t: 'die Rechnung', gen: 'f', pl: 'die Rechnungen', nota: 'La misma palabra que la cuenta del restaurante; el contexto decide.' },
+      ja: { t: '請求書', lec: 'せいきゅうしょ', rom: 'seikyūsho', lit: 'documento de solicitud de pago' },
+      ko: { t: '세금계산서', rom: 'segeumgyesanseo', lit: 'documento de cálculo de impuestos', alt: [{ t: '청구서', rom: 'cheongguseo', nota: 'factura o cargo como solicitud de pago' }] },
+      zh: { t: '发票', rom: 'fāpiào', nota: 'El fapiao es un comprobante fiscal oficial; no es simplemente cualquier ticket.' }
+    },
+    {
+      id: 'iva', nivel: 2, grupo: 'En la tienda',
+      es: { t: 'el IVA', gen: 'm', nota: 'Siglas de impuesto sobre el valor añadido.' },
+      en: 'VAT',
+      fr: { t: 'la TVA', gen: 'f', lit: 'taxe sur la valeur ajoutée' },
+      it: { t: "l'IVA", gen: 'f' },
+      de: { t: 'die Mehrwertsteuer', gen: 'f', sinpl: true, alt: [{ t: 'die Umsatzsteuer', gen: 'f', nota: 'nombre jurídico alemán' }] },
+      ja: { t: '消費税', lec: 'しょうひぜい', rom: 'shōhizei', lit: 'impuesto al consumo' },
+      ko: { t: '부가가치세', rom: 'bugagachise', lit: 'impuesto sobre el valor añadido', alt: [{ t: '부가세', rom: 'bugase', nota: 'abreviatura habitual' }] },
+      zh: { t: '增值税', rom: 'zēngzhíshuì', lit: 'impuesto de incremento de valor' }
+    },
+    {
+      id: 'rebajas-de-temporada', nivel: 2, grupo: 'En la tienda', sentido: 'las ofertas de temporada',
+      es: { t: 'las rebajas', gen: 'f' },
+      en: { t: 'the sales', alt: [{ t: 'the sale', nota: 'también habitual con singular colectivo' }] },
+      fr: { t: 'les soldes', gen: 'm', nota: 'En Francia las fechas de soldes están reguladas por temporada.' },
+      it: { t: 'i saldi', gen: 'm' },
+      de: { t: 'der Schlussverkauf', gen: 'm', pl: 'die Schlussverkäufe', alt: [{ t: 'der Ausverkauf', gen: 'm', pl: 'die Ausverkäufe' }] },
+      ja: { t: 'セール', rom: 'sēru', alt: [{ t: 'バーゲン', rom: 'bāgen', nota: 'también muy habitual en carteles' }] },
+      ko: { t: '세일', rom: 'seil', nota: 'La misma palabra cubre oferta y temporada de rebajas.' },
+      zh: { t: '大减价', rom: 'dàjiǎnjià', lit: 'gran bajada de precio', nota: 'Recuerda: 八折 significa pagar el 80 %, no un 80 % de descuento.' }
+    }
+  ]
+});

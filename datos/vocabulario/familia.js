@@ -1,0 +1,357 @@
+/* Vocabulario · Familia */
+LINGO.tema('familia', {
+  claves: {
+    ja: 'Hay dos juegos de palabras: 母 (haha, madre) es para hablar de TU familia con gente de fuera; para la familia de otro o para llamarla se usa お母さん (okāsan). Igual con padre, hermanos y abuelos.',
+    ko: 'Hermano y hermana dependen de quién habla y de la edad: 형 (hyeong) es el hermano mayor DE UN HOMBRE, 오빠 (oppa) el de una mujer. No existe una palabra neutra.',
+    zh: 'La familia se divide en rama paterna y materna: 爷爷 (yéye) es el abuelo paterno y 外公 (wàigōng) el materno. No vale una palabra para todos.',
+    de: 'Varias palabras de familia existen solo en plural: die Eltern (padres), die Geschwister (hermanos).'
+  },
+  rev: { es: 'repasado', en: 'repasado', fr: 'repasado', it: 'repasado', de: 'repasado', ja: 'repasado', ko: 'repasado', zh: 'repasado' },
+  items: [
+    {
+      id: 'madre', nivel: 1,
+      es: { t: 'la madre', gen: 'f', ej: 'Mi madre vive en Valencia.', alt: [{ t: 'la mamá', reg: 'informal' }] },
+      en: { t: 'mother', ej: 'My mother lives in Valencia.', alt: [{ t: 'mom', reg: 'informal', nota: 'Mum en Reino Unido.' }] },
+      fr: { t: 'la mère', gen: 'f', ej: 'Ma mère vit à Valence.', alt: [{ t: 'la maman', reg: 'informal' }] },
+      it: { t: 'la madre', gen: 'f', ej: 'Mia madre vive a Valencia.', alt: [{ t: 'la mamma', reg: 'informal' }] },
+      de: { t: 'die Mutter', gen: 'f', pl: 'die Mütter', ej: 'Meine Mutter lebt in Valencia.', alt: [{ t: 'die Mama', reg: 'informal' }] },
+      ja: { t: '母', lec: 'はは', rom: 'haha', ej: '母はバレンシアに住んでいます。', ejrom: 'haha wa barensia ni sunde imasu', nota: 'Al hablar de tu madre con otros. Para llamarla o hablar de la madre de otro: お母さん.', alt: [{ t: 'お母さん', lec: 'おかあさん', rom: 'okāsan', nota: 'al hablar con ella o de la madre de otra persona' }] },
+      ko: { t: '어머니', rom: 'eomeoni', ej: '어머니는 발렌시아에 사세요.', ejrom: 'eomeonineun ballensiae saseyo', nota: 'La propia, con respeto: 우리 어머니 (uri eomeoni, lit. "nuestra madre", aunque sea solo tuya).', alt: [{ t: '엄마', rom: 'eomma', reg: 'informal', nota: '"mamá", lo más dicho en casa' }] },
+      zh: { t: '妈妈', rom: 'māma', ej: '我妈妈住在瓦伦西亚。', ejrom: 'wǒ māma zhù zài wǎlúnxīyà', nota: 'Es la palabra de todos los días, aunque sea coloquial; la formal es la variante.', alt: [{ t: '母亲', rom: 'mǔqīn', reg: 'cortes', nota: 'formal o escrita' }] }
+    },
+    {
+      id: 'padre', nivel: 1,
+      es: { t: 'el padre', gen: 'm', ej: 'Mi padre trabaja mucho.', alt: [{ t: 'el papá', reg: 'informal' }] },
+      en: { t: 'father', ej: 'My father works a lot.', alt: [{ t: 'dad', reg: 'informal' }] },
+      fr: { t: 'le père', gen: 'm', ej: 'Mon père travaille beaucoup.', alt: [{ t: 'le papa', reg: 'informal' }] },
+      it: { t: 'il padre', gen: 'm', ej: 'Mio padre lavora molto.', alt: [{ t: 'il papà', reg: 'informal' }] },
+      de: { t: 'der Vater', gen: 'm', pl: 'die Väter', ej: 'Mein Vater arbeitet viel.', alt: [{ t: 'der Papa', reg: 'informal' }] },
+      ja: { t: '父', lec: 'ちち', rom: 'chichi', ej: '父はよく働きます。', ejrom: 'chichi wa yoku hatarakimasu', nota: 'Al hablar de tu padre con otros. Con él o del padre de otro: お父さん.', alt: [{ t: 'お父さん', lec: 'おとうさん', rom: 'otōsan', nota: 'al hablar con él o del padre de otra persona' }] },
+      ko: { t: '아버지', rom: 'abeoji', ej: '아버지는 일을 많이 하세요.', ejrom: 'abeojineun ireul mani haseyo', alt: [{ t: '아빠', rom: 'appa', reg: 'informal', nota: '"papá", lo más dicho en casa' }] },
+      zh: { t: '爸爸', rom: 'bàba', ej: '我爸爸工作很忙。', ejrom: 'wǒ bàba gōngzuò hěn máng', alt: [{ t: '父亲', rom: 'fùqīn', reg: 'cortes', nota: 'formal o escrita' }] }
+    },
+    {
+      id: 'hijo', nivel: 1,
+      es: { t: 'el hijo', gen: 'm', ej: 'Mi hijo tiene cinco años.' },
+      en: { t: 'son', ej: 'My son is five years old.' },
+      fr: { t: 'le fils', gen: 'm', ej: 'Mon fils a cinq ans.', nota: 'La -s final no se pronuncia: "fis".' },
+      it: { t: 'il figlio', gen: 'm', ej: 'Mio figlio ha cinque anni.' },
+      de: { t: 'der Sohn', gen: 'm', pl: 'die Söhne', ej: 'Mein Sohn ist fünf Jahre alt.' },
+      ja: { t: '息子', lec: 'むすこ', rom: 'musuko', ej: '息子は五歳です。', ejrom: 'musuko wa gosai desu', nota: 'El hijo de otro: 息子さん (musukosan) o, muy formal, ご子息 (goshisoku).' },
+      ko: { t: '아들', rom: 'adeul', ej: '아들은 다섯 살이에요.', ejrom: 'adeureun daseot sarieyo' },
+      zh: { t: '儿子', rom: 'érzi', ej: '我儿子五岁。', ejrom: 'wǒ érzi wǔ suì' }
+    },
+    {
+      id: 'hija', nivel: 1,
+      es: { t: 'la hija', gen: 'f', ej: 'Mi hija estudia en la universidad.' },
+      en: { t: 'daughter', ej: 'My daughter is in college.' },
+      fr: { t: 'la fille', gen: 'f', ej: 'Ma fille étudie à l\'université.', nota: 'También significa "la chica/niña".' },
+      it: { t: 'la figlia', gen: 'f', ej: 'Mia figlia studia all\'università.' },
+      de: { t: 'die Tochter', gen: 'f', pl: 'die Töchter', ej: 'Meine Tochter studiert.' },
+      ja: { t: '娘', lec: 'むすめ', rom: 'musume', ej: '娘は大学生です。', ejrom: 'musume wa daigakusei desu', nota: 'También "chica joven". La hija de otro: 娘さん (musumesan).' },
+      ko: { t: '딸', rom: 'ttal', ej: '딸은 대학생이에요.', ejrom: 'ttareun daehaksaengieyo' },
+      zh: { t: '女儿', rom: 'nǚ\'ér', ej: '我女儿在上大学。', ejrom: 'wǒ nǚ\'ér zài shàng dàxué' }
+    },
+    {
+      id: 'hermano', nivel: 1,
+      nota: 'En japonés, coreano y chino no hay una palabra neutra: se distingue hermano mayor de hermano menor (y en coreano, además, el sexo de quien habla).',
+      es: { t: 'el hermano', gen: 'm', ej: 'Tengo un hermano.' },
+      en: { t: 'brother', ej: 'I have a brother.' },
+      fr: { t: 'le frère', gen: 'm', ej: 'J\'ai un frère.', nota: 'Mayor: le grand frère (o le frère aîné); menor: le petit frère (o le frère cadet).' },
+      it: { t: 'il fratello', gen: 'm', ej: 'Ho un fratello.', nota: 'Mayor: il fratello maggiore; menor: minore.' },
+      de: { t: 'der Bruder', gen: 'm', pl: 'die Brüder', ej: 'Ich habe einen Bruder.' },
+      ja: { t: '兄', lec: 'あに', rom: 'ani', aprox: true, ej: '兄がいます。', ejrom: 'ani ga imasu', nota: 'Hermano mayor propio. El de otro: お兄さん (oniisan). No hay palabra que valga para mayor y menor a la vez.', alt: [{ t: '弟', lec: 'おとうと', rom: 'otōto', nota: 'hermano menor' }] },
+      ko: { t: '형', rom: 'hyeong', aprox: true, ej: '형이 있어요.', ejrom: 'hyeongi isseoyo', nota: 'HermanO mayor DE UN HOMBRE. No hay término neutro: depende de la edad y del sexo de quien habla.', alt: [{ t: '오빠', rom: 'oppa', nota: 'hermano mayor de una MUJER' }, { t: '남동생', rom: 'namdongsaeng', nota: 'hermano menor, lo diga quien lo diga' }] },
+      zh: { t: '哥哥', rom: 'gēge', aprox: true, ej: '我有一个哥哥。', ejrom: 'wǒ yǒu yí ge gēge', nota: 'Hermano mayor; no hay palabra neutra.', alt: [{ t: '弟弟', rom: 'dìdi', nota: 'hermano menor' }] }
+    },
+    {
+      id: 'hermana', nivel: 1,
+      nota: 'Igual que "hermano": en ja, ko y zh la palabra cambia con la edad (y en coreano con el sexo de quien habla).',
+      es: { t: 'la hermana', gen: 'f', ej: 'Tengo una hermana.' },
+      en: { t: 'sister', ej: 'I have a sister.' },
+      fr: { t: 'la sœur', gen: 'f', ej: 'J\'ai une sœur.' },
+      it: { t: 'la sorella', gen: 'f', ej: 'Ho una sorella.' },
+      de: { t: 'die Schwester', gen: 'f', pl: 'die Schwestern', ej: 'Ich habe eine Schwester.' },
+      ja: { t: '姉', lec: 'あね', rom: 'ane', aprox: true, ej: '姉がいます。', ejrom: 'ane ga imasu', nota: 'Hermana mayor propia. La de otro: お姉さん (onēsan).', alt: [{ t: '妹', lec: 'いもうと', rom: 'imōto', nota: 'hermana menor' }] },
+      ko: { t: '언니', rom: 'eonni', aprox: true, ej: '언니가 있어요.', ejrom: 'eonniga isseoyo', nota: 'HermanA mayor de una MUJER.', alt: [{ t: '누나', rom: 'nuna', nota: 'hermana mayor de un HOMBRE' }, { t: '여동생', rom: 'yeodongsaeng', nota: 'hermana menor, lo diga quien lo diga' }] },
+      zh: { t: '姐姐', rom: 'jiějie', aprox: true, ej: '我有一个姐姐。', ejrom: 'wǒ yǒu yí ge jiějie', nota: 'Hermana mayor.', alt: [{ t: '妹妹', rom: 'mèimei', nota: 'hermana menor' }] }
+    },
+    {
+      id: 'familia', nivel: 1,
+      es: { t: 'la familia', gen: 'f', ej: 'Mi familia es pequeña.' },
+      en: { t: 'family', ej: 'My family is small.' },
+      fr: { t: 'la famille', gen: 'f', ej: 'Ma famille est petite.' },
+      it: { t: 'la famiglia', gen: 'f', ej: 'La mia famiglia è piccola.' },
+      de: { t: 'die Familie', gen: 'f', pl: 'die Familien', ej: 'Meine Familie ist klein.' },
+      ja: { t: '家族', lec: 'かぞく', rom: 'kazoku', ej: '家族は四人です。', ejrom: 'kazoku wa yonin desu' },
+      ko: { t: '가족', rom: 'gajok', ej: '가족은 네 명이에요.', ejrom: 'gajogeun ne myeongieyo' },
+      zh: { t: '家庭', rom: 'jiātíng', ej: '我家有四口人。', ejrom: 'wǒ jiā yǒu sì kǒu rén', alt: [{ t: '家人', rom: 'jiārén', nota: 'los miembros de la familia, como personas' }] }
+    },
+    {
+      id: 'marido', nivel: 1, sentido: 'esposo',
+      es: { t: 'el marido', gen: 'm', ej: 'Mi marido cocina muy bien.', alt: [{ t: 'el esposo', reg: 'cortes', nota: 'Más formal; habitual en Latinoamérica.' }] },
+      en: { t: 'husband', ej: 'My husband cooks very well.' },
+      fr: { t: 'le mari', gen: 'm', ej: 'Mon mari cuisine très bien.', alt: [{ t: 'l\'époux', gen: 'm', reg: 'cortes', nota: 'formal o administrativo' }] },
+      it: { t: 'il marito', gen: 'm', ej: 'Mio marito cucina molto bene.', alt: [{ t: 'il coniuge', gen: 'm', reg: 'cortes', nota: 'formal o administrativo; lo sposo es sobre todo el novio el día de la boda' }] },
+      de: { t: 'der Mann', gen: 'm', pl: 'die Männer', ej: 'Mein Mann kocht sehr gut.', nota: '"Mein Mann" es lo normal para "mi marido": el hombre y el marido son la misma palabra.', alt: [{ t: 'der Ehemann', gen: 'm', pl: 'die Ehemänner', reg: 'cortes' }] },
+      ja: { t: '夫', lec: 'おっと', rom: 'otto', ej: '夫は料理が上手です。', ejrom: 'otto wa ryōri ga jōzu desu', nota: 'Al hablar del propio. El marido de otra persona: ご主人 (goshujin).', alt: [{ t: '主人', lec: 'しゅじん', rom: 'shujin', nota: 'muy usado para el propio, aunque hay quien lo evita por sonar a "amo"' }] },
+      ko: { t: '남편', rom: 'nampyeon', lit: 'el lado del hombre', ej: '남편은 요리를 잘해요.', ejrom: 'nampyeoneun yorireul jalhaeyo', nota: 'De otro: 남편분 (nampyeonbun), con respeto.' },
+      zh: { t: '丈夫', rom: 'zhàngfu', ej: '我丈夫做饭很好吃。', ejrom: 'wǒ zhàngfu zuòfàn hěn hǎochī', alt: [{ t: '老公', rom: 'lǎogōng', reg: 'informal', nota: '"el viejo": cariñoso, lo más dicho' }] }
+    },
+    {
+      id: 'esposa', nivel: 1, sentido: 'mujer (cónyuge)',
+      es: { t: 'la esposa', gen: 'f', ej: 'Mi esposa es profesora.', alt: [{ t: 'la mujer', nota: '"mi mujer" es lo más dicho' }] },
+      en: { t: 'wife', ej: 'My wife is a teacher.' },
+      fr: { t: 'la femme', gen: 'f', ej: 'Ma femme est professeure.', nota: '"Ma femme" es lo normal: la mujer y la esposa son la misma palabra.', alt: [{ t: 'l\'épouse', gen: 'f', reg: 'cortes' }] },
+      it: { t: 'la moglie', gen: 'f', ej: 'Mia moglie è insegnante.', alt: [{ t: 'la coniuge', gen: 'f', reg: 'cortes', nota: 'formal o administrativo; la sposa es sobre todo la novia el día de la boda' }] },
+      de: { t: 'die Frau', gen: 'f', pl: 'die Frauen', ej: 'Meine Frau ist Lehrerin.', nota: '"Meine Frau" es lo normal: la mujer y la esposa son la misma palabra.', alt: [{ t: 'die Ehefrau', gen: 'f', pl: 'die Ehefrauen', reg: 'cortes' }] },
+      ja: { t: '妻', lec: 'つま', rom: 'tsuma', ej: '妻は教師です。', ejrom: 'tsuma wa kyōshi desu', nota: 'Al hablar de la propia. La esposa de otra persona: 奥さん (okusan); nunca le digas 妻 a la mujer de otro.' },
+      ko: { t: '아내', rom: 'anae', ej: '아내는 교사예요.', ejrom: 'anaeneun gyosayeyo', alt: [{ t: '부인', rom: 'buin', reg: 'cortes', nota: 'la esposa de otra persona, con respeto' }] },
+      zh: { t: '妻子', rom: 'qīzi', ej: '我妻子是老师。', ejrom: 'wǒ qīzi shì lǎoshī', alt: [{ t: '老婆', rom: 'lǎopo', reg: 'informal', nota: '"la vieja": cariñoso, lo más dicho' }] }
+    },
+    {
+      id: 'padres', nivel: 2, sentido: 'padre y madre',
+      es: { t: 'los padres', gen: 'm' },
+      en: 'parents',
+      fr: { t: 'les parents', gen: 'm', nota: 'Ojo: también significa "los parientes" en general.' },
+      it: { t: 'i genitori', gen: 'm', nota: '"I padri" no se usa para los dos progenitores.' },
+      de: { t: 'die Eltern', gen: 'pl', nota: 'Existe solo en plural: no tiene singular ni género.' },
+      ja: { t: '両親', lec: 'りょうしん', rom: 'ryōshin', lit: 'ambos padres' },
+      ko: { t: '부모님', rom: 'bumonim', nota: 'Con -님, respetuoso: es lo habitual al hablar de los tuyos.', alt: [{ t: '부모', rom: 'bumo', reg: 'neutro' }] },
+      zh: { t: '父母', rom: 'fùmǔ', lit: 'padre-madre' }
+    },
+    {
+      id: 'hijos', nivel: 2, sentido: 'los vástagos',
+      es: { t: 'los hijos', gen: 'm', nota: 'Vale para "los hijos varones" y para "los hijos e hijas".' },
+      en: 'children',
+      fr: { t: 'les enfants', gen: 'm', nota: '"Les fils" sería solo los varones.' },
+      it: { t: 'i figli', gen: 'm' },
+      de: { t: 'die Kinder', gen: 'pl', nota: 'Plural de das Kind (neutro); la misma palabra vale para "los niños".' },
+      ja: { t: '子供', lec: 'こども', rom: 'kodomo', nota: 'Vale para "los hijos" y para "los niños" en general.' },
+      ko: { t: '자녀', rom: 'janyeo', nota: 'Formal, los propios hijos. Si son pequeños: 아이들 (aideul, los niños).', alt: [{ t: '아이들', rom: 'aideul', nota: 'los niños' }] },
+      zh: { t: '孩子', rom: 'háizi', nota: 'Vale para hijos y para niños en general; en plural no cambia.' }
+    },
+    {
+      id: 'hermanos', nivel: 2, sentido: 'hermanos y hermanas',
+      es: { t: 'los hermanos', gen: 'm' },
+      en: { t: 'siblings', nota: 'Es la palabra exacta pero suena técnica; en la vida real se dice "brothers and sisters".', alt: [{ t: 'brothers and sisters', reg: 'neutro' }] },
+      fr: { t: 'les frères et sœurs', gen: 'm', nota: 'No hay una sola palabra de uso corriente.' },
+      it: { t: 'i fratelli', gen: 'm', nota: 'Vale para hermanos y hermanas; solo hermanas: le sorelle.' },
+      de: { t: 'die Geschwister', gen: 'pl', nota: 'Existe solo en plural: una sola palabra para hermanos y hermanas, sin singular.' },
+      ja: { t: '兄弟', lec: 'きょうだい', rom: 'kyōdai', nota: 'Se usa también en singular para "hermano". Si son solo hermanas: 姉妹 (shimai).', alt: [{ t: '姉妹', lec: 'しまい', rom: 'shimai', nota: 'las hermanas' }] },
+      ko: { t: '형제', rom: 'hyeongje', alt: [{ t: '자매', rom: 'jamae', nota: 'las hermanas' }, { t: '남매', rom: 'nammae', nota: 'hermano y hermana' }] },
+      zh: { t: '兄弟姐妹', rom: 'xiōngdì jiěmèi', lit: 'hermanos-hermanas, mayor y menor', nota: 'Une las cuatro palabras: mayor y menor de cada sexo.' }
+    },
+    {
+      id: 'pareja', nivel: 2, sentido: 'novio/a o compañero/a sentimental',
+      es: { t: 'la pareja', gen: 'f', nota: 'Vale para hombre y mujer: "mi pareja".' },
+      en: 'partner',
+      fr: { t: 'le compagnon', gen: 'm', nota: 'Para una mujer: la compagne. En lo informal: mon copain / ma copine. «Partenaire» se usa más en deporte, trabajo o en lo sexual.', alt: [{ t: 'la compagne', gen: 'f' }, { t: 'le copain', gen: 'm', reg: 'informal', nota: 'la copine si es mujer' }] },
+      it: { t: 'il compagno', gen: 'm', nota: 'Para una mujer: la compagna. «Il/la partner» también es muy común.', alt: [{ t: 'la compagna', gen: 'f' }] },
+      de: { t: 'der Partner', gen: 'm', pl: 'die Partner', alt: [{ t: 'die Partnerin', gen: 'f', pl: 'die Partnerinnen', nota: 'si es mujer' }] },
+      ja: { t: 'パートナー', rom: 'pātonā', nota: 'Novio/a: 恋人 (koibito) o, en el habla diaria, 彼氏 (kareshi) / 彼女 (kanojo).' },
+      ko: { t: '애인', rom: 'aein', aprox: true, nota: 'Novio/a o pareja sentimental. En el día a día se dice más 남자친구 / 여자친구; el cónyuge es 배우자 (baeuja).', alt: [{ t: '남자친구', rom: 'namjachingu', nota: 'novio' }, { t: '여자친구', rom: 'yeojachingu', nota: 'novia' }] },
+      zh: { t: '伴侣', rom: 'bànlǚ', alt: [{ t: '对象', rom: 'duìxiàng', reg: 'informal', nota: 'novio/a, sobre todo en relación seria; para novio/novia a secas: 男朋友 / 女朋友' }] }
+    },
+    {
+      id: 'abuelo', nivel: 2,
+      es: { t: 'el abuelo', gen: 'm' },
+      en: { t: 'grandfather', alt: [{ t: 'grandpa', reg: 'informal' }] },
+      fr: { t: 'le grand-père', gen: 'm', alt: [{ t: 'le papi', reg: 'informal' }] },
+      it: { t: 'il nonno', gen: 'm' },
+      de: { t: 'der Großvater', gen: 'm', pl: 'die Großväter', alt: [{ t: 'der Opa', gen: 'm', pl: 'die Opas', reg: 'informal', nota: 'lo más dicho' }] },
+      ja: { t: '祖父', lec: 'そふ', rom: 'sofu', nota: 'El propio, hablando con otros. Para llamarlo: おじいちゃん (ojiichan); el de otro: おじいさん (ojiisan).', alt: [{ t: 'おじいさん', rom: 'ojiisan' }] },
+      ko: { t: '할아버지', rom: 'harabeoji', nota: 'También para cualquier hombre mayor, aunque no sea familia.' },
+      zh: { t: '爷爷', rom: 'yéye', nota: 'El abuelo PATERNO.', alt: [{ t: '外公', rom: 'wàigōng', nota: 'el abuelo materno' }] }
+    },
+    {
+      id: 'abuela', nivel: 2,
+      es: { t: 'la abuela', gen: 'f' },
+      en: { t: 'grandmother', alt: [{ t: 'grandma', reg: 'informal' }] },
+      fr: { t: 'la grand-mère', gen: 'f', alt: [{ t: 'la mamie', reg: 'informal' }] },
+      it: { t: 'la nonna', gen: 'f' },
+      de: { t: 'die Großmutter', gen: 'f', pl: 'die Großmütter', alt: [{ t: 'die Oma', gen: 'f', pl: 'die Omas', reg: 'informal', nota: 'lo más dicho' }] },
+      ja: { t: '祖母', lec: 'そぼ', rom: 'sobo', nota: 'La propia, hablando con otros. Para llamarla: おばあちゃん (obāchan); la de otro: おばあさん (obāsan).', alt: [{ t: 'おばあさん', rom: 'obāsan' }] },
+      ko: { t: '할머니', rom: 'halmeoni', nota: 'También para cualquier mujer mayor.' },
+      zh: { t: '奶奶', rom: 'nǎinai', nota: 'La abuela PATERNA.', alt: [{ t: '外婆', rom: 'wàipó', nota: 'la abuela materna' }] }
+    },
+    {
+      id: 'abuelos', nivel: 2,
+      es: { t: 'los abuelos', gen: 'm' },
+      en: 'grandparents',
+      fr: { t: 'les grands-parents', gen: 'm' },
+      it: { t: 'i nonni', gen: 'm' },
+      de: { t: 'die Großeltern', gen: 'pl', nota: 'Existe solo en plural.' },
+      ja: { t: '祖父母', lec: 'そふぼ', rom: 'sofubo' },
+      ko: { t: '조부모', rom: 'jobumo', alt: [{ t: '조부모님', rom: 'jobumonim', reg: 'cortes' }] },
+      zh: { t: '祖父母', rom: 'zǔfùmǔ', nota: 'Formal. En la vida diaria se nombran por separado (爷爷/奶奶/外公/外婆).' }
+    },
+    {
+      id: 'tio', nivel: 2,
+      es: { t: 'el tío', gen: 'm' },
+      en: 'uncle',
+      fr: { t: 'l\'oncle', gen: 'm' },
+      it: { t: 'lo zio', gen: 'm' },
+      de: { t: 'der Onkel', gen: 'm', pl: 'die Onkel' },
+      ja: { t: 'おじ', rom: 'oji', nota: 'La familia: おじ. Para un señor cualquiera de mediana edad: おじさん (ojisan). Ojo: con vocal larga, おじいさん (ojiisan), es el abuelo.' },
+      ko: { t: '삼촌', rom: 'samchon', aprox: true, nota: 'Hermano del padre, sobre todo si está soltero (casado: 큰아버지 si es mayor que el padre, 작은아버지 si es menor). El hermano de la madre es otra palabra.', alt: [{ t: '외삼촌', rom: 'oesamchon', nota: 'hermano de la madre' }] },
+      zh: { t: '叔叔', rom: 'shūshu', aprox: true, nota: 'Hermano menor del padre; es lo más usado y sirve de forma general. La rama materna y los mayores tienen palabras propias (舅舅 jiùjiu, 伯伯 bóbo).', alt: [{ t: '舅舅', rom: 'jiùjiu', nota: 'hermano de la madre' }] }
+    },
+    {
+      id: 'tia', nivel: 2,
+      es: { t: 'la tía', gen: 'f' },
+      en: 'aunt',
+      fr: { t: 'la tante', gen: 'f' },
+      it: { t: 'la zia', gen: 'f' },
+      de: { t: 'die Tante', gen: 'f', pl: 'die Tanten' },
+      ja: { t: 'おば', rom: 'oba', nota: 'La familia: おば. Para una señora cualquiera de mediana edad: おばさん (obasan). Ojo: con vocal larga, おばあさん (obāsan), es la abuela.' },
+      ko: { t: '이모', rom: 'imo', aprox: true, nota: 'Hermana de la madre.', alt: [{ t: '고모', rom: 'gomo', nota: 'hermana del padre' }] },
+      zh: { t: '阿姨', rom: 'āyí', aprox: true, nota: 'Vale para tías maternas y cualquier mujer de la edad de tus padres. La hermana del padre: 姑姑 (gūgu).' }
+    },
+    {
+      id: 'primo', nivel: 3,
+      es: { t: 'el primo', gen: 'm', alt: [{ t: 'la prima', gen: 'f' }] },
+      en: { t: 'cousin', nota: 'No distingue sexo: hombre y mujer son "cousin".' },
+      fr: { t: 'le cousin', gen: 'm', alt: [{ t: 'la cousine', gen: 'f' }] },
+      it: { t: 'il cugino', gen: 'm', alt: [{ t: 'la cugina', gen: 'f' }] },
+      de: { t: 'der Cousin', gen: 'm', pl: 'die Cousins', alt: [{ t: 'die Cousine', gen: 'f', pl: 'die Cousinen', nota: 'si es mujer' }] },
+      ja: { t: 'いとこ', rom: 'itoko', nota: 'No distingue sexo ni edad; suele escribirse en hiragana.' },
+      ko: { t: '사촌', rom: 'sachon', nota: 'Vale para ambos sexos: 사촌 오빠, 사촌 언니… según edad y sexo.' },
+      zh: { t: '表哥', rom: 'biǎogē', aprox: true, nota: 'No existe palabra neutra: cambia con el sexo, la edad y la rama familiar (表哥/表弟/堂哥…). 表哥: primo mayor por parte de madre o de una hermana del padre; si es hijo de un hermano del padre, 堂哥.' }
+    },
+    {
+      id: 'nieto', nivel: 2, sentido: 'nieto o nieta',
+      es: { t: 'el nieto', gen: 'm', alt: [{ t: 'la nieta', gen: 'f' }] },
+      en: { t: 'grandson', alt: [{ t: 'granddaughter' }] },
+      fr: { t: 'le petit-fils', gen: 'm', alt: [{ t: 'la petite-fille', gen: 'f' }] },
+      it: { t: 'il nipote', gen: 'm', nota: 'La misma palabra vale para nieto y sobrino; el contexto decide.', alt: [{ t: 'la nipote', gen: 'f' }] },
+      de: { t: 'der Enkel', gen: 'm', pl: 'die Enkel', alt: [{ t: 'die Enkelin', gen: 'f', pl: 'die Enkelinnen', nota: 'la nieta' }] },
+      ja: { t: '孫', lec: 'まご', rom: 'mago', nota: 'No distingue sexo: vale para nieto y nieta.' },
+      ko: { t: '손자', rom: 'sonja', nota: 'Si hace falta marcar que son hijos de tu hija: 외손자/외손녀.', alt: [{ t: '손녀', rom: 'sonnyeo', nota: 'la nieta' }] },
+      zh: { t: '孙子', rom: 'sūnzi', aprox: true, nota: 'Hijo de tu hijo. No hay palabra neutra: cambia con sexo y rama; los hijos de tu hija son 外孙/外孙女.', alt: [{ t: '孙女', rom: 'sūnnǚ', nota: 'hija de tu hijo' }, { t: '外孙', rom: 'wàisūn', nota: 'hijo de tu hija' }, { t: '外孙女', rom: 'wàisūnnǚ', nota: 'hija de tu hija' }] }
+    },
+    {
+      id: 'sobrino', nivel: 2, sentido: 'sobrino o sobrina',
+      es: { t: 'el sobrino', gen: 'm', alt: [{ t: 'la sobrina', gen: 'f' }] },
+      en: { t: 'nephew', alt: [{ t: 'niece' }] },
+      fr: { t: 'le neveu', gen: 'm', alt: [{ t: 'la nièce', gen: 'f' }] },
+      it: { t: 'il nipote', gen: 'm', nota: 'La misma palabra vale para sobrino y nieto; el contexto decide.', alt: [{ t: 'la nipote', gen: 'f' }] },
+      de: { t: 'der Neffe', gen: 'm', pl: 'die Neffen', alt: [{ t: 'die Nichte', gen: 'f', pl: 'die Nichten', nota: 'la sobrina' }] },
+      ja: { t: '甥', lec: 'おい', rom: 'oi', nota: 'No hay una palabra neutra de uso corriente.', alt: [{ t: '姪', lec: 'めい', rom: 'mei', nota: 'la sobrina' }] },
+      ko: { t: '조카', rom: 'joka', nota: 'En la vida diaria vale para sobrino y sobrina; si importa el sexo o la rama, se explica.', alt: [{ t: '조카딸', rom: 'jokattal', nota: 'la sobrina, si hace falta precisar' }] },
+      zh: { t: '侄子', rom: 'zhízi', aprox: true, nota: 'Hijo de tu hermano. No hay palabra neutra: hija de tu hermano 侄女; hijos de tu hermana 外甥/外甥女.', alt: [{ t: '侄女', rom: 'zhínǚ', nota: 'hija de tu hermano' }, { t: '外甥', rom: 'wàisheng', nota: 'hijo de tu hermana' }, { t: '外甥女', rom: 'wàishengnǚ', nota: 'hija de tu hermana' }] }
+    },
+    {
+      id: 'suegro', nivel: 3, sentido: 'suegro o suegra',
+      es: { t: 'el suegro', gen: 'm', alt: [{ t: 'la suegra', gen: 'f' }] },
+      en: { t: 'father-in-law', alt: [{ t: 'mother-in-law' }] },
+      fr: { t: 'le beau-père', gen: 'm', nota: 'También puede significar "padrastro"; el contexto decide.', alt: [{ t: 'la belle-mère', gen: 'f' }] },
+      it: { t: 'il suocero', gen: 'm', alt: [{ t: 'la suocera', gen: 'f' }] },
+      de: { t: 'der Schwiegervater', gen: 'm', pl: 'die Schwiegerväter', alt: [{ t: 'die Schwiegermutter', gen: 'f', pl: 'die Schwiegermütter', nota: 'la suegra' }] },
+      ja: { t: '義理の父', lec: 'ぎりのちち', rom: 'giri no chichi', nota: '義理の marca la familia política, por matrimonio.', alt: [{ t: '義理の母', lec: 'ぎりのはは', rom: 'giri no haha', nota: 'la suegra' }] },
+      ko: { t: '시아버지', rom: 'siabeoji', aprox: true, nota: 'Padre del esposo. No hay término neutro: depende de si el familiar es del lado del marido o de la mujer.', alt: [{ t: '장인', rom: 'jangin', nota: 'padre de la esposa' }, { t: '시어머니', rom: 'sieomeoni', nota: 'madre del esposo' }, { t: '장모', rom: 'jangmo', nota: 'madre de la esposa' }] },
+      zh: { t: '岳父', rom: 'yuèfù', aprox: true, nota: 'Padre de la esposa; formal pero estándar. No hay palabra neutra para los suegros.', alt: [{ t: '岳母', rom: 'yuèmǔ', nota: 'madre de la esposa' }, { t: '公公', rom: 'gōnggong', nota: 'padre del esposo' }, { t: '婆婆', rom: 'pópo', nota: 'madre del esposo' }] }
+    },
+    {
+      id: 'cunado', nivel: 3, sentido: 'cuñado o cuñada',
+      es: { t: 'el cuñado', gen: 'm', alt: [{ t: 'la cuñada', gen: 'f' }] },
+      en: { t: 'brother-in-law', alt: [{ t: 'sister-in-law' }] },
+      fr: { t: 'le beau-frère', gen: 'm', alt: [{ t: 'la belle-sœur', gen: 'f' }] },
+      it: { t: 'il cognato', gen: 'm', alt: [{ t: 'la cognata', gen: 'f' }] },
+      de: { t: 'der Schwager', gen: 'm', pl: 'die Schwäger', alt: [{ t: 'die Schwägerin', gen: 'f', pl: 'die Schwägerinnen', nota: 'la cuñada' }] },
+      ja: { t: '義理の兄', lec: 'ぎりのあに', rom: 'giri no ani', aprox: true, nota: 'Hermano político mayor. No hay término neutro: se elige por edad y sexo; 義理の marca la familia política.', alt: [{ t: '義理の弟', lec: 'ぎりのおとうと', rom: 'giri no otōto', nota: 'hermano político menor' }, { t: '義理の姉', lec: 'ぎりのあね', rom: 'giri no ane', nota: 'hermana política mayor' }, { t: '義理の妹', lec: 'ぎりのいもうと', rom: 'giri no imōto', nota: 'hermana política menor' }] },
+      ko: { t: '처남', rom: 'cheonam', aprox: true, nota: 'Hermano de la esposa. No hay término neutro: cambia con quién habla, la rama, el sexo y la edad.', alt: [{ t: '시누이', rom: 'sinui', nota: 'hermana del esposo' }, { t: '형부', rom: 'hyeongbu', nota: 'esposo de la hermana mayor, dicho por una mujer' }, { t: '처제', rom: 'cheoje', nota: 'hermana menor de la esposa' }] },
+      zh: { t: '姐夫', rom: 'jiěfu', aprox: true, nota: 'Esposo de la hermana mayor. No hay palabra neutra: cambia con rama, sexo y edad; los hermanos del esposo o de la esposa tienen otros nombres.', alt: [{ t: '妹夫', rom: 'mèifu', nota: 'esposo de la hermana menor' }, { t: '嫂子', rom: 'sǎozi', nota: 'esposa del hermano mayor' }] }
+    },
+    {
+      id: 'yerno', nivel: 3,
+      es: { t: 'el yerno', gen: 'm' },
+      en: 'son-in-law',
+      fr: { t: 'le gendre', gen: 'm' },
+      it: { t: 'il genero', gen: 'm' },
+      de: { t: 'der Schwiegersohn', gen: 'm', pl: 'die Schwiegersöhne' },
+      ja: { t: '義理の息子', lec: 'ぎりのむすこ', rom: 'giri no musuko', alt: [{ t: '婿', lec: 'むこ', rom: 'muko', nota: 'también "novio" en contextos de boda' }] },
+      ko: { t: '사위', rom: 'sawi' },
+      zh: { t: '女婿', rom: 'nǚxu' }
+    },
+    {
+      id: 'nuera', nivel: 3,
+      es: { t: 'la nuera', gen: 'f' },
+      en: 'daughter-in-law',
+      fr: { t: 'la belle-fille', gen: 'f', nota: 'También puede significar "hijastra"; el contexto decide.' },
+      it: { t: 'la nuora', gen: 'f' },
+      de: { t: 'die Schwiegertochter', gen: 'f', pl: 'die Schwiegertöchter' },
+      ja: { t: '義理の娘', lec: 'ぎりのむすめ', rom: 'giri no musume', alt: [{ t: '嫁', lec: 'よめ', rom: 'yome', nota: 'la mujer del hijo; también puede significar "esposa"' }] },
+      ko: { t: '며느리', rom: 'myeoneuri' },
+      zh: { t: '儿媳妇', rom: 'érxífu' }
+    },
+    {
+      id: 'novio', nivel: 2, grupo: 'Más familia', sentido: 'novio y novia',
+      nota: 'En alemán la palabra del novio es la misma que la del amigo: el lío se resuelve con el posesivo (mein Freund = mi novio; ein Freund von mir = un amigo).',
+      es: { t: 'el novio', gen: 'm', alt: [{ t: 'la novia', gen: 'f' }] },
+      en: { t: 'boyfriend', alt: [{ t: 'girlfriend' }] },
+      fr: { t: 'le petit ami', gen: 'm', alt: [{ t: 'la petite amie', gen: 'f' }, { t: 'le copain', gen: 'm', reg: 'informal', nota: 'lo más dicho; ojo: también vale "el amigo"' }] },
+      it: { t: 'il fidanzato', gen: 'm', nota: 'Vale novio y prometido: el contexto decide.', alt: [{ t: 'la fidanzata', gen: 'f' }, { t: 'il ragazzo', gen: 'm', reg: 'informal', nota: '"el chico", lo más dicho entre jóvenes' }] },
+      de: { t: 'der Freund', gen: 'm', pl: 'die Freunde', nota: 'Trampa: es la misma palabra que "amigo". Mein Freund = mi novio; ein Freund von mir = un amigo.', alt: [{ t: 'die Freundin', gen: 'f', pl: 'die Freundinnen', nota: 'la novia; el mismo lío con "amiga"' }] },
+      ja: { t: '彼氏', lec: 'かれし', rom: 'kareshi', alt: [{ t: '彼女', lec: 'かのじょ', rom: 'kanojo', nota: 'la novia; ojo: también es el pronombre "ella"' }] },
+      ko: { t: '남자친구', rom: 'namjachingu', lit: 'amigo hombre', alt: [{ t: '여자친구', rom: 'yeojachingu', nota: 'la novia' }] },
+      zh: { t: '男朋友', rom: 'nán péngyou', lit: 'amigo chico', alt: [{ t: '女朋友', rom: 'nǚ péngyou', nota: 'la novia' }] }
+    },
+    {
+      id: 'bebe', nivel: 2, grupo: 'Más familia',
+      es: { t: 'el bebé', gen: 'm', nota: 'Vale para niño y niña; también se oye la bebé.' },
+      en: 'baby',
+      fr: { t: 'le bébé', gen: 'm' },
+      it: { t: 'il bebè', gen: 'm', alt: [{ t: 'il bambino', gen: 'm', nota: 'el bebé o el niño pequeño en general' }] },
+      de: { t: 'das Baby', gen: 'n', pl: 'die Babys' },
+      ja: { t: '赤ちゃん', lec: 'あかちゃん', rom: 'akachan', nota: 'De 赤い (rojo) + el cariñoso -ちゃん: el recién nacido rojito.' },
+      ko: { t: '아기', rom: 'agi' },
+      zh: { t: '宝宝', rom: 'bǎobao', nota: 'Cariñosa y estándar a la vez.', alt: [{ t: '婴儿', rom: 'yīng\'ér', reg: 'cortes', nota: 'formal o escrita' }] }
+    },
+    {
+      id: 'mascota', nivel: 2, grupo: 'Más familia',
+      es: { t: 'la mascota', gen: 'f' },
+      en: 'pet',
+      fr: { t: "l'animal de compagnie", gen: 'm', lit: 'animal de compañía', nota: 'No hay palabra corta; en la vida real se nombra al animal: mon chien, mon chat…' },
+      it: { t: "l'animale domestico", gen: 'm', nota: 'Tampoco hay palabra corta asentada; cucciolo es el cachorro.' },
+      de: { t: 'das Haustier', gen: 'n', pl: 'die Haustiere', lit: 'animal de casa' },
+      ja: { t: 'ペット', rom: 'petto', nota: 'Préstamo directo del inglés pet.' },
+      ko: { t: '반려동물', rom: 'ballyeodongmul', lit: 'animal compañero', nota: 'La palabra moderna y respetuosa; la antigua 애완동물 (animal de mimos) se va dejando.', alt: [{ t: '펫', rom: 'pet', reg: 'informal', nota: 'el préstamo, cada vez más común' }] },
+      zh: { t: '宠物', rom: 'chǒngwù', lit: 'animal mimado' }
+    },
+    {
+      id: 'vecino', nivel: 2, grupo: 'Más familia',
+      es: { t: 'el vecino', gen: 'm', alt: [{ t: 'la vecina', gen: 'f' }] },
+      en: { t: 'neighbor', alt: [{ t: 'neighbour', zona: 'Reino Unido', nota: 'grafía británica' }] },
+      fr: { t: 'le voisin', gen: 'm', alt: [{ t: 'la voisine', gen: 'f' }] },
+      it: { t: 'il vicino', gen: 'm', nota: 'Completo: il vicino di casa.', alt: [{ t: 'la vicina', gen: 'f' }] },
+      de: { t: 'der Nachbar', gen: 'm', pl: 'die Nachbarn', alt: [{ t: 'die Nachbarin', gen: 'f', pl: 'die Nachbarinnen', nota: 'la vecina' }] },
+      ja: { t: '隣の人', lec: 'となりのひと', rom: 'tonari no hito', lit: 'la persona de al lado', aprox: true, nota: 'No hay una sola palabra de uso diario: 隣の人 es el de al lado; los del barrio, 近所の人 (kinjo no hito). 隣人 es escrita o formal.', alt: [{ t: '隣人', lec: 'りんじん', rom: 'rinjin', nota: 'formal o escrita' }] },
+      ko: { t: '이웃', rom: 'iut' },
+      zh: { t: '邻居', rom: 'línjū' }
+    },
+    {
+      id: 'gemelos', nivel: 2, grupo: 'Más familia',
+      es: { t: 'los gemelos', gen: 'm', nota: 'En el uso diario se mezcla con mellizos; los idénticos son los gemelos propiamente dichos.', alt: [{ t: 'los mellizos', gen: 'm', nota: 'mismo parto sin ser idénticos' }] },
+      en: 'twins',
+      fr: { t: 'les jumeaux', gen: 'm', nota: 'Si son niñas: les jumelles. Los idénticos: les vrais jumeaux.' },
+      it: { t: 'i gemelli', gen: 'm' },
+      de: { t: 'die Zwillinge', gen: 'pl', nota: 'Uno solo es der Zwilling. Los idénticos: eineiige Zwillinge (lit. de un huevo).' },
+      ja: { t: '双子', lec: 'ふたご', rom: 'futago', lit: 'dos niños' },
+      ko: { t: '쌍둥이', rom: 'ssangdungi' },
+      zh: { t: '双胞胎', rom: 'shuāngbāotāi', lit: 'pareja de un mismo vientre' }
+    },
+    {
+      id: 'prometido', nivel: 2, grupo: 'Más familia',
+      nota: 'En italiano no se separa novio de prometido: fidanzato vale para ambos. El inglés tomó prestado el francés fiancé con acento incluido.',
+      es: { t: 'el prometido', gen: 'm', alt: [{ t: 'la prometida', gen: 'f' }] },
+      en: { t: 'fiancé', nota: 'Préstamo del francés; la mujer se escribe fiancée y se pronuncia igual.', alt: [{ t: 'fiancée', nota: 'la prometida' }] },
+      fr: { t: 'le fiancé', gen: 'm', alt: [{ t: 'la fiancée', gen: 'f' }] },
+      it: { t: 'il fidanzato', gen: 'm', nota: 'La misma palabra que "novio": el italiano no los separa. Si hace falta precisar: fidanzato ufficiale.', alt: [{ t: 'la fidanzata', gen: 'f' }] },
+      de: { t: 'der Verlobte', gen: 'm', pl: 'die Verlobten', nota: 'Se flexiona como adjetivo: ein Verlobter, der Verlobte.', alt: [{ t: 'die Verlobte', gen: 'f', pl: 'die Verlobten', nota: 'la prometida' }] },
+      ja: { t: '婚約者', lec: 'こんやくしゃ', rom: 'kon\'yakusha', nota: 'No distingue sexo; 婚約 (kon\'yaku) es el compromiso.', alt: [{ t: 'フィアンセ', rom: 'fianse', nota: 'el préstamo del francés, muy visto en revistas y bodas' }] },
+      ko: { t: '약혼자', rom: 'yakhonja', nota: 'No distingue sexo; 약혼 es el compromiso matrimonial.' },
+      zh: { t: '未婚夫', rom: 'wèihūnfū', lit: 'esposo aún no casado', alt: [{ t: '未婚妻', rom: 'wèihūnqī', nota: 'la prometida' }] }
+    }
+  ]
+});

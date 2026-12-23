@@ -1,0 +1,287 @@
+/* Vocabulario · Cocina y menaje */
+LINGO.tema('menaje', {
+  rev: { es: 'repasado', en: 'repasado', fr: 'repasado', it: 'repasado', de: 'repasado', ja: 'repasado', ko: 'repasado', zh: 'repasado' },
+  claves: {
+    es: 'El vaso no tiene asa ni pie, la copa tiene pie y la taza tiene asa; en otros idiomas la frontera cae en otro sitio.',
+    de: 'Das Glas es el vaso de vidrio, die Tasse la taza con asa y der Becher un recipiente intermedio (vaso grande o mug); no son intercambiables.',
+    ja: 'Tres préstamos se reparten el terreno: コップ (koppu, del neerlandés kop) es el vaso de cada día, グラス (gurasu, del inglés glass) el de vidrio o para bebidas frías y カップ (kappu, de cup) la taza con asa.',
+    ko: '컵 (keop) cubre casi todo: vaso y taza. Para precisar se añade el material o el uso: 유리컵 (vaso de vidrio), 머그컵 (mug).',
+    zh: '杯子 (bēizi) es la palabra comodín para vaso, taza y copa; el tipo se precisa delante: 酒杯 copa de vino, 茶杯 taza de té.'
+  },
+  items: [
+    {
+      id: 'tenedor', nivel: 2,
+      es: { t: 'el tenedor', gen: 'm' },
+      en: 'fork',
+      fr: { t: 'la fourchette', gen: 'f' },
+      it: { t: 'la forchetta', gen: 'f' },
+      de: { t: 'die Gabel', gen: 'f', pl: 'die Gabeln' },
+      ja: { t: 'フォーク', rom: 'fōku' },
+      ko: { t: '포크', rom: 'pokeu' },
+      zh: { t: '叉子', rom: 'chāzi', nota: 'El sufijo 子 (-zi) aparece en muchos objetos cotidianos: 桌子 mesa, 椅子 silla.' }
+    },
+    {
+      id: 'cuchillo', nivel: 2,
+      es: { t: 'el cuchillo', gen: 'm' },
+      en: 'knife',
+      fr: { t: 'le couteau', gen: 'm' },
+      it: { t: 'il coltello', gen: 'm' },
+      de: { t: 'das Messer', gen: 'n', pl: 'die Messer', nota: 'El plural es igual que el singular: das Messer, die Messer.' },
+      ja: { t: 'ナイフ', rom: 'naifu' },
+      ko: { t: '나이프', rom: 'naipeu', alt: [{ t: '칼', rom: 'kal', nota: 'la palabra nativa, sobre todo para cuchillo de cocina' }] },
+      zh: { t: '刀子', rom: 'dāozi', alt: [{ t: '餐刀', rom: 'cāndāo', nota: 'cuchillo de mesa' }] }
+    },
+    {
+      id: 'cuchara', nivel: 2,
+      nota: 'En Corea la cuchara es cubierto de pleno derecho: el arroz y las sopas se comen con ella y los palillos son para el resto.',
+      es: { t: 'la cuchara', gen: 'f' },
+      en: 'spoon',
+      fr: { t: 'la cuillère', gen: 'f' },
+      it: { t: 'il cucchiaio', gen: 'm' },
+      de: { t: 'der Löffel', gen: 'm', pl: 'die Löffel' },
+      ja: { t: 'スプーン', rom: 'supūn', alt: [{ t: '匙', lec: 'さじ', rom: 'saji', nota: 'la palabra nativa, habitual al medir en recetas: 大さじ cucharada grande' }] },
+      ko: { t: '숟가락', rom: 'sutgarak', nota: 'Con ella se come el arroz; dejar los palillos clavados en el arroz está muy mal visto (recuerda a los ritos funerarios).' },
+      zh: { t: '勺子', rom: 'sháozi', alt: [{ t: '汤匙', rom: 'tāngchí', nota: 'cuchara de sopa' }] }
+    },
+    {
+      id: 'plato', nivel: 2, sentido: 'el recipiente, no la comida',
+      nota: 'En varios idiomas la misma palabra nombra el recipiente y el plato de comida; aquí va el objeto de la vajilla.',
+      es: { t: 'el plato', gen: 'm' },
+      en: 'plate',
+      fr: { t: "l'assiette", gen: 'f' },
+      it: { t: 'il piatto', gen: 'm', nota: 'Como en español, vale para el recipiente y para el plato de comida.' },
+      de: { t: 'der Teller', gen: 'm', pl: 'die Teller' },
+      ja: { t: '皿', lec: 'さら', rom: 'sara', nota: 'En la conversación se oye mucho お皿 (osara), con el お de cortesía.', alt: [{ t: 'お皿', lec: 'おさら', rom: 'osara' }] },
+      ko: { t: '접시', rom: 'jeopsi' },
+      zh: { t: '盘子', rom: 'pánzi' }
+    },
+    {
+      id: 'vaso', nivel: 2, sentido: 'sin asa ni pie, para beber',
+      ver: ['taza', 'copa'],
+      nota: 'La división vaso/taza/copa no coincide entre idiomas: cada lengua reparte los recipientes de beber a su manera.',
+      es: { t: 'el vaso', gen: 'm', nota: 'Sin asa ni pie. Con pie es una copa y con asa, una taza.' },
+      en: 'glass',
+      fr: { t: 'le verre', gen: 'm', nota: 'La misma palabra que el material vidrio y que la copa de vino en uso corriente.' },
+      it: { t: 'il bicchiere', gen: 'm' },
+      de: { t: 'das Glas', gen: 'n', pl: 'die Gläser', nota: 'Das Glas es también el material vidrio: el plural die Gläser se refiere casi siempre a los vasos.' },
+      ja: { t: 'コップ', rom: 'koppu', nota: 'El vaso de cada día, de cualquier material. グラス (gurasu) es de vidrio o para bebidas frías y カップ (kappu) tiene asa.', alt: [{ t: 'グラス', rom: 'gurasu', nota: 'vaso de vidrio, copa sin pie o vaso para bebidas frías' }] },
+      ko: { t: '컵', rom: 'keop', nota: 'Palabra comodín: vale para vaso y para taza. 유리잔 (yurijan) precisa el vaso de vidrio.', alt: [{ t: '유리잔', rom: 'yurijan', nota: 'vaso de vidrio' }] },
+      zh: { t: '杯子', rom: 'bēizi', nota: 'Palabra comodín para vaso, taza y copa. 玻璃杯 (bōlibēi) precisa el vaso de vidrio.', alt: [{ t: '玻璃杯', rom: 'bōlibēi', nota: 'vaso de vidrio' }] }
+    },
+    {
+      id: 'taza', nivel: 2, sentido: 'con asa, para café o té',
+      ver: ['vaso', 'copa'],
+      es: { t: 'la taza', gen: 'f' },
+      en: { t: 'cup', alt: [{ t: 'mug', nota: 'taza grande y gruesa, de desayuno' }] },
+      fr: { t: 'la tasse', gen: 'f' },
+      it: { t: 'la tazza', gen: 'f' },
+      de: { t: 'die Tasse', gen: 'f', pl: 'die Tassen', nota: 'Con asa, para café o té. Der Becher es un recipiente más informal: vaso grande, mug o vasito de plástico según el contexto.', alt: [{ t: 'der Becher', gen: 'm', pl: 'die Becher', nota: 'mug o vaso grande, a menudo sin asa' }] },
+      ja: { t: 'カップ', rom: 'kappu', nota: 'Suele ir en compuestos: コーヒーカップ (taza de café). La tacita japonesa de té, sin asa, es 湯飲み (yunomi).', alt: [{ t: '湯飲み', lec: 'ゆのみ', rom: 'yunomi', nota: 'taza cilíndrica sin asa para el té verde' }] },
+      ko: { t: '컵', rom: 'keop', nota: 'La misma palabra que para el vaso. 머그컵 (meogeukeop) es la taza tipo mug.', alt: [{ t: '머그컵', rom: 'meogeukeop', nota: 'taza grande tipo mug' }] },
+      zh: { t: '杯子', rom: 'bēizi', nota: 'La palabra comodín. Para la taza de verdad se precisa: 茶杯 (chábēi, de té) o 咖啡杯 (kāfēibēi, de café).', alt: [{ t: '茶杯', rom: 'chábēi', nota: 'taza de té' }] }
+    },
+    {
+      id: 'copa', nivel: 2, sentido: 'con pie, para vino',
+      ver: ['vaso', 'taza'],
+      es: { t: 'la copa', gen: 'f', nota: 'También «ir de copas» es salir a tomar algo; en ese sentido no se traduce por el recipiente.' },
+      en: { t: 'wine glass', nota: 'En inglés no hay palabra general para «copa»: se nombra la bebida: wine glass, champagne glass.' },
+      fr: { t: 'le verre à pied', gen: 'm', nota: 'Literalmente «vaso con pie». En el bar se pide un verre de vin y llega en copa.', alt: [{ t: 'le verre à vin', gen: 'm' }] },
+      it: { t: 'il calice', gen: 'm', alt: [{ t: 'il bicchiere da vino', gen: 'm', nota: 'el vaso de vino de todos los días' }] },
+      de: { t: 'das Weinglas', gen: 'n', pl: 'die Weingläser', nota: 'Como en inglés, se compone con la bebida: Weinglas, Sektglas.' },
+      ja: { t: 'ワイングラス', rom: 'wain gurasu', nota: 'Se compone con la bebida; no hay palabra general para «copa».' },
+      ko: { t: '와인잔', rom: 'wainjan', nota: '잔 (jan) es el recipiente para beber, sobre todo alcohol o té: 와인잔, 소주잔 (vasito de soju), 찻잔 (taza de té).' },
+      zh: { t: '酒杯', rom: 'jiǔbēi', alt: [{ t: '高脚杯', rom: 'gāojiǎobēi', lit: 'vaso de pie alto', nota: 'la copa de pie alto propiamente dicha' }] }
+    },
+    {
+      id: 'sarten', nivel: 2,
+      es: { t: 'la sartén', gen: 'f' },
+      en: { t: 'frying pan', alt: [{ t: 'skillet', zona: 'EE. UU.' }] },
+      fr: { t: 'la poêle', gen: 'f' },
+      it: { t: 'la padella', gen: 'f' },
+      de: { t: 'die Pfanne', gen: 'f', pl: 'die Pfannen', alt: [{ t: 'die Bratpfanne', gen: 'f', pl: 'die Bratpfannen' }] },
+      ja: { t: 'フライパン', rom: 'furaipan', nota: 'Préstamo de fry pan; la palabra estándar en Japón.' },
+      ko: { t: '프라이팬', rom: 'peuraipaen' },
+      zh: { t: '平底锅', rom: 'píngdǐguō', lit: 'cazuela de fondo plano', alt: [{ t: '煎锅', rom: 'jiānguō', lit: 'cazuela de freír' }] }
+    },
+    {
+      id: 'olla', nivel: 2, sentido: 'para cocer o guisar',
+      es: { t: 'la olla', gen: 'f', alt: [{ t: 'la cacerola', gen: 'f' }] },
+      en: 'pot',
+      fr: { t: 'la casserole', gen: 'f', nota: 'Falso amigo al revés: en inglés una casserole es una fuente de horno; en francés es el cazo u olla de mango de siempre. La olla grande con asas es la marmite o le faitout.', alt: [{ t: 'la marmite', gen: 'f', nota: 'olla grande con dos asas' }] },
+      it: { t: 'la pentola', gen: 'f' },
+      de: { t: 'der Topf', gen: 'm', pl: 'die Töpfe', alt: [{ t: 'der Kochtopf', gen: 'm', pl: 'die Kochtöpfe' }] },
+      ja: { t: '鍋', lec: 'なべ', rom: 'nabe', nota: 'También nombra los platos de cocción comunal que se hacen en la propia mesa: 鍋料理 (nabe-ryōri).' },
+      ko: { t: '냄비', rom: 'naembi' },
+      zh: { t: '锅', rom: 'guō', nota: 'Palabra base para casi todo recipiente de cocción: aparece en 平底锅 (sartén) y 火锅 (hotpot).' }
+    },
+    {
+      id: 'nevera', nivel: 2,
+      es: { t: 'la nevera', gen: 'f', alt: [{ t: 'el frigorífico', gen: 'm', nota: 'igual de habitual en España' }, { t: 'la heladera', gen: 'f', zona: 'Latinoamérica' }] },
+      en: { t: 'fridge', alt: [{ t: 'refrigerator', nota: 'la palabra completa, más formal' }] },
+      fr: { t: 'le frigo', gen: 'm', nota: 'Es lo que se dice siempre; réfrigérateur suena a catálogo.', alt: [{ t: 'le réfrigérateur', gen: 'm', nota: 'la palabra completa, formal' }] },
+      it: { t: 'il frigorifero', gen: 'm', alt: [{ t: 'il frigo', gen: 'm', reg: 'informal' }] },
+      de: { t: 'der Kühlschrank', gen: 'm', pl: 'die Kühlschränke', lit: 'armario de enfriar' },
+      ja: { t: '冷蔵庫', lec: 'れいぞうこ', rom: 'reizōko', lit: 'almacén de refrigerar' },
+      ko: { t: '냉장고', rom: 'naengjanggo', lit: 'almacén de refrigerar' },
+      zh: { t: '冰箱', rom: 'bīngxiāng', lit: 'caja de hielo' }
+    },
+    {
+      id: 'microondas', nivel: 3,
+      nota: 'Palabra invariable en plural en varios idiomas: los microondas, les micro-ondas, i microonde.',
+      es: { t: 'el microondas', gen: 'm', nota: 'Invariable en plural: los microondas.' },
+      en: { t: 'microwave', alt: [{ t: 'microwave oven', nota: 'el nombre completo' }] },
+      fr: { t: 'le micro-ondes', gen: 'm', nota: 'Invariable en plural: les micro-ondes.' },
+      it: { t: 'il microonde', gen: 'm', nota: 'Invariable en plural: i microonde.' },
+      de: { t: 'die Mikrowelle', gen: 'f', pl: 'die Mikrowellen', nota: 'Ojo al género: es femenino, a diferencia de lo que sugiere el español.' },
+      ja: { t: '電子レンジ', lec: 'でんしレンジ', rom: 'denshi renji', alt: [{ t: 'レンジ', rom: 'renji', nota: 'así se oye en la cocina: レンジでチンする, calentar en el microondas' }] },
+      ko: { t: '전자레인지', rom: 'jeonjareinji' },
+      zh: { t: '微波炉', rom: 'wēibōlú', lit: 'horno de microondas', alt: [{ t: '微波', rom: 'wēibō', nota: 'forma corta coloquial' }] }
+    },
+    {
+      id: 'horno', nivel: 2,
+      es: { t: 'el horno', gen: 'm' },
+      en: 'oven',
+      fr: { t: 'le four', gen: 'm' },
+      it: { t: 'il forno', gen: 'm', nota: 'En algunas regiones también es la panadería como local (vado al forno). Al forno es «al horno».' },
+      de: { t: 'der Ofen', gen: 'm', pl: 'die Öfen', alt: [{ t: 'der Backofen', gen: 'm', pl: 'die Backöfen', nota: 'precisa el horno de cocina; muy habitual' }] },
+      ja: { t: 'オーブン', rom: 'ōbun' },
+      ko: { t: '오븐', rom: 'obeun' },
+      zh: { t: '烤箱', rom: 'kǎoxiāng', lit: 'caja de asar' }
+    },
+    {
+      id: 'lavadora', nivel: 2,
+      es: { t: 'la lavadora', gen: 'f' },
+      en: { t: 'washing machine', alt: [{ t: 'washer', zona: 'EE. UU.' }] },
+      fr: { t: 'la machine à laver', gen: 'f', alt: [{ t: 'le lave-linge', gen: 'm', nota: '¡masculino!, aunque significa lo mismo; invariable en plural' }] },
+      it: { t: 'la lavatrice', gen: 'f' },
+      de: { t: 'die Waschmaschine', gen: 'f', pl: 'die Waschmaschinen' },
+      ja: { t: '洗濯機', lec: 'せんたくき', rom: 'sentakuki', lit: 'máquina de lavar ropa' },
+      ko: { t: '세탁기', rom: 'setakgi', lit: 'máquina de lavar ropa' },
+      zh: { t: '洗衣机', rom: 'xǐyījī', lit: 'máquina de lavar ropa' }
+    },
+    {
+      id: 'lavavajillas', nivel: 3,
+      nota: 'Invariable en plural en español, francés e italiano: los lavavajillas, les lave-vaisselle, le lavastoviglie.',
+      es: { t: 'el lavavajillas', gen: 'm', nota: 'Invariable: los lavavajillas. En España también es el detergente para fregar a mano.' },
+      en: 'dishwasher',
+      fr: { t: 'le lave-vaisselle', gen: 'm', nota: 'Invariable en plural: les lave-vaisselle.' },
+      it: { t: 'la lavastoviglie', gen: 'f', nota: 'Invariable en plural: le lavastoviglie. Ojo, es femenino.' },
+      de: { t: 'die Spülmaschine', gen: 'f', pl: 'die Spülmaschinen', alt: [{ t: 'der Geschirrspüler', gen: 'm', pl: 'die Geschirrspüler' }] },
+      ja: { t: '食洗機', lec: 'しょくせんき', rom: 'shokusenki', nota: 'La forma corta y cotidiana; el nombre completo es 食器洗浄機. No es un electrodoméstico tan universal como en España.', alt: [{ t: '食器洗浄機', lec: 'しょっきせんじょうき', rom: 'shokki senjōki', nota: 'el nombre completo' }] },
+      ko: { t: '식기세척기', rom: 'sikgisecheokgi', lit: 'máquina de lavar vajilla' },
+      zh: { t: '洗碗机', rom: 'xǐwǎnjī', lit: 'máquina de lavar platos' }
+    },
+    {
+      id: 'tabla-de-cortar', nivel: 3,
+      es: { t: 'la tabla de cortar', gen: 'f' },
+      en: { t: 'cutting board', alt: [{ t: 'chopping board', zona: 'Reino Unido' }] },
+      fr: { t: 'la planche à découper', gen: 'f' },
+      it: { t: 'il tagliere', gen: 'm' },
+      de: { t: 'das Schneidebrett', gen: 'n', pl: 'die Schneidebretter', alt: [{ t: 'das Brett', gen: 'n', pl: 'die Bretter', nota: 'en contexto de cocina se entiende' }] },
+      ja: { t: 'まな板', lec: 'まないた', rom: 'manaita' },
+      ko: { t: '도마', rom: 'doma' },
+      zh: { t: '砧板', rom: 'zhēnbǎn', alt: [{ t: '菜板', rom: 'càibǎn', nota: 'forma coloquial muy común' }] }
+    },
+    {
+      id: 'abrelatas', nivel: 3,
+      nota: 'Otro invariable en plural en las lenguas románicas: los abrelatas, les ouvre-boîtes, gli apriscatole.',
+      es: { t: 'el abrelatas', gen: 'm', nota: 'Invariable: los abrelatas.' },
+      en: { t: 'can opener', alt: [{ t: 'tin opener', zona: 'Reino Unido' }] },
+      fr: { t: "l'ouvre-boîte", gen: 'm', nota: 'Plural: des ouvre-boîtes (también se escribe l\'ouvre-boîtes en singular). Boîte es aquí la lata.' },
+      it: { t: "l'apriscatole", gen: 'm', nota: 'Invariable en plural: gli apriscatole.' },
+      de: { t: 'der Dosenöffner', gen: 'm', pl: 'die Dosenöffner', lit: 'abridor de latas' },
+      ja: { t: '缶切り', lec: 'かんきり', rom: 'kankiri', lit: 'corta-latas', nota: 'Muchas latas japonesas llevan anilla y no hace falta.' },
+      ko: { t: '캔따개', rom: 'kaenttage', lit: 'abridor de latas' },
+      zh: { t: '开罐器', rom: 'kāiguànqì', lit: 'aparato de abrir latas' }
+    },
+    {
+      id: 'palillos', nivel: 2, grupo: 'Más menaje',
+      nota: 'En Japón, Corea y China clavar los palillos verticales en el arroz es tabú: recuerda a las ofrendas a los muertos. En Japón además no se pasa comida de palillo a palillo (es rito de la cremación) ni se pincha la comida como con un pincho.',
+      es: { t: 'los palillos', gen: 'm', alt: [{ t: 'los palillos chinos', gen: 'm', nota: 'lo más dicho en España' }] },
+      en: 'chopsticks',
+      fr: { t: 'les baguettes', gen: 'f', nota: 'Sí, la misma palabra que el pan: el contexto manda. Una sola: la baguette.' },
+      it: { t: 'le bacchette', gen: 'f', nota: 'Uno solo: la bacchetta.' },
+      de: { t: 'die Essstäbchen', gen: 'pl', nota: 'Uno solo: das Essstäbchen (neutro).' },
+      ja: { t: '箸', lec: 'はし', rom: 'hashi', nota: 'En restaurantes de nivel hay reposapalillos (箸置き, hashioki): no los apoyes cruzados ni clavados. Los de un solo uso, que se parten: 割り箸 (waribashi).' },
+      ko: { t: '젓가락', rom: 'jeotgarak', nota: 'Los coreanos son de metal, planos y pesados: cuesta más manejarlos que los de madera. El arroz se come con cuchara; los palillos son para el resto.' },
+      zh: { t: '筷子', rom: 'kuàizi', nota: 'Regla número uno: no clavarlos verticales en el arroz, porque parece el incienso de los funerales. Tampoco señalar con ellos a nadie.' }
+    },
+    {
+      id: 'cuenco', nivel: 2, grupo: 'Más menaje',
+      es: { t: 'el cuenco', gen: 'm', alt: [{ t: 'el bol', gen: 'm', nota: 'muy habitual en la cocina' }, { t: 'el tazón', gen: 'm', nota: 'el de desayuno, más grande y a veces con asa' }] },
+      en: 'bowl',
+      fr: { t: 'le bol', gen: 'm' },
+      it: { t: 'la ciotola', gen: 'f' },
+      de: { t: 'die Schüssel', gen: 'f', pl: 'die Schüsseln' },
+      ja: { t: '茶碗', lec: 'ちゃわん', rom: 'chawan', lit: 'taza de té', nota: 'El cuenco de arroz, que sí se levanta hasta la boca al comer. El grande de ramen o donburi es 丼.', alt: [{ t: '丼', lec: 'どんぶり', rom: 'donburi', nota: 'el cuenco grande' }] },
+      ko: { t: '밥그릇', rom: 'bapgeureut', lit: 'cuenco de arroz', nota: 'En Corea el cuenco NO se levanta de la mesa, a diferencia de Japón: comer con el cuenco en la mano se ve raro.', alt: [{ t: '그릇', rom: 'geureut', nota: 'el cuenco o recipiente en general' }] },
+      zh: { t: '碗', rom: 'wǎn', nota: 'En China el cuenco de arroz sí se acerca a la boca, como en Japón.' }
+    },
+    {
+      id: 'servilleta', nivel: 2, grupo: 'Más menaje',
+      es: { t: 'la servilleta', gen: 'f' },
+      en: 'napkin',
+      fr: { t: 'la serviette', gen: 'f', nota: 'Ojo: también es el maletín de trabajo y la toalla en algunos usos.' },
+      it: { t: 'il tovagliolo', gen: 'm', nota: 'Ojo al género: masculino aunque la tovaglia (mantel) es femenina.' },
+      de: { t: 'die Serviette', gen: 'f', pl: 'die Servietten' },
+      ja: { t: 'ナプキン', rom: 'napukin', nota: 'En muchos restaurantes japoneses no hay servilleta: te dan una おしぼり (oshibori), la toallita húmeda caliente o fría, al sentarte.' },
+      ko: { t: '냅킨', rom: 'naepkin', alt: [{ t: '물티슈', rom: 'multisyu', nota: 'la toallita húmeda que hay en casi todos los restaurantes' }] },
+      zh: { t: '餐巾纸', rom: 'cānjīnzhǐ', lit: 'papel de comida', nota: 'En bastantes restaurantes chinos no las ponen gratis: el paquete de pañuelos se cobra aparte.' }
+    },
+    {
+      id: 'pajita', nivel: 2, grupo: 'Más menaje',
+      es: { t: 'la pajita', gen: 'f', alt: [{ t: 'el popote', gen: 'm', zona: 'México' }, { t: 'la cañita', gen: 'f', zona: 'Perú' }] },
+      en: { t: 'straw', alt: [{ t: 'drinking straw', nota: 'la forma explícita' }] },
+      fr: { t: 'la paille', gen: 'f', nota: 'La misma palabra que la paja del campo.' },
+      it: { t: 'la cannuccia', gen: 'f' },
+      de: { t: 'der Strohhalm', gen: 'm', pl: 'die Strohhalme', lit: 'brizna de paja', alt: [{ t: 'der Trinkhalm', gen: 'm', pl: 'die Trinkhalme' }] },
+      ja: { t: 'ストロー', rom: 'sutorō' },
+      ko: { t: '빨대', rom: 'ppalttae' },
+      zh: { t: '吸管', rom: 'xīguǎn', lit: 'tubo de sorber' }
+    },
+    {
+      id: 'tetera', nivel: 2, grupo: 'Más menaje',
+      es: { t: 'la tetera', gen: 'f' },
+      en: 'teapot',
+      fr: { t: 'la théière', gen: 'f' },
+      it: { t: 'la teiera', gen: 'f' },
+      de: { t: 'die Teekanne', gen: 'f', pl: 'die Teekannen', lit: 'jarra de té' },
+      ja: { t: '急須', lec: 'きゅうす', rom: 'kyūsu', nota: 'La tetera japonesa de asa lateral, pensada para té verde; la occidental es ティーポット.', alt: [{ t: 'ティーポット', rom: 'tīpotto' }] },
+      ko: { t: '찻주전자', rom: 'chatjujeonja', lit: 'pava de té', alt: [{ t: '티포트', rom: 'tipoteu' }] },
+      zh: { t: '茶壶', rom: 'cháhú', lit: 'jarra de té' }
+    },
+    {
+      id: 'cafetera', nivel: 2, grupo: 'Más menaje', sentido: 'el recipiente o aparato de hacer café',
+      es: { t: 'la cafetera', gen: 'f', nota: 'En España evoca la italiana de toda la vida, la de aluminio de dos cuerpos.' },
+      en: { t: 'coffee pot', alt: [{ t: 'coffee maker', nota: 'la máquina eléctrica' }, { t: 'moka pot', nota: 'la italiana de dos cuerpos' }] },
+      fr: { t: 'la cafetière', gen: 'f' },
+      it: { t: 'la caffettiera', gen: 'f', nota: 'Objeto de culto en Italia: es la moka, patrimonio doméstico nacional.', alt: [{ t: 'la moka', gen: 'f' }] },
+      de: { t: 'die Kaffeekanne', gen: 'f', pl: 'die Kaffeekannen', nota: 'El recipiente; la máquina es die Kaffeemaschine y la italiana, der Espressokocher.', alt: [{ t: 'die Kaffeemaschine', gen: 'f', pl: 'die Kaffeemaschinen', nota: 'la máquina eléctrica' }, { t: 'der Espressokocher', gen: 'm', pl: 'die Espressokocher', nota: 'la de tipo moka' }] },
+      ja: { t: 'コーヒーポット', rom: 'kōhī potto', alt: [{ t: 'コーヒーメーカー', rom: 'kōhī mēkā', nota: 'la máquina' }] },
+      ko: { t: '커피메이커', rom: 'keopimeikeo', aprox: true, nota: 'La cafetera tipo moka no es habitual en Corea (모카포트, mokapoteu, es su nombre); lo común es la máquina o el café instantáneo.' },
+      zh: { t: '咖啡壶', rom: 'kāfēihú', lit: 'jarra de café', alt: [{ t: '咖啡机', rom: 'kāfēijī', nota: 'la máquina de café' }] }
+    },
+    {
+      id: 'jarra', nivel: 2, grupo: 'Más menaje', sentido: 'recipiente con asa para servir agua, vino, cerveza',
+      es: { t: 'la jarra', gen: 'f' },
+      en: { t: 'pitcher', alt: [{ t: 'jug', zona: 'Reino Unido' }] },
+      fr: { t: 'le pichet', gen: 'm', alt: [{ t: 'la carafe', gen: 'f', nota: 'sin asa o de cuello fino; la de agua del restaurante' }] },
+      it: { t: 'la caraffa', gen: 'f', alt: [{ t: 'la brocca', gen: 'f', nota: 'la jarra clásica con asa' }] },
+      de: { t: 'der Krug', gen: 'm', pl: 'die Krüge' },
+      ja: { t: '水差し', lec: 'みずさし', rom: 'mizusashi', lit: 'servidor de agua', alt: [{ t: 'ピッチャー', rom: 'pitchā', nota: 'préstamo del inglés' }] },
+      ko: { t: '주전자', rom: 'jujeonja', aprox: true, nota: 'Pava de metal que también hace de jarra: en los restaurantes coreanos el agua o el caldo llegan en una. El recipiente tipo jarra moderno se llama 물병 o 피처.', alt: [{ t: '피처', rom: 'picheo', nota: 'préstamo de pitcher' }] },
+      zh: { t: '水壶', rom: 'shuǐhú', lit: 'jarra de agua', nota: 'Cubre jarra y pava; la jarra de cristal de servir es 玻璃壶.' }
+    },
+    {
+      id: 'bandeja', nivel: 2, grupo: 'Más menaje',
+      es: { t: 'la bandeja', gen: 'f' },
+      en: 'tray',
+      fr: { t: 'le plateau', gen: 'm', nota: 'La misma palabra que el altiplano geográfico y el plató de televisión.' },
+      it: { t: 'il vassoio', gen: 'm' },
+      de: { t: 'das Tablett', gen: 'n', pl: 'die Tabletts', nota: 'Ojo: no tiene nada que ver con la pastilla, que es die Tablette con -e.' },
+      ja: { t: 'お盆', lec: 'おぼん', rom: 'obon', nota: 'La bandeja lacada japonesa; se escribe igual que el Bon, la fiesta de los antepasados, pero son palabras distintas. La de cafetería: トレー.', alt: [{ t: 'トレー', rom: 'torē', nota: 'la de cafetería o fast-food' }] },
+      ko: { t: '쟁반', rom: 'jaengban' },
+      zh: { t: '托盘', rom: 'tuōpán', lit: 'plato que se sostiene' }
+    }
+  ]
+});

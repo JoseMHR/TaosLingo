@@ -1,0 +1,17 @@
+{
+  "name": "taoslingo",
+  "version": "1.0.0",
+  "description": "Compara ocho idiomas concepto a concepto (A1 y A2): frases, vocabulario, gramática, diálogos y alfabetos con audio. Web estática, sin dependencias.",
+  "private": true,
+  "license": "MIT",
+  "author": "José Manuel Heredia Reyes",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "revisar": "node _herramientas/revisar.js",
+    "auditar": "node _herramientas/auditar.js",
+    "probar": "node _herramientas/probar.js",
+    "probar:todo": "node _herramientas/probar.js --todos",
+    "validar": "node _herramientas/revisar.js && node _herramientas/auditar.js",
+    "servir": "python3 -m http.server 8642"
+  }
+}

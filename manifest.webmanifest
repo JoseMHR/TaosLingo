@@ -1,0 +1,16 @@
+{
+  "name": "TaosLingo",
+  "short_name": "TaosLingo",
+  "description": "Lo imprescindible de cada idioma, comparado lado a lado: frases, vocabulario, estructuras, diálogos y alfabetos con audio.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#061538",
+  "theme_color": "#061538",
+  "icons": [
+    { "src": "app/icono.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "app/icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "app/icono-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

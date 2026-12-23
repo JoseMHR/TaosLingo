@@ -1,0 +1,285 @@
+/* Vocabulario · Emociones */
+LINGO.tema('emociones', {
+  claves: {
+    es: 'Son adjetivos: concuerdan con quien habla (contento/contenta, cansado/cansada). Aquí va la forma masculina; la femenina solo se muestra en el primero.',
+    fr: 'También concuerdan en género (content/contente, fatigué/fatiguée); la -e final muchas veces no cambia el sonido, pero sí la escritura.',
+    it: 'Misma regla: contento/contenta, stanco/stanca. Los acabados en -e (triste, felice) no cambian con el género.',
+    de: 'No cambian tras ser/estar: "ich bin müde", "sie ist müde", igual para todos.',
+    ja: 'Los adjetivos se comportan casi como verbos: llevan el tiempo dentro (嬉しかった = estaba contento). Para hablar cortés basta añadir です.',
+    ko: 'Los adjetivos conjugan como verbos: aquí van en presente cortés (-해요), que es lo que de verdad se dice.',
+    zh: 'Para afirmar cómo estás casi siempre hace falta 很 delante (我很高兴): no añade "muy", solo hace natural la frase.'
+  },
+  rev: { es: 'repasado', en: 'repasado', fr: 'repasado', it: 'repasado', de: 'repasado', ja: 'repasado', ko: 'repasado', zh: 'repasado' },
+  items: [
+    {
+      id: 'contento', nivel: 1, sentido: 'feliz, alegre',
+      es: { t: 'contento', ej: 'Estoy muy contento con mi trabajo.', alt: [{ t: 'contenta', nota: 'si quien habla es mujer; así con todos los de esta lista' }, { t: 'feliz', nota: 'más pleno y duradero' }] },
+      en: { t: 'happy', ej: 'I\'m very happy with my job.' },
+      fr: { t: 'content', ej: 'Je suis content de mon travail.', alt: [{ t: 'contente', nota: 'si quien habla es mujer; se pronuncia igual' }, { t: 'heureux', nota: 'feliz, más fuerte' }] },
+      it: { t: 'contento', ej: 'Sono contento del mio lavoro.', alt: [{ t: 'contenta', nota: 'si quien habla es mujer' }, { t: 'felice', nota: 'feliz; no cambia con el género' }] },
+      de: { t: 'glücklich', ej: 'Ich bin sehr glücklich.', nota: 'También significa "afortunado".', alt: [{ t: 'froh', nota: 'contento por algo concreto' }] },
+      ja: { t: '嬉しい', lec: 'うれしい', rom: 'ureshii', ej: '会えて嬉しいです。', ejrom: 'aete ureshii desu', nota: 'Cortés: 嬉しいです (ureshii desu).', alt: [{ t: '幸せ', lec: 'しあわせ', rom: 'shiawase', nota: 'feliz, más duradero' }] },
+      ko: { t: '행복해요', rom: 'haengbokhaeyo', ej: '요즘 정말 행복해요.', ejrom: 'yojeum jeongmal haengbokhaeyo', nota: 'Presente cortés; la raíz es 행복하다.', alt: [{ t: '기뻐요', rom: 'gippeoyo', nota: 'alegre por algo concreto' }] },
+      zh: { t: '高兴', rom: 'gāoxìng', ej: '我今天很高兴。', ejrom: 'wǒ jīntiān hěn gāoxìng', alt: [{ t: '开心', rom: 'kāixīn', nota: 'coloquial, muy dicho' }] }
+    },
+    {
+      id: 'triste', nivel: 1,
+      es: { t: 'triste', ej: 'Hoy estoy un poco triste.', nota: 'No cambia con el género.' },
+      en: { t: 'sad', ej: 'I feel sad today.' },
+      fr: { t: 'triste', ej: 'Elle est triste aujourd\'hui.', nota: 'No cambia con el género.' },
+      it: { t: 'triste', ej: 'Oggi sono un po\' triste.', nota: 'No cambia con el género.' },
+      de: { t: 'traurig', ej: 'Ich bin heute traurig.' },
+      ja: { t: '悲しい', lec: 'かなしい', rom: 'kanashii', ej: 'とても悲しいです。', ejrom: 'totemo kanashii desu' },
+      ko: { t: '슬퍼요', rom: 'seulpeoyo', ej: '오늘은 좀 슬퍼요.', ejrom: 'oneureun jom seulpeoyo' },
+      zh: { t: '难过', rom: 'nánguò', ej: '我有点儿难过。', ejrom: 'wǒ yǒudiǎnr nánguò', alt: [{ t: '伤心', rom: 'shāngxīn', lit: 'herido-corazón' }] }
+    },
+    {
+      id: 'cansado', nivel: 1,
+      es: { t: 'cansado', ej: 'Hoy estoy muy cansado.' },
+      en: { t: 'tired', ej: 'I\'m really tired today.' },
+      fr: { t: 'fatigué', ej: 'Je suis très fatigué ce soir.' },
+      it: { t: 'stanco', ej: 'Stasera sono molto stanco.' },
+      de: { t: 'müde', ej: 'Ich bin heute sehr müde.', pron: 'múde' },
+      ja: { t: '疲れた', lec: 'つかれた', rom: 'tsukareta', lit: 'me he cansado', ej: '今日はとても疲れました。', ejrom: 'kyō wa totemo tsukaremashita', nota: 'El estado de cansancio se dice en forma pasada; 疲れている también vale.' },
+      ko: { t: '피곤해요', rom: 'pigonhaeyo', ej: '오늘 너무 피곤해요.', ejrom: 'oneul neomu pigonhaeyo' },
+      zh: { t: '累', rom: 'lèi', ej: '我今天很累。', ejrom: 'wǒ jīntiān hěn lèi' }
+    },
+    {
+      id: 'nervioso', nivel: 1,
+      es: { t: 'nervioso', ej: 'Estoy nervioso por el examen.' },
+      en: { t: 'nervous', ej: 'I\'m nervous about the exam.' },
+      fr: { t: 'nerveux', ej: 'Je suis nerveux avant l\'examen.', alt: [{ t: 'stressé', nota: 'por estrés o antes de algo importante' }] },
+      it: { t: 'nervoso', ej: 'Sono nervoso per l\'esame.', nota: 'También "irritado": el contexto decide.' },
+      de: { t: 'nervös', ej: 'Ich bin nervös wegen der Prüfung.' },
+      ja: { t: '緊張している', lec: 'きんちょうしている', rom: 'kinchō shite iru', lit: 'estando en tensión', ej: '明日は試験なので緊張しています。', ejrom: 'ashita wa shiken na node kinchō shite imasu' },
+      ko: { t: '긴장돼요', rom: 'ginjangdwaeyo', lit: 'se me tensa', ej: '시험 때문에 긴장돼요.', ejrom: 'siheom ttaemune ginjangdwaeyo' },
+      zh: { t: '紧张', rom: 'jǐnzhāng', ej: '考试前我很紧张。', ejrom: 'kǎoshì qián wǒ hěn jǐnzhāng' }
+    },
+    {
+      id: 'preocupado', nivel: 1,
+      es: { t: 'preocupado', ej: 'Estoy preocupado por mi madre.' },
+      en: { t: 'worried', ej: 'I\'m worried about my mother.' },
+      fr: { t: 'inquiet', ej: 'Je suis inquiet pour ma mère.', pron: 'anquié', alt: [{ t: 'préoccupé', nota: 'más por algo concreto' }] },
+      it: { t: 'preoccupato', ej: 'Sono preoccupato per mia madre.' },
+      de: { t: 'besorgt', ej: 'Ich bin besorgt um meine Mutter.', nota: '"Me preocupa": ich mache mir Sorgen.' },
+      ja: { t: '心配', lec: 'しんぱい', rom: 'shinpai', ej: '母のことが心配です。', ejrom: 'haha no koto ga shinpai desu', nota: 'Es sustantivo: estoy preocupado = 心配です / 心配している.', alt: [{ t: '心配している', lec: 'しんぱいしている', rom: 'shinpai shite iru' }] },
+      ko: { t: '걱정돼요', rom: 'geokjeongdwaeyo', ej: '엄마가 걱정돼요.', ejrom: 'eommaga geokjeongdwaeyo', nota: 'La raíz es 걱정되다; "no te preocupes": 걱정하지 마세요.' },
+      zh: { t: '担心', rom: 'dānxīn', ej: '我很担心我妈妈。', ejrom: 'wǒ hěn dānxīn wǒ māma', nota: 'Es más bien verbo: 我很担心 = estoy preocupado.' }
+    },
+    {
+      id: 'enfadado', nivel: 2,
+      es: { t: 'enfadado', alt: [{ t: 'enojado', zona: 'Latinoamérica' }] },
+      en: 'angry',
+      fr: { t: 'fâché', alt: [{ t: 'en colère', nota: 'sin concordancia: "elle est en colère"' }] },
+      it: { t: 'arrabbiato' },
+      de: { t: 'wütend', nota: 'Muy enfadado; para el enfado normal se dice sauer o ärgerlich.', alt: [{ t: 'sauer', reg: 'informal', lit: 'agrio' }] },
+      ja: { t: '怒っている', lec: 'おこっている', rom: 'okotte iru', lit: 'estando enfadado', nota: 'El estado se dice con 〜ている; 怒った (okotta) es "se enfadó".' },
+      ko: { t: '화나요', rom: 'hwanayo', lit: 'me sale enfado', nota: 'También 화가 나요; el enfado "te viene", no lo "estás".' },
+      zh: { t: '生气', rom: 'shēngqì', lit: 'nace-energía' }
+    },
+    {
+      id: 'estresado', nivel: 2,
+      es: { t: 'estresado' },
+      en: { t: 'stressed', alt: [{ t: 'stressed out', reg: 'informal' }] },
+      fr: { t: 'stressé' },
+      it: { t: 'stressato' },
+      de: { t: 'gestresst', alt: [{ t: 'im Stress', nota: '"ando con estrés", muy dicho' }] },
+      ja: { t: 'ストレスがたまっている', rom: 'sutoresu ga tamatte iru', lit: 'el estrés se me acumula', nota: 'El estrés "se acumula"; no hay adjetivo propio.' },
+      ko: { t: '스트레스 받아요', rom: 'seuteureseu badayo', lit: 'recibo estrés', nota: 'Se dice con el verbo "recibir": 스트레스를 받다.' },
+      zh: { t: '压力很大', rom: 'yālì hěn dà', lit: 'la presión es grande', nota: 'No hay adjetivo; se habla de "presión" (压力).' }
+    },
+    {
+      id: 'ilusionado', nivel: 2, sentido: 'emocionado, con ilusión',
+      nota: 'Trampa clásica: en inglés "excited" es inocente, pero en español y francés "excitado/excité" suele tener carga sexual. En francés se evita y en inglés se usa sin miedo.',
+      es: { t: 'ilusionado', alt: [{ t: 'emocionado', nota: 'también "conmovido"' }] },
+      en: { t: 'excited', nota: 'No confundir con el español "excitado" (excitación sexual): excited es inocente y muy usado.' },
+      fr: { t: 'enthousiaste', nota: 'Trampa: "excité" en francés suele sonar a excitación sexual o nerviosismo; se evita para "con ilusión".', alt: [{ t: 'impatient', nota: 'si es por algo que esperas' }] },
+      it: { t: 'emozionato', alt: [{ t: 'entusiasta', gen: 'mf', nota: 'no cambia: il/la entusiasta' }] },
+      de: { t: 'aufgeregt', nota: 'Vale para ilusión y para nerviosismo: el contexto decide.', alt: [{ t: 'gespannt', nota: 'expectante, por algo que viene' }] },
+      ja: { t: 'ワクワクしている', rom: 'wakuwaku shite iru', nota: 'ワクワク es la onomatopeya del corazón acelerado por ilusión; no tiene equivalente directo.', alt: [{ t: '楽しみにしている', lec: 'たのしみにしている', rom: 'tanoshimi ni shite iru', nota: 'esperando algo con ganas' }] },
+      ko: { t: '신나요', rom: 'sinnayo', alt: [{ t: '설레요', rom: 'seolleyo', nota: 'con el corazón acelerado por ilusión, muy coreano' }] },
+      zh: { t: '兴奋', rom: 'xīngfèn', alt: [{ t: '期待', rom: 'qīdài', nota: 'con expectación por algo' }] }
+    },
+    {
+      id: 'sorprendido', nivel: 2,
+      es: { t: 'sorprendido' },
+      en: 'surprised',
+      fr: { t: 'surpris' },
+      it: { t: 'sorpreso' },
+      de: { t: 'überrascht' },
+      ja: { t: '驚いた', lec: 'おどろいた', rom: 'odoroita', nota: 'El momento de la sorpresa; como estado, 驚いている.', alt: [{ t: 'びっくりした', rom: 'bikkuri shita', reg: 'informal', nota: 'lo más dicho' }] },
+      ko: { t: '놀랐어요', rom: 'nollasseoyo', nota: 'La sorpresa se dice en pasado: "me he sorprendido".' },
+      zh: { t: '吃惊', rom: 'chījīng', lit: 'comer-susto', alt: [{ t: '惊讶', rom: 'jīngyà', nota: 'más escrito' }] }
+    },
+    {
+      id: 'aburrido', nivel: 2, sentido: 'que se aburre',
+      nota: 'Trampa en inglés y japonés: la persona está bored / 退屈している, pero la cosa es boring / つまらない. "I am boring" significa que eres un pesado.',
+      es: { t: 'aburrido', nota: 'La persona que se aburre y también la cosa pesada.' },
+      en: { t: 'bored', nota: 'La persona. La cosa es boring: "I am boring" = soy un pesado.', alt: [{ t: 'boring', nota: 'la cosa que aburre' }] },
+      fr: { t: 'je m\'ennuie', lit: 'me aburro', aprox: true, nota: 'Lo que se dice de verdad. Ojo: «je suis ennuyé» se entiende sobre todo como «estoy en un apuro, me sabe mal». La cosa que aburre: ennuyeux.', alt: [{ t: 'ennuyeux', nota: 'la cosa que aburre' }] },
+      it: { t: 'annoiato', alt: [{ t: 'noioso', nota: 'la cosa que aburre' }] },
+      de: { t: 'gelangweilt', nota: 'Más natural: mir ist langweilig (estoy aburrido). La cosa: langweilig.', alt: [{ t: 'langweilig', nota: 'la cosa que aburre' }] },
+      ja: { t: '退屈している', lec: 'たいくつしている', rom: 'taikutsu shite iru', alt: [{ t: 'つまらない', rom: 'tsumaranai', nota: 'la cosa que aburre' }] },
+      ko: { t: '지루해요', rom: 'jiruhaeyo', alt: [{ t: '심심해요', rom: 'simsimhaeyo', nota: 'sin nada que hacer' }] },
+      zh: { t: '无聊', rom: 'wúliáo', nota: 'Vale para la persona y para la cosa.' }
+    },
+    {
+      id: 'avergonzado', nivel: 2, sentido: 'con vergüenza',
+      es: { t: 'avergonzado', alt: [{ t: 'apenado', zona: 'Latinoamérica' }] },
+      en: { t: 'embarrassed', nota: 'Trampa para hispanohablantes: "embarazada" es pregnant; embarrassed es avergonzado.', alt: [{ t: 'ashamed', nota: 'más fuerte, con culpa' }] },
+      fr: { t: 'gêné', nota: 'Lo más dicho para la vergüenza social. Femenino: gênée.', alt: [{ t: 'embarrassé', nota: 'incómodo, en un apuro' }, { t: 'honteux', nota: 'con vergüenza fuerte, con culpa (honte)' }] },
+      it: { t: 'imbarazzato' },
+      de: { t: 'verlegen', nota: 'Por torpeza social; con culpa o deshonra: beschämt.', alt: [{ t: 'beschämt', nota: 'más fuerte' }] },
+      ja: { t: '恥ずかしい', lec: 'はずかしい', rom: 'hazukashii', nota: 'Adjetivo: vale para "estoy avergonzado" y para "qué vergüenza".' },
+      ko: { t: '부끄러워요', rom: 'bukkeureowoyo', alt: [{ t: '창피해요', rom: 'changpihaeyo', nota: 'vergüenza ante los demás, de quedar en ridículo' }] },
+      zh: { t: '不好意思', rom: 'bù hǎoyìsi', lit: 'no buen-significado', nota: 'Vale también para pedir perdón levemente.', alt: [{ t: '尴尬', rom: 'gāngà', nota: 'incómodo, violento' }] }
+    },
+    {
+      id: 'tranquilo', nivel: 2, sentido: 'calmado, relajado',
+      es: { t: 'tranquilo', alt: [{ t: 'relajado' }] },
+      en: { t: 'calm', alt: [{ t: 'relaxed' }] },
+      fr: { t: 'calme', nota: 'No cambia con el género.', alt: [{ t: 'détendu', nota: 'relajado' }] },
+      it: { t: 'tranquillo', alt: [{ t: 'rilassato' }] },
+      de: { t: 'ruhig', alt: [{ t: 'entspannt', nota: 'relajado' }] },
+      ja: { t: '落ち着いている', lec: 'おちついている', rom: 'ochitsuite iru', lit: 'estando asentado', alt: [{ t: 'リラックスしている', rom: 'rirakkusu shite iru', nota: 'relajado, préstamo' }] },
+      ko: { t: '편안해요', rom: 'pyeonanhaeyo', alt: [{ t: '차분해요', rom: 'chabunhaeyo', nota: 'sereno, de carácter' }] },
+      zh: { t: '放松', rom: 'fàngsōng', nota: 'Relajado; tranquilo de ánimo: 平静 (píngjìng).', alt: [{ t: '平静', rom: 'píngjìng' }] }
+    },
+    {
+      id: 'orgulloso', nivel: 2,
+      nota: 'Orgulloso puede ser positivo (satisfecho) o negativo (arrogante); varios idiomas separan mejor esos dos matices.',
+      es: { t: 'orgulloso' },
+      en: 'proud',
+      fr: { t: 'fier', nota: 'Femenino: fière.' },
+      it: { t: 'orgoglioso' },
+      de: 'stolz',
+      ja: { t: '誇りに思う', lec: 'ほこりにおもう', rom: 'hokori ni omou', nota: 'Es verbal: "sentirse orgulloso"; como estado, 誇りに思っている.' },
+      ko: { t: '자랑스러워요', rom: 'jarangseureowoyo' },
+      zh: { t: '骄傲', rom: 'jiāo\'ào', nota: 'Puede ser positivo o "arrogante"; el contexto decide.', alt: [{ t: '自豪', rom: 'zìháo', nota: 'orgullo positivo, más formal' }] }
+    },
+    {
+      id: 'celoso', nivel: 2, sentido: 'con celos',
+      es: { t: 'celoso' },
+      en: { t: 'jealous', nota: 'Vale para celos de pareja y, muchas veces, para envidia; envious es solo envidia.' },
+      fr: { t: 'jaloux', nota: 'Femenino: jalouse.' },
+      it: { t: 'geloso' },
+      de: 'eifersüchtig',
+      ja: { t: '嫉妬している', lec: 'しっとしている', rom: 'shitto shite iru' },
+      ko: { t: '질투해요', rom: 'jiltuhaeyo' },
+      zh: { t: '嫉妒', rom: 'jídù', alt: [{ t: '吃醋', rom: 'chīcù', lit: 'comer vinagre', nota: 'celos de pareja, muy dicho' }] }
+    },
+    {
+      id: 'aliviado', nivel: 2,
+      es: { t: 'aliviado' },
+      en: 'relieved',
+      fr: { t: 'soulagé', nota: 'Femenino: soulagée.' },
+      it: { t: 'sollevato' },
+      de: 'erleichtert',
+      ja: { t: '安心している', lec: 'あんしんしている', rom: 'anshin shite iru', lit: 'estando tranquilo', alt: [{ t: 'ほっとしている', rom: 'hotto shite iru', nota: 'más coloquial' }] },
+      ko: { t: '안심돼요', rom: 'ansimdwaeyo', nota: 'La raíz es 안심되다; también se dice 마음이 놓여요.' },
+      zh: { t: '放心', rom: 'fàngxīn', lit: 'soltar corazón' }
+    },
+    {
+      id: 'decepcionado', nivel: 2,
+      es: { t: 'decepcionado' },
+      en: 'disappointed',
+      fr: { t: 'déçu', nota: 'Femenino: déçue.' },
+      it: { t: 'deluso' },
+      de: 'enttäuscht',
+      ja: { t: 'がっかりしている', rom: 'gakkari shite iru', nota: 'Lo más natural para la decepción del momento.', alt: [{ t: '失望している', lec: 'しつぼうしている', rom: 'shitsubō shite iru', nota: 'más fuerte o formal' }] },
+      ko: { t: '실망했어요', rom: 'silmanghaesseoyo', nota: 'Igual que la sorpresa, suele decirse en pasado: "me he decepcionado".' },
+      zh: { t: '失望', rom: 'shīwàng' }
+    },
+    {
+      id: 'miedo', nivel: 2, grupo: 'Más emociones', sentido: 'el miedo / tener miedo',
+      nota: 'En español, francés e italiano el miedo "se tiene" (tener/avoir/avere); en japonés, coreano y chino se expresa con adjetivos o verbos, no con un sustantivo.',
+      es: { t: 'el miedo', gen: 'm', nota: '"Tener miedo", no "estar miedo".' },
+      en: { t: 'fear', nota: 'Como sustantivo suena formal; lo que se dice de verdad es I\'m scared / I\'m afraid.', alt: [{ t: 'to be scared', nota: 'tener miedo, la forma hablada' }] },
+      fr: { t: 'la peur', gen: 'f', nota: 'Tener miedo: avoir peur.' },
+      it: { t: 'la paura', gen: 'f', nota: 'Tener miedo: avere paura.' },
+      de: { t: 'die Angst', gen: 'f', pl: 'die Ängste', nota: '"Tener miedo": Angst haben.' },
+      ja: { t: '怖い', lec: 'こわい', rom: 'kowai', nota: 'El miedo se dice con adjetivo: 怖い vale "tengo miedo" y "da miedo". El sustantivo es formal.', alt: [{ t: '恐怖', lec: 'きょうふ', rom: 'kyōfu', nota: 'el miedo como sustantivo, formal o escrito' }] },
+      ko: { t: '무서워요', rom: 'museowoyo', nota: 'Se dice con el adjetivo-verbo 무섭다; no hace falta sustantivo.', alt: [{ t: '공포', rom: 'gongpo', nota: 'el miedo como sustantivo, más fuerte o formal' }] },
+      zh: { t: '害怕', rom: 'hàipà', nota: 'Es verbo/adjetivo: 我很害怕 = tengo miedo.', alt: [{ t: '恐惧', rom: 'kǒngjù', nota: 'el miedo como sustantivo, formal' }] }
+    },
+    {
+      id: 'amor', nivel: 2, grupo: 'Más emociones', sentido: 'el amor',
+      es: { t: 'el amor', gen: 'm' },
+      en: 'love',
+      fr: { t: "l'amour", gen: 'm' },
+      it: { t: "l'amore", gen: 'm' },
+      de: { t: 'die Liebe', gen: 'f', sinpl: true, nota: 'Casi siempre en singular.' },
+      ja: { t: '愛', lec: 'あい', rom: 'ai', nota: '"Te quiero" casi no se dice con 愛: entre parejas lo natural es 好き (suki).', alt: [{ t: '恋', lec: 'こい', rom: 'koi', nota: 'el amor romántico, el enamoramiento' }] },
+      ko: { t: '사랑', rom: 'sarang', nota: '"Te quiero" sí se dice mucho: 사랑해요 (saranghaeyo).' },
+      zh: { t: '爱', rom: 'ài', nota: 'El carácter simplificado perdió el corazón 心 que lleva el tradicional 愛.' }
+    },
+    {
+      id: 'feliz', nivel: 2, grupo: 'Más emociones',
+      nota: 'Feliz apunta a una dicha más plena y duradera que contento; varios idiomas no separan los dos matices con palabras distintas.',
+      es: { t: 'feliz', nota: 'No cambia con el género: feliz/felices.' },
+      en: 'happy',
+      fr: { t: 'heureux', nota: 'Femenino: heureuse.' },
+      it: { t: 'felice', nota: 'No cambia con el género.' },
+      de: { t: 'glücklich', nota: 'La misma palabra que para "contento": el alemán no separa la alegría del momento de la felicidad duradera (y además vale "afortunado").' },
+      ja: { t: '幸せ', lec: 'しあわせ', rom: 'shiawase', nota: 'La felicidad plena; 嬉しい (ureshii) es la alegría puntual por algo.' },
+      ko: { t: '행복해요', rom: 'haengbokhaeyo', nota: 'La misma palabra que para "contento": en el habla diaria no se separan las dos escalas.' },
+      zh: { t: '幸福', rom: 'xìngfú', nota: 'La felicidad plena y duradera; 高兴/开心 es la alegría del momento.' }
+    },
+    {
+      id: 'solo', nivel: 2, grupo: 'Más emociones', sentido: 'sentirse solo, en soledad',
+      nota: 'Ojo al matiz: no es lo mismo estar solo (circunstancia) que sentirse solo (emoción). Inglés, alemán, japonés y coreano usan palabras distintas para cada cosa.',
+      es: { t: 'solo', nota: 'Estar solo (circunstancia) y sentirse solo (emoción) comparten palabra.' },
+      en: { t: 'lonely', nota: 'La emoción. Alone es solo la circunstancia, sin carga triste.', alt: [{ t: 'alone', nota: 'sin compañía' }] },
+      fr: { t: 'seul', nota: 'Vale para ambos matices; sentirse solo: se sentir seul.' },
+      it: { t: 'solo', nota: 'Vale para ambos matices; sentirse solo: sentirsi solo (mi sento solo).' },
+      de: { t: 'einsam', nota: 'La emoción: solo y triste. Allein es solo la circunstancia de estar sin nadie.', alt: [{ t: 'allein', nota: 'sin compañía, sin carga emocional' }] },
+      ja: { t: '寂しい', lec: 'さびしい', rom: 'sabishii', nota: 'La soledad que se siente y se echa de menos. Estar físicamente solo: 一人 (hitori).', alt: [{ t: '一人', lec: 'ひとり', rom: 'hitori', nota: 'solo, sin compañía' }] },
+      ko: { t: '외로워요', rom: 'oerowoyo', nota: 'La soledad sentida; estar solo físicamente: 혼자 (honja).', alt: [{ t: '혼자', rom: 'honja', nota: 'solo, sin compañía' }] },
+      zh: { t: '孤独', rom: 'gūdú', nota: 'Estar solo sin más: 一个人 (yí ge rén).', alt: [{ t: '寂寞', rom: 'jìmò', nota: 'la soledad que aburre o entristece' }] }
+    },
+    {
+      id: 'enamorado', nivel: 2, grupo: 'Más emociones',
+      es: { t: 'enamorado' },
+      en: { t: 'in love', nota: 'No es un adjetivo suelto: se dice con in love. He is in love (with her).' },
+      fr: { t: 'amoureux', nota: 'Femenino: amoureuse. Se construye con de: elle est amoureuse de lui.' },
+      it: { t: 'innamorato' },
+      de: { t: 'verliebt', nota: 'Se usa con sein: ich bin verliebt. ¿En quién?: in sie verliebt.' },
+      ja: { t: '恋している', lec: 'こいしている', rom: 'koi shite iru', lit: 'estando en amor', nota: '恋 (koi) es el amor romántico; el estado se dice con 〜ている.' },
+      ko: { t: '사랑에 빠졌어요', rom: 'sarange ppajyeosseoyo', lit: 'he caído en el amor', nota: 'Enamorarse es "caer": 빠지다. Como estado: 사랑에 빠져 있어요.' },
+      zh: { t: '恋爱', rom: 'liàn\'ài', aprox: true, nota: 'No hay adjetivo exacto: 恋爱 es la relación amorosa (谈恋爱, salir con alguien). "Me he enamorado de él": 我爱上他了 (wǒ àishàng tā le).' }
+    },
+    {
+      id: 'asustado', nivel: 2, grupo: 'Más emociones',
+      es: { t: 'asustado' },
+      en: { t: 'scared', alt: [{ t: 'frightened', nota: 'un poco más formal' }] },
+      fr: { t: 'effrayé', nota: 'En la conversación es más natural avoir peur (tener miedo).', alt: [{ t: 'apeuré' }] },
+      it: { t: 'spaventato', alt: [{ t: 'impaurito' }] },
+      de: { t: 'erschrocken', nota: 'El susto del momento. Con miedo más duradero: ängstlich.', alt: [{ t: 'ängstlich', nota: 'temeroso, con miedo' }] },
+      ja: { t: '怖がっている', lec: 'こわがっている', rom: 'kowagatte iru', nota: 'Se usa sobre todo para describir a otra persona; de uno mismo se dice 怖い (kowai).', alt: [{ t: 'びっくりした', rom: 'bikkuri shita', nota: 'el susto del momento, compartido con la sorpresa' }] },
+      ko: { t: '놀랐어요', rom: 'nollasseoyo', nota: 'La misma palabra que "sorprendido": el susto y la sorpresa se cubren con 놀라다; el contexto decide.', alt: [{ t: '무서워요', rom: 'museowoyo', nota: 'si es miedo duradero' }] },
+      zh: { t: '害怕', rom: 'hàipà', nota: 'La misma palabra que "tener miedo": el estado de susto y el miedo no se separan. Para el susto puntual: 吓了一跳 (xiàle yí tiào).' }
+    },
+    {
+      id: 'confundido', nivel: 2, grupo: 'Más emociones',
+      es: { t: 'confundido' },
+      en: { t: 'confused', nota: 'La persona. Confusing es la cosa que confunde: the instructions are confusing.' },
+      fr: { t: 'perdu', nota: 'Lo más dicho: «je suis perdu» (no entiendo nada). Ojo: «je suis confus» dicho de una persona suele significar «lo siento, estoy apurado».', alt: [{ t: 'confus', nota: 'de una persona, sobre todo «apurado, avergonzado»; de una cosa, «confuso»' }] },
+      it: { t: 'confuso' },
+      de: { t: 'verwirrt', alt: [{ t: 'durcheinander', reg: 'informal', nota: 'con la cabeza hecha un lío' }] },
+      ja: { t: '混乱している', lec: 'こんらんしている', rom: 'konran shite iru' },
+      ko: { t: '혼란스러워요', rom: 'hollanseureowoyo', alt: [{ t: '헷갈려요', rom: 'hetgallyeoyo', nota: 'lo más dicho: sin distinguir A de B' }] },
+      zh: { t: '困惑', rom: 'kùnhuò', alt: [{ t: '糊涂', rom: 'hútu', reg: 'informal', nota: 'confundido, despistado' }] }
+    },
+    {
+      id: 'agradecido', nivel: 2, grupo: 'Más emociones',
+      es: { t: 'agradecido' },
+      en: { t: 'grateful', alt: [{ t: 'thankful' }] },
+      fr: { t: 'reconnaissant', nota: 'Falso amigo: reconnaissant no es "reconocido", es agradecido.' },
+      it: { t: 'grato', alt: [{ t: 'riconoscente', nota: 'más formal' }] },
+      de: 'dankbar',
+      ja: { t: '感謝している', lec: 'かんしゃしている', rom: 'kansha shite iru', nota: 'El agradecimiento se vive más como acto (感謝する, agradecer) que como estado; 感謝 es la raíz del "gracias" formal.' },
+      ko: { t: '감사해요', rom: 'gamsahaeyo', nota: 'La misma raíz del "gracias" formal: 감사합니다.' },
+      zh: { t: '感激', rom: 'gǎnjī', alt: [{ t: '感谢', rom: 'gǎnxiè', nota: 'vale también para agradecer y dar las gracias' }] }
+    }
+  ]
+});

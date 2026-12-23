@@ -1,0 +1,358 @@
+/* Vocabulario · El cuerpo */
+LINGO.tema('cuerpo', {
+  claves: {
+    es: 'Con el cuerpo no se usa posesivo: se dice "me duele LA cabeza", no "mi cabeza". En inglés es justo al revés: "my head hurts".',
+    en: 'Al contrario que en español, el posesivo sí se usa: "I wash MY hands", nunca "the hands".',
+    it: 'Varias partes pares se vuelven femeninas en plural: il braccio → le braccia, l\'orecchio → le orecchie, il ginocchio → le ginocchia.',
+    fr: 'El pelo se dice en plural (les cheveux) y varios plurales son irregulares: l\'œil → les yeux, le genou → les genoux.',
+    ja: '足 (ashi) vale para "pierna" y para "pie": el contexto decide. El pelo y los dientes tampoco suelen llevar posesivo.',
+    zh: 'Muchas partes llevan el sufijo -子 (-zi) o van en dos caracteres: 鼻子, 耳朵, 头发. El posesivo es opcional y a menudo se omite: 我头疼, me duele la cabeza.'
+  },
+  rev: { es: 'repasado', en: 'repasado', fr: 'repasado', it: 'repasado', de: 'repasado', ja: 'repasado', ko: 'repasado', zh: 'repasado' },
+  items: [
+    {
+      id: 'cabeza', nivel: 1,
+      es: { t: 'la cabeza', gen: 'f', ej: 'Me duele la cabeza.' },
+      en: { t: 'head', ej: 'My head hurts.' },
+      fr: { t: 'la tête', gen: 'f', ej: 'J\'ai mal à la tête.' },
+      it: { t: 'la testa', gen: 'f', ej: 'Mi fa male la testa.', alt: [{ t: 'il capo', gen: 'm', nota: 'formal o anatómico; también "el jefe"' }] },
+      de: { t: 'der Kopf', gen: 'm', pl: 'die Köpfe', ej: 'Mir tut der Kopf weh.' },
+      ja: { t: '頭', lec: 'あたま', rom: 'atama', ej: '頭が痛いです。', ejrom: 'atama ga itai desu', nota: '"Me duele la cabeza": 頭が痛い (atama ga itai), sin posesivo.' },
+      ko: { t: '머리', rom: 'meori', ej: '머리가 아파요.', ejrom: 'meoriga apayo', nota: 'También el pelo de la cabeza y la mente ("buena cabeza").' },
+      zh: { t: '头', rom: 'tóu', ej: '我头疼。', ejrom: 'wǒ tóu téng' }
+    },
+    {
+      id: 'mano', nivel: 1,
+      es: { t: 'la mano', gen: 'f', ej: 'Levanta la mano.' },
+      en: { t: 'hand', ej: 'Raise your hand.' },
+      fr: { t: 'la main', gen: 'f', ej: 'Lève la main.' },
+      it: { t: 'la mano', gen: 'f', ej: 'Alza la mano.', nota: 'Femenino a pesar de la -o; plural: le mani.' },
+      de: { t: 'die Hand', gen: 'f', pl: 'die Hände', ej: 'Heb die Hand.' },
+      ja: { t: '手', lec: 'て', rom: 'te', ej: '手を上げてください。', ejrom: 'te o agete kudasai', nota: 'También el brazo en muchas expresiones.' },
+      ko: { t: '손', rom: 'son', ej: '손을 들어 주세요.', ejrom: 'soneul deureo juseyo' },
+      zh: { t: '手', rom: 'shǒu', ej: '请举手。', ejrom: 'qǐng jǔ shǒu' }
+    },
+    {
+      id: 'ojo', nivel: 1,
+      es: { t: 'el ojo', gen: 'm', ej: 'Cierra un ojo.' },
+      en: { t: 'eye', ej: 'Close one eye.' },
+      fr: { t: 'l\'œil', gen: 'm', ej: 'Ferme un œil.', nota: 'Plural irregular: les yeux.' },
+      it: { t: 'l\'occhio', gen: 'm', ej: 'Chiudi un occhio.' },
+      de: { t: 'das Auge', gen: 'n', pl: 'die Augen', ej: 'Schließ ein Auge.' },
+      ja: { t: '目', lec: 'め', rom: 'me', ej: '目を閉じてください。', ejrom: 'me o tojite kudasai' },
+      ko: { t: '눈', rom: 'nun', ej: '눈을 감아 주세요.', ejrom: 'nuneul gama juseyo', nota: 'También significa "nieve": el contexto decide.' },
+      zh: { t: '眼睛', rom: 'yǎnjing', ej: '请闭上眼睛。', ejrom: 'qǐng bì shàng yǎnjing', nota: 'Un solo ojo también es 眼睛 (一只眼睛); 眼 suelto es más escrito o de expresiones: 眨眼, parpadear.' }
+    },
+    {
+      id: 'pie', nivel: 1,
+      es: { t: 'el pie', gen: 'm', ej: 'Me duele el pie derecho.' },
+      en: { t: 'foot', ej: 'My right foot hurts.', nota: 'Plural irregular: feet.' },
+      fr: { t: 'le pied', gen: 'm', ej: 'J\'ai mal au pied droit.' },
+      it: { t: 'il piede', gen: 'm', ej: 'Mi fa male il piede destro.' },
+      de: { t: 'der Fuß', gen: 'm', pl: 'die Füße', ej: 'Mein rechter Fuß tut weh.' },
+      ja: { t: '足', lec: 'あし', rom: 'ashi', ej: '右足が痛いです。', ejrom: 'migiashi ga itai desu', nota: 'Vale para "pie" y para "pierna".' },
+      ko: { t: '발', rom: 'bal', ej: '오른쪽 발이 아파요.', ejrom: 'oreunjjok bari apayo' },
+      zh: { t: '脚', rom: 'jiǎo', ej: '我的右脚疼。', ejrom: 'wǒ de yòu jiǎo téng', nota: 'En estándar es el pie; en algunos dialectos del sur también puede referirse a la pierna.' }
+    },
+    {
+      id: 'boca', nivel: 1,
+      es: { t: 'la boca', gen: 'f', ej: 'Abre la boca.' },
+      en: { t: 'mouth', ej: 'Open your mouth.' },
+      fr: { t: 'la bouche', gen: 'f', ej: 'Ouvre la bouche.' },
+      it: { t: 'la bocca', gen: 'f', ej: 'Apri la bocca.' },
+      de: { t: 'der Mund', gen: 'm', pl: 'die Münder', ej: 'Mach den Mund auf.' },
+      ja: { t: '口', lec: 'くち', rom: 'kuchi', ej: '口を開けてください。', ejrom: 'kuchi o akete kudasai' },
+      ko: { t: '입', rom: 'ip', ej: '입을 벌려 주세요.', ejrom: 'ibeul beollyeo juseyo' },
+      zh: { t: '嘴', rom: 'zuǐ', ej: '请张嘴。', ejrom: 'qǐng zhāng zuǐ', alt: [{ t: '嘴巴', rom: 'zuǐba' }] }
+    },
+    {
+      id: 'espalda', nivel: 1,
+      es: { t: 'la espalda', gen: 'f', ej: 'Me duele la espalda.' },
+      en: { t: 'back', ej: 'My back hurts.' },
+      fr: { t: 'le dos', gen: 'm', ej: 'J\'ai mal au dos.' },
+      it: { t: 'la schiena', gen: 'f', ej: 'Mi fa male la schiena.', nota: 'Lo cotidiano es la schiena; il dorso es formal o anatómico.' },
+      de: { t: 'der Rücken', gen: 'm', pl: 'die Rücken', ej: 'Mir tut der Rücken weh.' },
+      ja: { t: '背中', lec: 'せなか', rom: 'senaka', ej: '背中が痛いです。', ejrom: 'senaka ga itai desu', nota: '背 (se) también es la espalda, pero sobre todo significa "estatura": 背が高い, ser alto.' },
+      ko: { t: '등', rom: 'deung', ej: '등이 아파요.', ejrom: 'deungi apayo' },
+      zh: { t: '背', rom: 'bèi', ej: '我背疼。', ejrom: 'wǒ bèi téng', alt: [{ t: '后背', rom: 'hòubèi' }] }
+    },
+    {
+      id: 'corazon', nivel: 1,
+      es: { t: 'el corazón', gen: 'm', ej: 'El corazón late fuerte.' },
+      en: { t: 'heart', ej: 'The heart beats fast.' },
+      fr: { t: 'le cœur', gen: 'm', ej: 'Le cœur bat fort.' },
+      it: { t: 'il cuore', gen: 'm', ej: 'Il cuore batte forte.' },
+      de: { t: 'das Herz', gen: 'n', pl: 'die Herzen', ej: 'Das Herz schlägt schnell.' },
+      ja: { t: '心臓', lec: 'しんぞう', rom: 'shinzō', ej: '心臓がドキドキします。', ejrom: 'shinzō ga dokidoki shimasu', nota: 'El órgano. El "corazón" figurado (sentimientos) es 心 (kokoro).', alt: [{ t: '心', lec: 'こころ', rom: 'kokoro', nota: 'el corazón figurado' }] },
+      ko: { t: '심장', rom: 'simjang', ej: '심장이 빨리 뛰어요.', ejrom: 'simjangi ppalli ttwieoyo', nota: 'El órgano. El figurado: 마음 (maeum).', alt: [{ t: '마음', rom: 'maeum', nota: 'el corazón figurado' }] },
+      zh: { t: '心脏', rom: 'xīnzàng', ej: '心脏跳得很快。', ejrom: 'xīnzàng tiào de hěn kuài', nota: 'El órgano; en figurado basta 心 (xīn).' }
+    },
+    {
+      id: 'cara', nivel: 2,
+      es: { t: 'la cara', gen: 'f' },
+      en: 'face',
+      fr: { t: 'le visage', gen: 'm', alt: [{ t: 'la figure', gen: 'f', reg: 'informal' }] },
+      it: { t: 'la faccia', gen: 'f', alt: [{ t: 'il viso', gen: 'm', nota: 'más cuidado; habitual en cosmética y descripciones' }] },
+      de: { t: 'das Gesicht', gen: 'n', pl: 'die Gesichter' },
+      ja: { t: '顔', lec: 'かお', rom: 'kao' },
+      ko: { t: '얼굴', rom: 'eolgul' },
+      zh: { t: '脸', rom: 'liǎn', nota: 'También el "prestigio" (perder la cara: 丢脸).' }
+    },
+    {
+      id: 'ojos', nivel: 2, sentido: 'en plural',
+      es: { t: 'los ojos', gen: 'm' },
+      en: 'eyes',
+      fr: { t: 'les yeux', gen: 'm', nota: 'Plural irregular de l\'œil; con enlace: les yeux [le.zjø].' },
+      it: { t: 'gli occhi', gen: 'm' },
+      de: { t: 'die Augen', gen: 'pl', nota: 'El singular es das Auge (neutro): un ojo.' },
+      ja: { t: '目', lec: 'め', rom: 'me', nota: 'Sin plural: 目 es "ojo" y "ojos".' },
+      ko: { t: '눈', rom: 'nun', nota: 'Sin marca de plural necesaria.' },
+      zh: { t: '眼睛', rom: 'yǎnjing', nota: 'Ya vale para uno o dos; no hay forma de plural.' }
+    },
+    {
+      id: 'oreja', nivel: 2,
+      es: { t: 'la oreja', gen: 'f' },
+      en: 'ear',
+      fr: { t: 'l\'oreille', gen: 'f' },
+      it: { t: 'l\'orecchio', gen: 'm', nota: 'Masculino, pero el plural es femenino: le orecchie.' },
+      de: { t: 'das Ohr', gen: 'n', pl: 'die Ohren' },
+      ja: { t: '耳', lec: 'みみ', rom: 'mimi' },
+      ko: { t: '귀', rom: 'gwi' },
+      zh: { t: '耳朵', rom: 'ěrduo' }
+    },
+    {
+      id: 'nariz', nivel: 2,
+      es: { t: 'la nariz', gen: 'f' },
+      en: 'nose',
+      fr: { t: 'le nez', gen: 'm' },
+      it: { t: 'il naso', gen: 'm' },
+      de: { t: 'die Nase', gen: 'f', pl: 'die Nasen' },
+      ja: { t: '鼻', lec: 'はな', rom: 'hana', nota: 'Homófono de 花 (hana, flor): el contexto decide.' },
+      ko: { t: '코', rom: 'ko' },
+      zh: { t: '鼻子', rom: 'bízi' }
+    },
+    {
+      id: 'diente', nivel: 2,
+      es: { t: 'el diente', gen: 'm', nota: 'Muela: la muela.' },
+      en: { t: 'tooth', nota: 'Plural irregular: teeth.' },
+      fr: { t: 'la dent', gen: 'f' },
+      it: { t: 'il dente', gen: 'm' },
+      de: { t: 'der Zahn', gen: 'm', pl: 'die Zähne' },
+      ja: { t: '歯', lec: 'は', rom: 'ha' },
+      ko: { t: '이', rom: 'i', alt: [{ t: '치아', rom: 'chia', nota: 'término de dentista' }] },
+      zh: { t: '牙齿', rom: 'yáchǐ' }
+    },
+    {
+      id: 'pelo', nivel: 2,
+      es: { t: 'el pelo', gen: 'm' },
+      en: { t: 'hair', nota: 'Incontable: "my hair is long", sin -s.' },
+      fr: { t: 'les cheveux', gen: 'm', nota: 'Se dice casi siempre en plural; un solo pelo: un cheveu.' },
+      it: { t: 'i capelli', gen: 'm', nota: 'En plural; un solo pelo: il capello.' },
+      de: { t: 'das Haar', gen: 'n', pl: 'die Haare', nota: 'En plural "die Haare" es lo habitual para el pelo de la cabeza.' },
+      ja: { t: '髪', lec: 'かみ', rom: 'kami', alt: [{ t: '髪の毛', lec: 'かみのけ', rom: 'kami no ke', nota: 'el pelo como conjunto' }] },
+      ko: { t: '머리카락', rom: 'meorikarak', alt: [{ t: '머리', rom: 'meori', nota: 'coloquial, el pelo de la cabeza' }] },
+      zh: { t: '头发', rom: 'tóufa', nota: 'Incontable: no se pluraliza.' }
+    },
+    {
+      id: 'cuello', nivel: 2,
+      es: { t: 'el cuello', gen: 'm' },
+      en: 'neck',
+      fr: { t: 'le cou', gen: 'm', nota: 'La parte de atrás: la nuque.' },
+      it: { t: 'il collo', gen: 'm' },
+      de: { t: 'der Hals', gen: 'm', pl: 'die Hälse', nota: 'También la garganta: "me duele la garganta" = der Hals tut weh.' },
+      ja: { t: '首', lec: 'くび', rom: 'kubi' },
+      ko: { t: '목', rom: 'mok', nota: 'También la garganta.' },
+      zh: { t: '脖子', rom: 'bózi' }
+    },
+    {
+      id: 'hombro', nivel: 2,
+      es: { t: 'el hombro', gen: 'm' },
+      en: 'shoulder',
+      fr: { t: 'l\'épaule', gen: 'f' },
+      it: { t: 'la spalla', gen: 'f' },
+      de: { t: 'die Schulter', gen: 'f', pl: 'die Schultern' },
+      ja: { t: '肩', lec: 'かた', rom: 'kata' },
+      ko: { t: '어깨', rom: 'eokkae' },
+      zh: { t: '肩膀', rom: 'jiānbǎng' }
+    },
+    {
+      id: 'brazo', nivel: 2,
+      es: { t: 'el brazo', gen: 'm' },
+      en: 'arm',
+      fr: { t: 'le bras', gen: 'm', nota: 'La -s no se pronuncia.' },
+      it: { t: 'il braccio', gen: 'm', nota: 'El plural cambia a femenino: le braccia.' },
+      de: { t: 'der Arm', gen: 'm', pl: 'die Arme' },
+      ja: { t: '腕', lec: 'うで', rom: 'ude' },
+      ko: { t: '팔', rom: 'pal' },
+      zh: { t: '胳膊', rom: 'gēbo', alt: [{ t: '手臂', rom: 'shǒubì', nota: 'más escrito' }] }
+    },
+    {
+      id: 'dedo', nivel: 2,
+      es: { t: 'el dedo', gen: 'm', nota: 'Vale para la mano y el pie.' },
+      en: { t: 'finger', nota: 'Solo de la mano; el del pie es "toe".', alt: [{ t: 'toe', nota: 'el dedo del pie' }] },
+      fr: { t: 'le doigt', gen: 'm', nota: 'El del pie: le doigt de pied (o l\'orteil).', alt: [{ t: 'l\'orteil', gen: 'm', nota: 'el dedo del pie' }] },
+      it: { t: 'il dito', gen: 'm', nota: 'Plural femenino: le dita. Vale para mano y pie.' },
+      de: { t: 'der Finger', gen: 'm', pl: 'die Finger', nota: 'El del pie: der Zeh (die Zehen).', alt: [{ t: 'der Zeh', gen: 'm', pl: 'die Zehen', nota: 'el dedo del pie' }] },
+      ja: { t: '指', lec: 'ゆび', rom: 'yubi', nota: 'Vale para la mano y el pie: 足の指 (ashi no yubi) es el del pie.' },
+      ko: { t: '손가락', rom: 'songarak', lit: 'tira de la mano', alt: [{ t: '발가락', rom: 'balgarak', nota: 'el dedo del pie' }] },
+      zh: { t: '手指', rom: 'shǒuzhǐ', alt: [{ t: '脚趾', rom: 'jiǎozhǐ', nota: 'el dedo del pie' }] }
+    },
+    {
+      id: 'pecho', nivel: 2,
+      es: { t: 'el pecho', gen: 'm' },
+      en: 'chest',
+      fr: { t: 'la poitrine', gen: 'f' },
+      it: { t: 'il petto', gen: 'm' },
+      de: { t: 'die Brust', gen: 'f', pl: 'die Brüste' },
+      ja: { t: '胸', lec: 'むね', rom: 'mune' },
+      ko: { t: '가슴', rom: 'gaseum', nota: 'También el "corazón" figurado en muchas canciones y frases.' },
+      zh: { t: '胸', rom: 'xiōng', alt: [{ t: '胸口', rom: 'xiōngkǒu', nota: 'la zona del pecho' }] }
+    },
+    {
+      id: 'estomago', nivel: 2, sentido: 'la barriga',
+      es: { t: 'el estómago', gen: 'm', alt: [{ t: 'la barriga', gen: 'f', reg: 'informal' }, { t: 'la tripa', gen: 'f', reg: 'informal' }] },
+      en: { t: 'stomach', alt: [{ t: 'belly', reg: 'informal', nota: 'la barriga' }, { t: 'tummy', reg: 'informal', nota: 'infantil' }] },
+      fr: { t: 'le ventre', gen: 'm', nota: 'La barriga; el órgano: l\'estomac.', alt: [{ t: 'l\'estomac', gen: 'm', nota: 'el órgano' }] },
+      it: { t: 'la pancia', gen: 'f', nota: 'La barriga; el órgano: lo stomaco.', alt: [{ t: 'lo stomaco', gen: 'm', nota: 'el órgano' }] },
+      de: { t: 'der Bauch', gen: 'm', pl: 'die Bäuche', nota: 'La barriga; "me duele el estómago" se dice casi siempre con Bauch.', alt: [{ t: 'der Magen', gen: 'm', pl: 'die Mägen', nota: 'el órgano' }] },
+      ja: { t: 'お腹', lec: 'おなか', rom: 'onaka', nota: 'Con お- cortés; es lo que se dice para "me duele la barriga".', alt: [{ t: '腹', lec: 'はら', rom: 'hara', nota: 'sin cortesía, más directo' }] },
+      ko: { t: '배', rom: 'bae', nota: 'También "barco" y "pera": tres homófonos.' },
+      zh: { t: '肚子', rom: 'dùzi', alt: [{ t: '胃', rom: 'wèi', nota: 'el órgano' }] }
+    },
+    {
+      id: 'pierna', nivel: 2,
+      es: { t: 'la pierna', gen: 'f' },
+      en: 'leg',
+      fr: { t: 'la jambe', gen: 'f' },
+      it: { t: 'la gamba', gen: 'f' },
+      de: { t: 'das Bein', gen: 'n', pl: 'die Beine' },
+      ja: { t: '足', lec: 'あし', rom: 'ashi', nota: 'La misma palabra que "pie".' },
+      ko: { t: '다리', rom: 'dari', nota: 'También significa "puente": el contexto decide.' },
+      zh: { t: '腿', rom: 'tuǐ' }
+    },
+    {
+      id: 'rodilla', nivel: 2,
+      es: { t: 'la rodilla', gen: 'f' },
+      en: 'knee',
+      fr: { t: 'le genou', gen: 'm', nota: 'Plural irregular: les genoux.' },
+      it: { t: 'il ginocchio', gen: 'm', nota: 'Plural femenino: le ginocchia.' },
+      de: { t: 'das Knie', gen: 'n', pl: 'die Knie' },
+      ja: { t: '膝', lec: 'ひざ', rom: 'hiza' },
+      ko: { t: '무릎', rom: 'mureup' },
+      zh: { t: '膝盖', rom: 'xīgài' }
+    },
+    {
+      id: 'piel', nivel: 2,
+      es: { t: 'la piel', gen: 'f' },
+      en: 'skin',
+      fr: { t: 'la peau', gen: 'f' },
+      it: { t: 'la pelle', gen: 'f' },
+      de: { t: 'die Haut', gen: 'f', pl: 'die Häute' },
+      ja: { t: '肌', lec: 'はだ', rom: 'hada', alt: [{ t: '皮膚', lec: 'ひふ', rom: 'hifu', nota: 'término anatómico o de médico' }] },
+      ko: { t: '피부', rom: 'pibu' },
+      zh: { t: '皮肤', rom: 'pífū' }
+    },
+    {
+      id: 'hueso', nivel: 3,
+      es: { t: 'el hueso', gen: 'm' },
+      en: 'bone',
+      fr: { t: 'l\'os', gen: 'm', nota: 'Al revés de lo normal: en singular sí se pronuncia la -s (os), y en plural no (les os, "lé o").' },
+      it: { t: 'l\'osso', gen: 'm', nota: 'El plural cambia a femenino: le ossa, como le braccia.' },
+      de: { t: 'der Knochen', gen: 'm', pl: 'die Knochen' },
+      ja: { t: '骨', lec: 'ほね', rom: 'hone', nota: 'Suelto se lee ほね (hone); en compuestos suena こつ (kotsu): 骨折 (kossetsu, fractura).' },
+      ko: { t: '뼈', rom: 'ppyeo' },
+      zh: { t: '骨头', rom: 'gǔtou' }
+    },
+    {
+      id: 'sangre', nivel: 3,
+      es: { t: 'la sangre', gen: 'f' },
+      en: 'blood',
+      fr: { t: 'le sang', gen: 'm', nota: 'La -ng final no suena: se pronuncia "san".' },
+      it: { t: 'il sangue', gen: 'm' },
+      de: { t: 'das Blut', gen: 'n', pl: 'die Blute', nota: 'Casi siempre en singular; el plural die Blute es médico y raro.' },
+      ja: { t: '血', lec: 'ち', rom: 'chi', nota: 'Suelto se lee ち (chi); en compuestos suena けつ (ketsu): 血液 (ketsueki), el término médico.', alt: [{ t: '血液', lec: 'けつえき', rom: 'ketsueki', nota: 'término médico' }] },
+      ko: { t: '피', rom: 'pi', alt: [{ t: '혈액', rom: 'hyeoraek', nota: 'término médico' }] },
+      zh: { t: '血', rom: 'xuè', nota: 'Sola suena a menudo xiě en el habla; en compuestos es xuè: 血液 (xuèyè, término médico).' }
+    },
+    {
+      id: 'codo', nivel: 3,
+      es: { t: 'el codo', gen: 'm' },
+      en: 'elbow',
+      fr: { t: 'le coude', gen: 'm' },
+      it: { t: 'il gomito', gen: 'm' },
+      de: { t: 'der Ellbogen', gen: 'm', pl: 'die Ellbogen', alt: [{ t: 'der Ellenbogen', gen: 'm', pl: 'die Ellenbogen' }] },
+      ja: { t: '肘', lec: 'ひじ', rom: 'hiji' },
+      ko: { t: '팔꿈치', rom: 'palkkumchi' },
+      zh: { t: '手肘', rom: 'shǒuzhǒu', alt: [{ t: '胳膊肘', rom: 'gēbozhǒu', nota: 'coloquial, sobre todo en el norte' }, { t: '肘部', rom: 'zhǒubù', nota: 'término médico o anatómico' }] }
+    },
+    {
+      id: 'muneca', nivel: 2,
+      es: { t: 'la muñeca', gen: 'f', nota: 'La articulación. La muñeca de juguete es otra palabra en casi todos los idiomas.' },
+      en: 'wrist',
+      fr: { t: 'le poignet', gen: 'm' },
+      it: { t: 'il polso', gen: 'm' },
+      de: { t: 'das Handgelenk', gen: 'n', pl: 'die Handgelenke', lit: 'articulación de la mano' },
+      ja: { t: '手首', lec: 'てくび', rom: 'tekubi', lit: 'cuello de la mano' },
+      ko: { t: '손목', rom: 'sonmok', lit: 'cuello de la mano' },
+      zh: { t: '手腕', rom: 'shǒuwàn', lit: 'mano-muñeca' },
+      ver: ['tobillo']
+    },
+    {
+      id: 'tobillo', nivel: 2,
+      es: { t: 'el tobillo', gen: 'm' },
+      en: 'ankle',
+      fr: { t: 'la cheville', gen: 'f' },
+      it: { t: 'la caviglia', gen: 'f' },
+      de: { t: 'der Knöchel', gen: 'm', pl: 'die Knöchel', nota: 'La misma palabra vale para los nudillos de la mano.', alt: [{ t: 'der Fußknöchel', gen: 'm', pl: 'die Fußknöchel', nota: 'explícito: el del pie' }] },
+      ja: { t: '足首', lec: 'あしくび', rom: 'ashikubi', lit: 'cuello del pie', nota: 'Igual que la muñeca es el cuello de la mano (手首): el cuerpo se piensa igual en japonés.' },
+      ko: { t: '발목', rom: 'balmok', lit: 'cuello del pie', nota: 'Mismo dibujo que en japonés: 손목 es la muñeca.' },
+      zh: { t: '脚踝', rom: 'jiǎohuái' },
+      ver: ['muneca']
+    },
+    {
+      id: 'una', nivel: 2, sentido: 'del dedo, no de garra de animal',
+      es: { t: 'la uña', gen: 'f' },
+      en: { t: 'nail', alt: [{ t: 'fingernail', nota: 'la de la mano' }, { t: 'toenail', nota: 'la del pie' }] },
+      fr: { t: "l'ongle", gen: 'm', nota: 'Para las de los pies se precisa: les ongles des pieds.' },
+      it: { t: "l'unghia", gen: 'f' },
+      de: { t: 'der Fingernagel', gen: 'm', pl: 'die Fingernägel', lit: 'clavo de dedo', alt: [{ t: 'der Nagel', gen: 'm', pl: 'die Nägel', nota: 'a secas; también el clavo de hierro' }] },
+      ja: { t: '爪', lec: 'つめ', rom: 'tsume', nota: 'Vale para la uña y para la garra o pezuña: no distingue.' },
+      ko: { t: '손톱', rom: 'sontop', lit: 'uña de mano', alt: [{ t: '발톱', rom: 'baltop', nota: 'la uña del pie; también la garra' }] },
+      zh: { t: '指甲', rom: 'zhǐjia', alt: [{ t: '趾甲', rom: 'zhǐjia', nota: 'la del pie: se escribe con otro carácter pero suena igual' }] }
+    },
+    {
+      id: 'ceja', nivel: 2,
+      es: { t: 'la ceja', gen: 'f' },
+      en: 'eyebrow',
+      fr: { t: 'le sourcil', gen: 'm', nota: 'Las cejas: les sourcils.' },
+      it: { t: 'il sopracciglio', gen: 'm', nota: 'Plural habitual en femenino: le sopracciglia (también i sopraccigli).' },
+      de: { t: 'die Augenbraue', gen: 'f', pl: 'die Augenbrauen' },
+      ja: { t: '眉', lec: 'まゆ', rom: 'mayu', alt: [{ t: '眉毛', lec: 'まゆげ', rom: 'mayuge', nota: 'literalmente pelo de ceja; muy habitual' }] },
+      ko: { t: '눈썹', rom: 'nunsseop' },
+      zh: { t: '眉毛', rom: 'méimáo', lit: 'pelo de ceja', nota: 'En la conversación se encoge a menudo a 眉 en compuestos.' }
+    },
+    {
+      id: 'garganta', nivel: 2,
+      es: { t: 'la garganta', gen: 'f' },
+      en: 'throat',
+      fr: { t: 'la gorge', gen: 'f' },
+      it: { t: 'la gola', gen: 'f' },
+      de: { t: 'der Hals', gen: 'm', pl: 'die Hälse', nota: 'La misma palabra vale para el cuello. Para la garganta por dentro también está die Kehle.', alt: [{ t: 'die Kehle', gen: 'f', pl: 'die Kehlen' }] },
+      ja: { t: 'のど', rom: 'nodo', nota: 'Se escribe mucho en hiragana, aunque el kanji 喉 también es corriente. Me duele la garganta: のどが痛いです.' },
+      ko: { t: '목', rom: 'mok', nota: 'Vale para cuello y garganta; para precisar la garganta por dentro: 목구멍 o 인후 (médico).' },
+      zh: { t: '喉咙', rom: 'hóulóng', alt: [{ t: '嗓子', rom: 'sǎngzi', nota: 'muy hablado: la garganta y la voz' }] }
+    },
+    {
+      id: 'lengua', nivel: 2,
+      nota: 'En español, francés e italiano la misma palabra vale para el órgano y para el idioma (lengua, langue, lingua). En inglés tongue solo es idioma en expresiones (mother tongue); en alemán, japonés, coreano y chino son palabras distintas.',
+      es: { t: 'la lengua', gen: 'f', nota: 'El órgano y el idioma: la lengua española.' },
+      en: { t: 'tongue', nota: 'El idioma es language; tongue solo en figuras: mother tongue.' },
+      fr: { t: 'la langue', gen: 'f', nota: 'Vale para los dos: la langue française.' },
+      it: { t: 'la lingua', gen: 'f', nota: 'Vale para los dos: la lingua italiana.' },
+      de: { t: 'die Zunge', gen: 'f', pl: 'die Zungen', nota: 'Solo el órgano. El idioma es die Sprache: las lenguas son Sprachen, no Zungen.' },
+      ja: { t: '舌', lec: 'した', rom: 'shita', nota: 'Solo el órgano. El idioma es 言葉 (kotoba) o 語 (-go) en compuestos: 日本語, japonés.' },
+      ko: { t: '혀', rom: 'hyeo', nota: 'Solo el órgano. El idioma es 말 (mal) o 언어 (eoneo).' },
+      zh: { t: '舌头', rom: 'shétou', nota: 'Solo el órgano. El idioma es 语言 (yǔyán) o 话 (huà): 中国话, la lengua china.' }
+    }
+  ]
+});

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TaosLingo</title>
+  <link rel="icon" href="app/icono.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#061538">
+  <link rel="stylesheet" href="app/app.css">
+  <script src="datos/base.js"></script>
+  <script src="datos/catalogo.js"></script>
+  <script src="datos/ruta.js"></script>
+  <script src="datos/_publicados.js"></script>
+</head>
+<body>
+  <header id="cabecera"></header>
+  <div class="marco">
+    <aside id="lateral" aria-label="Índice de la web"></aside>
+    <main id="vista"></main>
+  </div>
+  <div id="velo" hidden></div>
+  <script src="app/voz.js"></script>
+  <script src="app/tonos.js"></script>
+  <script src="app/app.js"></script>
+  <script src="app/fondo.js"></script>
+  <script src="app/habla.js"></script>
+  <script src="app/practicar.js"></script>
+  <script src="app/nivel.js"></script>
+  <script src="app/extras.js"></script>
+  <script src="app/leccion.js"></script>
+  <script>
+    /* Instalable y sin conexión cuando se sirve por http(s); con file:// no aplica */
+    if (location.protocol === 'http:' || location.protocol === 'https:') {
+      const manifest = document.createElement('link');
+      manifest.rel = 'manifest';
+      manifest.href = 'manifest.webmanifest';
+      document.head.append(manifest);
+      if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+    }
+  </script>
+</body>
+</html>

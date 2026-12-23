@@ -1,0 +1,388 @@
+/* Vocabulario · Profesiones */
+LINGO.tema('profesiones', {
+  claves: {
+    es: 'Las profesiones llevan artículo como cosas (el médico), pero al decir tu profesión el artículo se cae: "soy médico", no "soy el médico".',
+    fr: 'Al decir tu profesión se omite el artículo: "je suis médecin". Muchas formas femeninas (la médecin, la professeure) son recientes o debatidas.',
+    de: 'Casi todas tienen versión femenina con -in: der Lehrer / die Lehrerin. Al decir tu profesión, sin artículo: "Ich bin Lehrer".',
+    ja: 'Para decir tu profesión es muy natural 〜をしています (~ o shite imasu): 教師をしています, "trabajo de profesor". 会社員 (kaishain, "empleado de empresa") es una respuesta completa y muy común a "¿a qué te dedicas?".',
+    ko: 'La profesión con -이에요/예요: 학생이에요 (soy estudiante). Como en Japón, 회사원 (hoesawon, oficinista) es identidad propia.',
+    zh: 'El sufijo -员 (-yuán) marca oficios de servicio: 服务员 camarero, 售货员 dependiente; -师 (-shī) marca profesiones cualificadas: 老师, 律师, 工程师.'
+  },
+  rev: { es: 'repasado', en: 'repasado', fr: 'repasado', it: 'repasado', de: 'repasado', ja: 'repasado', ko: 'repasado', zh: 'repasado' },
+  items: [
+    {
+      id: 'profesor', nivel: 1,
+      es: { t: 'el profesor', gen: 'm', ej: 'El profesor explica muy bien.', alt: [{ t: 'la profesora', gen: 'f' }, { t: 'el maestro', gen: 'm', nota: 'en colegios' }] },
+      en: { t: 'teacher', ej: 'The teacher explains things really well.' },
+      fr: { t: 'le professeur', gen: 'm', ej: 'Le professeur explique très bien.', alt: [{ t: 'la professeure', gen: 'f', nota: 'también la professeur, sin -e' }, { t: 'l\'enseignant', gen: 'm', nota: 'genérico' }] },
+      it: { t: 'l\'insegnante', gen: 'mf', ej: 'L\'insegnante spiega molto bene.', nota: 'Vale para hombre y mujer: il/la insegnante.', alt: [{ t: 'il professore', gen: 'm' }, { t: 'la professoressa', gen: 'f' }] },
+      de: { t: 'der Lehrer', gen: 'm', pl: 'die Lehrer', ej: 'Der Lehrer erklärt sehr gut.', alt: [{ t: 'die Lehrerin', gen: 'f', pl: 'die Lehrerinnen', nota: 'si es mujer' }] },
+      ja: { t: '先生', lec: 'せんせい', rom: 'sensei', ej: '先生の説明はわかりやすいです。', ejrom: 'sensei no setsumei wa wakariyasui desu', nota: 'Vale también para médicos, abogados y políticos: es trato de respeto a quien enseña o ejerce. De uno mismo nunca se dice 先生.', alt: [{ t: '教師', lec: 'きょうし', rom: 'kyōshi', nota: 'la profesión, para hablar de ti: 教師をしています' }] },
+      ko: { t: '선생님', rom: 'seonsaengnim', ej: '선생님이 잘 가르쳐요.', ejrom: 'seonsaengnimi jal gareuchyeoyo', nota: 'El -님 es obligatorio al hablar con o de un profesor; sin él suena seco.', alt: [{ t: '교사', rom: 'gyosa', nota: 'la profesión, para hablar de ti: 교사예요' }] },
+      zh: { t: '老师', rom: 'lǎoshī', ej: '老师讲得很清楚。', ejrom: 'lǎoshī jiǎng de hěn qīngchu', nota: 'También es la forma de llamarle: 老师好, "hola, profesor".' }
+    },
+    {
+      id: 'medico', nivel: 1,
+      es: { t: 'el médico', gen: 'm', ej: 'Deberías ir al médico.', alt: [{ t: 'la médica', gen: 'f' }] },
+      en: { t: 'doctor', ej: 'You should see a doctor.' },
+      fr: { t: 'le médecin', gen: 'm', ej: 'Tu devrais aller chez le médecin.', alt: [{ t: 'la médecin', gen: 'f', nota: 'la forma femenina es la misma palabra' }, { t: 'le docteur', gen: 'm', nota: 'al dirigirse a él' }] },
+      it: { t: 'il medico', gen: 'm', ej: 'Dovresti andare dal medico.', alt: [{ t: 'la dottoressa', gen: 'f', nota: 'lo más dicho si es mujer' }, { t: 'il dottore', gen: 'm', nota: 'al dirigirse a él' }] },
+      de: { t: 'der Arzt', gen: 'm', pl: 'die Ärzte', ej: 'Du solltest zum Arzt gehen.', alt: [{ t: 'die Ärztin', gen: 'f', pl: 'die Ärztinnen', nota: 'si es mujer' }] },
+      ja: { t: '医者', lec: 'いしゃ', rom: 'isha', ej: '医者に行ったほうがいいですよ。', ejrom: 'isha ni itta hō ga ii desu yo', nota: 'De cara se le llama 先生 (sensei), nunca 医者.' },
+      ko: { t: '의사', rom: 'uisa', ej: '의사 선생님이 아주 친절해요.', ejrom: 'uisa seonsaengnimi aju chinjeolhaeyo', nota: 'De cara también se le llama 선생님 (seonsaengnim).' },
+      zh: { t: '医生', rom: 'yīshēng', ej: '你应该去看医生。', ejrom: 'nǐ yīnggāi qù kàn yīshēng' }
+    },
+    {
+      id: 'estudiante', nivel: 1,
+      es: { t: 'el estudiante', gen: 'mf', ej: 'Todavía soy estudiante.', nota: 'Misma forma: el/la estudiante.' },
+      en: { t: 'student', ej: 'I\'m still a student.' },
+      fr: { t: 'l\'étudiant', gen: 'm', ej: 'Je suis encore étudiant.', nota: 'Universitario; el de colegio es l\'élève.', alt: [{ t: 'l\'étudiante', gen: 'f' }] },
+      it: { t: 'lo studente', gen: 'm', ej: 'Sono ancora uno studente.', alt: [{ t: 'la studentessa', gen: 'f' }] },
+      de: { t: 'der Student', gen: 'm', pl: 'die Studenten', ej: 'Ich bin noch Student.', nota: 'Universitario; el de colegio: der Schüler.', alt: [{ t: 'die Studentin', gen: 'f', pl: 'die Studentinnen', nota: 'si es mujer' }, { t: 'der Schüler', gen: 'm', pl: 'die Schüler', nota: 'el de colegio' }] },
+      ja: { t: '学生', lec: 'がくせい', rom: 'gakusei', ej: 'まだ学生です。', ejrom: 'mada gakusei desu', nota: 'En sentido estricto es el universitario; el de secundaria es 生徒 (seito) y el de primaria 児童/小学生, aunque en la conversación 学生 vale en general.' },
+      ko: { t: '학생', rom: 'haksaeng', ej: '저는 아직 학생이에요.', ejrom: 'jeoneun ajik haksaengieyo' },
+      zh: { t: '学生', rom: 'xuésheng', ej: '我还是学生。', ejrom: 'wǒ hái shì xuésheng' }
+    },
+    {
+      id: 'desarrollador', nivel: 1, sentido: 'de software; programador',
+      es: { t: 'el desarrollador', gen: 'm', ej: 'Trabajo como desarrollador.', alt: [{ t: 'la desarrolladora', gen: 'f' }, { t: 'el programador', gen: 'm' }] },
+      en: { t: 'software developer', ej: 'I work as a software developer.', alt: [{ t: 'programmer' }] },
+      fr: { t: 'le développeur', gen: 'm', ej: 'Je suis développeur dans une start-up.', alt: [{ t: 'la développeuse', gen: 'f' }] },
+      it: { t: 'lo sviluppatore', gen: 'm', ej: 'Lavoro come sviluppatore.', alt: [{ t: 'la sviluppatrice', gen: 'f' }, { t: 'il programmatore', gen: 'm' }] },
+      de: { t: 'der Softwareentwickler', gen: 'm', pl: 'die Softwareentwickler', ej: 'Ich arbeite als Softwareentwickler.', alt: [{ t: 'die Softwareentwicklerin', gen: 'f', pl: 'die Softwareentwicklerinnen', nota: 'si es mujer' }, { t: 'der Programmierer', gen: 'm', pl: 'die Programmierer' }] },
+      ja: { t: 'ソフトウェアエンジニア', rom: 'sofutowea enjinia', ej: 'ソフトウェアエンジニアとして働いています。', ejrom: 'sofutowea enjinia to shite hataraite imasu', alt: [{ t: 'プログラマー', rom: 'puroguramā', nota: 'programador a secas' }] },
+      ko: { t: '개발자', rom: 'gaebalja', lit: 'persona que desarrolla', ej: '저는 개발자로 일해요.', ejrom: 'jeoneun gaebaljaro ilhaeyo', alt: [{ t: '프로그래머', rom: 'peurogeuraemeo' }] },
+      zh: { t: '程序员', rom: 'chéngxùyuán', lit: 'programa-员', ej: '我是一名程序员。', ejrom: 'wǒ shì yì míng chéngxùyuán', alt: [{ t: '软件工程师', rom: 'ruǎnjiàn gōngchéngshī', nota: 'ingeniero de software, más formal' }] }
+    },
+    {
+      id: 'enfermero', nivel: 2,
+      es: { t: 'el enfermero', gen: 'm', alt: [{ t: 'la enfermera', gen: 'f' }] },
+      en: 'nurse',
+      fr: { t: 'l\'infirmier', gen: 'm', alt: [{ t: 'l\'infirmière', gen: 'f' }] },
+      it: { t: 'l\'infermiere', gen: 'm', alt: [{ t: 'l\'infermiera', gen: 'f' }] },
+      de: { t: 'der Krankenpfleger', gen: 'm', pl: 'die Krankenpfleger', alt: [{ t: 'die Krankenpflegerin', gen: 'f', pl: 'die Krankenpflegerinnen', nota: 'si es mujer' }, { t: 'die Krankenschwester', gen: 'f', pl: 'die Krankenschwestern', nota: 'tradicional, solo mujeres; hoy se prefiere la forma oficial' }] },
+      ja: { t: '看護師', lec: 'かんごし', rom: 'kangoshi', nota: 'Única para ambos sexos desde 2002; antes se distinguía 看護婦 (mujer) de 看護士 (hombre).' },
+      ko: { t: '간호사', rom: 'ganhosa' },
+      zh: { t: '护士', rom: 'hùshi' }
+    },
+    {
+      id: 'oficinista', nivel: 2, sentido: 'empleado de oficina',
+      es: { t: 'el oficinista', gen: 'mf', nota: 'Misma forma: el/la oficinista.', alt: [{ t: 'el empleado de oficina', gen: 'm' }] },
+      en: 'office worker',
+      fr: { t: 'l\'employé de bureau', gen: 'm', alt: [{ t: 'l\'employée de bureau', gen: 'f' }] },
+      it: { t: 'l\'impiegato', gen: 'm', alt: [{ t: 'l\'impiegata', gen: 'f' }] },
+      de: { t: 'der Büroangestellte', gen: 'm', pl: 'die Büroangestellten', alt: [{ t: 'die Büroangestellte', gen: 'f', pl: 'die Büroangestellten', nota: 'si es mujer; misma palabra, solo cambia el artículo' }] },
+      ja: { t: '会社員', lec: 'かいしゃいん', rom: 'kaishain', lit: 'miembro de empresa', nota: 'Concepto propio: ser "empleado de empresa" es una identidad en sí misma y la respuesta típica a "¿a qué te dedicas?".' },
+      ko: { t: '회사원', rom: 'hoesawon', lit: 'miembro de empresa', nota: 'Mismo concepto que en Japón: respuesta estándar a "¿a qué te dedicas?".' },
+      zh: { t: '职员', rom: 'zhíyuán', alt: [{ t: '上班族', rom: 'shàngbānzú', reg: 'informal', lit: 'tribu de ir al trabajo', nota: 'coloquial y muy dicho' }] }
+    },
+    {
+      id: 'jefe', nivel: 2,
+      es: { t: 'el jefe', gen: 'm', alt: [{ t: 'la jefa', gen: 'f' }] },
+      en: 'boss',
+      fr: { t: 'le chef', gen: 'm', alt: [{ t: 'la cheffe', gen: 'f', nota: 'también la chef; uso variable' }] },
+      it: { t: 'il capo', gen: 'm', alt: [{ t: 'la capo', gen: 'f', nota: 'lo más usado si es mujer; "la capa" es coloquial o jocoso' }] },
+      de: { t: 'der Chef', gen: 'm', pl: 'die Chefs', nota: 'Trampa: der Chef es el jefe, no el cocinero (eso es der Koch).', alt: [{ t: 'die Chefin', gen: 'f', pl: 'die Chefinnen', nota: 'si es mujer' }] },
+      ja: { t: '上司', lec: 'じょうし', rom: 'jōshi', nota: 'Tu superior directo. El presidente de la empresa: 社長 (shachō).', alt: [{ t: '社長', lec: 'しゃちょう', rom: 'shachō', nota: 'el presidente/director de la empresa' }] },
+      ko: { t: '상사', rom: 'sangsa', nota: 'Tu superior. El presidente de la empresa: 사장 (sajang).', alt: [{ t: '사장', rom: 'sajang', nota: 'el dueño o presidente de la empresa' }] },
+      zh: { t: '老板', rom: 'lǎobǎn', alt: [{ t: '上司', rom: 'shàngsi', nota: 'el superior directo' }] }
+    },
+    {
+      id: 'gerente', nivel: 2, sentido: 'director de área o empresa',
+      es: { t: 'el gerente', gen: 'mf', nota: 'El/la gerente, misma palabra.', alt: [{ t: 'el director', gen: 'm' }] },
+      en: 'manager',
+      fr: { t: 'le directeur', gen: 'm', alt: [{ t: 'la directrice', gen: 'f' }, { t: 'le gérant', gen: 'm', nota: 'de un comercio' }] },
+      it: { t: 'il direttore', gen: 'm', alt: [{ t: 'la direttrice', gen: 'f' }, { t: 'il manager', gen: 'm', nota: 'préstamo muy usado' }] },
+      de: { t: 'der Geschäftsführer', gen: 'm', pl: 'die Geschäftsführer', nota: 'El director general; un jefe de área es der Manager.', alt: [{ t: 'die Geschäftsführerin', gen: 'f', pl: 'die Geschäftsführerinnen', nota: 'si es mujer' }, { t: 'der Manager', gen: 'm', pl: 'die Manager', nota: 'jefe de área, préstamo' }] },
+      ja: { t: '部長', lec: 'ぶちょう', rom: 'buchō', aprox: true, lit: 'jefe de departamento', nota: 'No hay una palabra general: los cargos son escalones concretos (係長 → 課長 → 部長). 部長 es lo más cercano a "director de área".', alt: [{ t: 'マネージャー', rom: 'manējā', nota: 'en tiendas, deportes y empresas extranjeras' }] },
+      ko: { t: '부장', rom: 'bujang', aprox: true, lit: 'jefe de departamento', nota: 'Mismo sistema de escalones que en Japón (과장, 부장, 이사).', alt: [{ t: '매니저', rom: 'maenijeo', nota: 'en tiendas y empresas extranjeras' }] },
+      zh: { t: '经理', rom: 'jīnglǐ' }
+    },
+    {
+      id: 'companero-de-trabajo', nivel: 2,
+      es: { t: 'el compañero de trabajo', gen: 'm', alt: [{ t: 'la compañera de trabajo', gen: 'f' }, { t: 'el colega', gen: 'mf', nota: 'más informal; el/la colega' }] },
+      en: { t: 'coworker', alt: [{ t: 'colleague', nota: 'algo más formal; también en Reino Unido' }] },
+      fr: { t: 'le collègue', gen: 'mf', nota: 'Misma palabra: le/la collègue.' },
+      it: { t: 'il collega', gen: 'm', alt: [{ t: 'la collega', gen: 'f' }] },
+      de: { t: 'der Kollege', gen: 'm', pl: 'die Kollegen', alt: [{ t: 'die Kollegin', gen: 'f', pl: 'die Kolleginnen', nota: 'si es mujer' }] },
+      ja: { t: '同僚', lec: 'どうりょう', rom: 'dōryō' },
+      ko: { t: '동료', rom: 'dongnyo' },
+      zh: { t: '同事', rom: 'tóngshì' }
+    },
+    {
+      id: 'ingeniero', nivel: 2,
+      es: { t: 'el ingeniero', gen: 'm', alt: [{ t: 'la ingeniera', gen: 'f' }] },
+      en: 'engineer',
+      fr: { t: 'l\'ingénieur', gen: 'm', alt: [{ t: 'l\'ingénieure', gen: 'f', nota: 'también l\'ingénieur para mujeres' }] },
+      it: { t: 'l\'ingegnere', gen: 'm', nota: 'Muchas mujeres usan la forma masculina.', alt: [{ t: 'l\'ingegnera', gen: 'f', nota: 'existe pero suena rara' }] },
+      de: { t: 'der Ingenieur', gen: 'm', pl: 'die Ingenieure', alt: [{ t: 'die Ingenieurin', gen: 'f', pl: 'die Ingenieurinnen', nota: 'si es mujer' }] },
+      ja: { t: 'エンジニア', rom: 'enjinia', alt: [{ t: '技術者', lec: 'ぎじゅつしゃ', rom: 'gijutsusha', nota: 'técnico, más amplio' }] },
+      ko: { t: '엔지니어', rom: 'enjinieo', alt: [{ t: '기술자', rom: 'gisulja', nota: 'técnico' }] },
+      zh: { t: '工程师', rom: 'gōngchéngshī' }
+    },
+    {
+      id: 'abogado', nivel: 2,
+      es: { t: 'el abogado', gen: 'm', alt: [{ t: 'la abogada', gen: 'f' }] },
+      en: 'lawyer',
+      fr: { t: 'l\'avocat', gen: 'm', nota: 'Ojo: también es el aguacate.', alt: [{ t: 'l\'avocate', gen: 'f' }] },
+      it: { t: 'l\'avvocato', gen: 'm', alt: [{ t: 'l\'avvocatessa', gen: 'f', nota: 'también l\'avvocato para mujeres' }] },
+      de: { t: 'der Anwalt', gen: 'm', pl: 'die Anwälte', alt: [{ t: 'die Anwältin', gen: 'f', pl: 'die Anwältinnen', nota: 'si es mujer' }] },
+      ja: { t: '弁護士', lec: 'べんごし', rom: 'bengoshi', nota: 'De cara también se le llama 先生 (sensei).' },
+      ko: { t: '변호사', rom: 'byeonhosa' },
+      zh: { t: '律师', rom: 'lǜshī' }
+    },
+    {
+      id: 'camarero', nivel: 2,
+      es: { t: 'el camarero', gen: 'm', alt: [{ t: 'la camarera', gen: 'f' }, { t: 'el mesero', gen: 'm', zona: 'Latinoamérica' }] },
+      en: { t: 'waiter', alt: [{ t: 'waitress', nota: 'si es mujer' }, { t: 'server', nota: 'neutro, cada vez más usado' }] },
+      fr: { t: 'le serveur', gen: 'm', alt: [{ t: 'la serveuse', gen: 'f' }] },
+      it: { t: 'il cameriere', gen: 'm', alt: [{ t: 'la cameriera', gen: 'f' }] },
+      de: { t: 'der Kellner', gen: 'm', pl: 'die Kellner', alt: [{ t: 'die Kellnerin', gen: 'f', pl: 'die Kellnerinnen', nota: 'si es mujer' }, { t: 'die Bedienung', gen: 'f', pl: 'die Bedienungen', nota: 'neutro para ambos' }] },
+      ja: { t: 'ウェイター', rom: 'weitā', nota: 'Si es mujer: ウェイトレス (weitoresu), aunque cada vez se dice menos.', alt: [{ t: '店員', lec: 'てんいん', rom: 'ten\'in', nota: 'empleado de la tienda o local en general' }] },
+      ko: { t: '종업원', rom: 'jongeobwon', nota: 'Neutro, el personal del local.', alt: [{ t: '웨이터', rom: 'weiteo' }] },
+      zh: { t: '服务员', rom: 'fúwùyuán', nota: 'Vale para camareros y personal de servicio; también es como se les llama en voz alta en el restaurante.' }
+    },
+    {
+      id: 'cocinero', nivel: 2,
+      es: { t: 'el cocinero', gen: 'm', alt: [{ t: 'la cocinera', gen: 'f' }] },
+      en: { t: 'cook', alt: [{ t: 'chef', nota: 'el jefe de cocina' }] },
+      fr: { t: 'le cuisinier', gen: 'm', alt: [{ t: 'la cuisinière', gen: 'f' }, { t: 'le chef', gen: 'm', nota: 'el jefe de cocina' }] },
+      it: { t: 'il cuoco', gen: 'm', alt: [{ t: 'la cuoca', gen: 'f' }] },
+      de: { t: 'der Koch', gen: 'm', pl: 'die Köche', nota: 'Trampa con inglés: der Koch es el cocinero, pero der Chef es el jefe, no el cocinero.', alt: [{ t: 'die Köchin', gen: 'f', pl: 'die Köchinnen', nota: 'si es mujer' }] },
+      ja: { t: '料理人', lec: 'りょうりにん', rom: 'ryōrinin', alt: [{ t: 'シェフ', rom: 'shefu', nota: 'el jefe de cocina, préstamo' }] },
+      ko: { t: '요리사', rom: 'yorisa' },
+      zh: { t: '厨师', rom: 'chúshī' }
+    },
+    {
+      id: 'dependiente', nivel: 2, sentido: 'de tienda; vendedor',
+      es: { t: 'el dependiente', gen: 'm', alt: [{ t: 'la dependienta', gen: 'f' }, { t: 'el vendedor', gen: 'm', nota: 'el que vende en general' }] },
+      en: { t: 'salesperson', alt: [{ t: 'shop assistant', zona: 'Reino Unido' }, { t: 'sales clerk', nota: 'en tienda, EE. UU.' }] },
+      fr: { t: 'le vendeur', gen: 'm', alt: [{ t: 'la vendeuse', gen: 'f' }] },
+      it: { t: 'il commesso', gen: 'm', alt: [{ t: 'la commessa', gen: 'f' }, { t: 'il venditore', gen: 'm', nota: 'el que vende en general' }] },
+      de: { t: 'der Verkäufer', gen: 'm', pl: 'die Verkäufer', alt: [{ t: 'die Verkäuferin', gen: 'f', pl: 'die Verkäuferinnen', nota: 'si es mujer' }] },
+      ja: { t: '店員', lec: 'てんいん', rom: 'ten\'in', lit: 'persona de la tienda' },
+      ko: { t: '점원', rom: 'jeomwon', lit: 'persona de la tienda' },
+      zh: { t: '售货员', rom: 'shòuhuòyuán', lit: 'vende-mercancía-员' }
+    },
+    {
+      id: 'policia', nivel: 2, sentido: 'agente de policía',
+      es: { t: 'el policía', gen: 'm', nota: 'Si es mujer se dice la policía igualmente, pero la palabra también nombra la institución.', alt: [{ t: 'la policía', gen: 'f', nota: 'si es mujer; también la institución' }] },
+      en: { t: 'police officer', nota: '"Policeman" solo hombres y suena anticuado.' },
+      fr: { t: 'le policier', gen: 'm', nota: 'Trampa: la police es la institución, no la agente.', alt: [{ t: 'la policière', gen: 'f' }] },
+      it: { t: 'il poliziotto', gen: 'm', alt: [{ t: 'la poliziotta', gen: 'f' }] },
+      de: { t: 'der Polizist', gen: 'm', pl: 'die Polizisten', alt: [{ t: 'die Polizistin', gen: 'f', pl: 'die Polizistinnen', nota: 'si es mujer' }] },
+      ja: { t: '警察官', lec: 'けいさつかん', rom: 'keisatsukan', alt: [{ t: 'お巡りさん', lec: 'おまわりさん', rom: 'omawarisan', reg: 'informal', nota: 'el policía de barrio, cariñoso' }] },
+      ko: { t: '경찰관', rom: 'gyeongchalgwan', alt: [{ t: '경찰', rom: 'gyeongchal', nota: 'la institución; muy usado también para el agente' }] },
+      zh: { t: '警察', rom: 'jǐngchá', nota: 'Vale para el agente y para la policía como institución.' }
+    },
+    {
+      id: 'taxista', nivel: 3, sentido: 'conductor de taxi',
+      es: { t: 'el taxista', gen: 'mf', nota: 'Misma forma: el/la taxista.' },
+      en: 'taxi driver',
+      fr: { t: 'le chauffeur de taxi', gen: 'm', alt: [{ t: 'le taximan', gen: 'm', reg: 'informal', nota: 'préstamo coloquial, sobre todo en Bélgica y África; en Francia se dice le taxi o le chauffeur' }] },
+      it: { t: 'il tassista', gen: 'mf', nota: 'Misma forma: il/la tassista.' },
+      de: { t: 'der Taxifahrer', gen: 'm', pl: 'die Taxifahrer', alt: [{ t: 'die Taxifahrerin', gen: 'f', pl: 'die Taxifahrerinnen', nota: 'si es mujer' }] },
+      ja: { t: 'タクシー運転手', lec: 'タクシーうんてんしゅ', rom: 'takushī untenshu', nota: '運転手 (untenshu) es "conductor" en general.' },
+      ko: { t: '택시 기사', rom: 'taeksi gisa', nota: '기사 (gisa) es el conductor profesional; al dirigirte a él: 기사님 (gisa-nim).' },
+      zh: { t: '出租车司机', rom: 'chūzūchē sījī', lit: 'coche-alquiler conductor', nota: '司机 (sījī) es "conductor/chófer" en general.' }
+    },
+    {
+      id: 'bombero', nivel: 2,
+      es: { t: 'el bombero', gen: 'm', alt: [{ t: 'la bombera', gen: 'f' }] },
+      en: { t: 'firefighter', alt: [{ t: 'fireman', nota: 'anticuado y solo hombres' }] },
+      fr: { t: 'le pompier', gen: 'm', nota: 'La institución: les pompiers; el sapeur-pompier es la forma oficial.', alt: [{ t: 'la pompière', gen: 'f', nota: 'poco usada; también une femme pompier' }] },
+      it: { t: 'il pompiere', gen: 'm', alt: [{ t: 'la pompiera', gen: 'f', nota: 'poco usada; también una donna pompiere' }, { t: 'il vigile del fuoco', gen: 'm', nota: 'el nombre oficial del cuerpo' }] },
+      de: { t: 'der Feuerwehrmann', gen: 'm', pl: 'die Feuerwehrmänner', nota: 'Trampa: die Feuerwehr es el cuerpo de bomberos, no la persona.', alt: [{ t: 'die Feuerwehrfrau', gen: 'f', pl: 'die Feuerwehrfrauen', nota: 'si es mujer' }] },
+      ja: { t: '消防士', lec: 'しょうぼうし', rom: 'shōbōshi', nota: 'La estación de bomberos es 消防署 (shōbōsho): no los confundas.' },
+      ko: { t: '소방관', rom: 'sobanggwan', nota: 'El parque de bomberos es 소방서 (sobangseo).' },
+      zh: { t: '消防员', rom: 'xiāofángyuán', lit: 'extinguir-prevenir-员' }
+    },
+    {
+      id: 'dentista', nivel: 2,
+      es: { t: 'el dentista', gen: 'mf', nota: 'Misma forma: el/la dentista.' },
+      en: 'dentist',
+      fr: { t: 'le dentiste', gen: 'mf', nota: 'Misma palabra: le/la dentiste.' },
+      it: { t: 'il dentista', gen: 'mf', nota: 'Femenino: la dentista.' },
+      de: { t: 'der Zahnarzt', gen: 'm', pl: 'die Zahnärzte', lit: 'médico de dientes', alt: [{ t: 'die Zahnärztin', gen: 'f', pl: 'die Zahnärztinnen', nota: 'si es mujer' }] },
+      ja: { t: '歯医者', lec: 'はいしゃ', rom: 'haisha', nota: 'La consulta es 歯医者さん (haishasan) o simplemente 歯科 (shika).', alt: [{ t: '歯科医', lec: 'しかい', rom: 'shikai', nota: 'la forma más profesional' }] },
+      ko: { t: '치과의사', rom: 'chigwauisa', lit: 'médico de la materia dental', nota: '치과 (chigwa) a secas es la clínica dental.' },
+      zh: { t: '牙医', rom: 'yáyī', lit: 'médico de dientes' }
+    },
+    {
+      id: 'peluquero', nivel: 2,
+      es: { t: 'el peluquero', gen: 'm', alt: [{ t: 'la peluquera', gen: 'f' }] },
+      en: { t: 'hairdresser', alt: [{ t: 'barber', nota: 'el de hombres, con barba incluida' }] },
+      fr: { t: 'le coiffeur', gen: 'm', alt: [{ t: 'la coiffeuse', gen: 'f' }] },
+      it: { t: 'il parrucchiere', gen: 'm', alt: [{ t: 'la parrucchiera', gen: 'f' }, { t: 'il barbiere', gen: 'm', nota: 'el de hombres' }] },
+      de: { t: 'der Friseur', gen: 'm', pl: 'die Friseure', nota: '"Zum Friseur gehen" es ir a la peluquería: la misma palabra nombra el oficio y el sitio.', alt: [{ t: 'die Friseurin', gen: 'f', pl: 'die Friseurinnen', nota: 'si es mujer' }] },
+      ja: { t: '美容師', lec: 'びようし', rom: 'biyōshi', lit: 'experto en belleza', alt: [{ t: '理容師', lec: 'りようし', rom: 'riyōshi', nota: 'el barbero de hombres' }] },
+      ko: { t: '미용사', rom: 'miyongsa', nota: 'La peluquería es 미용실 (miyongsil).' },
+      zh: { t: '理发师', rom: 'lǐfàshī', lit: 'arregla-pelo-师' }
+    },
+    {
+      id: 'granjero', nivel: 2, sentido: 'agricultor o ganadero',
+      es: { t: 'el granjero', gen: 'm', alt: [{ t: 'la granjera', gen: 'f' }, { t: 'el agricultor', gen: 'm', nota: 'el que cultiva la tierra' }] },
+      en: 'farmer',
+      fr: { t: 'l\'agriculteur', gen: 'm', alt: [{ t: 'l\'agricultrice', gen: 'f' }, { t: 'le fermier', gen: 'm', nota: 'el dueño de la granja en sí' }] },
+      it: { t: 'l\'agricoltore', gen: 'm', alt: [{ t: 'l\'agricoltrice', gen: 'f' }, { t: 'il contadino', gen: 'm', nota: 'el campesino, de la tierra de siempre' }] },
+      de: { t: 'der Bauer', gen: 'm', pl: 'die Bauern', alt: [{ t: 'die Bäuerin', gen: 'f', pl: 'die Bäuerinnen', nota: 'si es mujer' }, { t: 'der Landwirt', gen: 'm', pl: 'die Landwirte', nota: 'el agricultor como profesión oficial' }] },
+      ja: { t: '農家', lec: 'のうか', rom: 'nōka', lit: 'casa agrícola', nota: 'Nombra la granja y a quien la trabaja: en Japón el oficio es cosa de la casa.' },
+      ko: { t: '농부', rom: 'nongbu', lit: 'hombre del campo' },
+      zh: { t: '农民', rom: 'nóngmín', lit: 'pueblo del campo' }
+    },
+    {
+      id: 'panadero', nivel: 2,
+      es: { t: 'el panadero', gen: 'm', alt: [{ t: 'la panadera', gen: 'f' }] },
+      en: 'baker',
+      fr: { t: 'le boulanger', gen: 'm', alt: [{ t: 'la boulangère', gen: 'f' }] },
+      it: { t: 'il panettiere', gen: 'm', alt: [{ t: 'la panettiera', gen: 'f' }, { t: 'il fornaio', gen: 'm', nota: 'el del horno, igual de común' }] },
+      de: { t: 'der Bäcker', gen: 'm', pl: 'die Bäcker', alt: [{ t: 'die Bäckerin', gen: 'f', pl: 'die Bäckerinnen', nota: 'si es mujer' }] },
+      ja: { t: 'パン屋', lec: 'パンや', rom: 'pan\'ya', lit: 'tienda de pan', nota: 'La misma palabra vale para la panadería y para el panadero; el oficio formal es パン職人 (pan shokunin, artesano del pan).' },
+      ko: { t: '제빵사', rom: 'jeppangsa', lit: 'experto en hacer pan' },
+      zh: { t: '面包师', rom: 'miànbāoshī', lit: 'pan-师', alt: [{ t: '面包师傅', rom: 'miànbāo shīfu', nota: 'con 师傅, más respetuoso y dicho' }] }
+    },
+    {
+      id: 'mecanico', nivel: 3,
+      es: { t: 'el mecánico', gen: 'm', alt: [{ t: 'la mecánica', gen: 'f' }] },
+      en: 'mechanic',
+      fr: { t: 'le mécanicien', gen: 'm', alt: [{ t: 'la mécanicienne', gen: 'f' }] },
+      it: { t: 'il meccanico', gen: 'm', nota: 'Ojo: la meccanica es también la disciplina.', alt: [{ t: 'la meccanica', gen: 'f', nota: 'si es mujer' }] },
+      de: { t: 'der Mechaniker', gen: 'm', pl: 'die Mechaniker', alt: [{ t: 'die Mechanikerin', gen: 'f', pl: 'die Mechanikerinnen', nota: 'si es mujer' }, { t: 'der Kfz-Mechatroniker', gen: 'm', pl: 'die Kfz-Mechatroniker', nota: 'el título oficial actual para el de coches' }] },
+      ja: { t: '整備士', lec: 'せいびし', rom: 'seibishi', nota: 'El mecánico cualificado; el de coches, 自動車整備士 (jidōsha seibishi).', alt: [{ t: 'メカニック', rom: 'mekanikku', nota: 'préstamo del inglés' }] },
+      ko: { t: '정비사', rom: 'jeongbisa', lit: 'experto en mantenimiento', alt: [{ t: '자동차 정비사', rom: 'jadongcha jeongbisa', nota: 'el de coches' }] },
+      zh: { t: '机械师', rom: 'jīxièshī', alt: [{ t: '修车师傅', rom: 'xiūchē shīfu', nota: 'el de coches, lo más dicho' }] }
+    },
+    {
+      id: 'electricista', nivel: 3,
+      es: { t: 'el electricista', gen: 'mf', nota: 'Misma forma: el/la electricista.' },
+      en: 'electrician',
+      fr: { t: 'l\'électricien', gen: 'm', alt: [{ t: 'l\'électricienne', gen: 'f' }] },
+      it: { t: 'l\'elettricista', gen: 'mf', nota: 'Misma palabra: il/la elettricista.' },
+      de: { t: 'der Elektriker', gen: 'm', pl: 'die Elektriker', alt: [{ t: 'die Elektrikerin', gen: 'f', pl: 'die Elektrikerinnen', nota: 'si es mujer' }] },
+      ja: { t: '電気工事士', lec: 'でんきこうじし', rom: 'denki kōjishi', lit: 'técnico de obras eléctricas', nota: 'Es título oficial con examen. En la vida diaria: 電気屋さん (denkiyasan).', alt: [{ t: '電気屋さん', lec: 'でんきやさん', rom: 'denkiyasan', nota: 'lo habitual en la conversación' }] },
+      ko: { t: '전기공', rom: 'jeongigong', lit: 'operario eléctrico', alt: [{ t: '전기 기사', rom: 'jeongi gisa', nota: 'con el certificado oficial' }] },
+      zh: { t: '电工', rom: 'diàngōng', lit: 'operario eléctrico' }
+    },
+    {
+      id: 'fontanero', nivel: 3,
+      es: { t: 'el fontanero', gen: 'm', alt: [{ t: 'la fontanera', gen: 'f' }, { t: 'el plomero', gen: 'm', zona: 'Latinoamérica' }] },
+      en: 'plumber',
+      fr: { t: 'le plombier', gen: 'm', nota: 'De plomb (plomo): las tuberías eran de plomo.', alt: [{ t: 'la plombière', gen: 'f', nota: 'rara pero existe' }] },
+      it: { t: 'l\'idraulico', gen: 'm', alt: [{ t: 'l\'idraulica', gen: 'f', nota: 'si es mujer; también es la disciplina' }] },
+      de: { t: 'der Klempner', gen: 'm', pl: 'die Klempner', alt: [{ t: 'die Klempnerin', gen: 'f', pl: 'die Klempnerinnen', nota: 'si es mujer' }, { t: 'der Installateur', gen: 'm', pl: 'die Installateure', nota: 'lo normal en Austria y el sur de Alemania' }] },
+      ja: { t: '水道屋', lec: 'すいどうや', rom: 'suidōya', lit: 'el del agua corriente', nota: 'Lo que se dice en la vida real; el industrial es 配管工 (haikankō).' },
+      ko: { t: '배관공', rom: 'baegwangong', lit: 'operario de tuberías' },
+      zh: { t: '水管工', rom: 'shuǐguǎngōng', lit: 'operario de tuberías de agua' }
+    },
+    {
+      id: 'jubilado', nivel: 2, grupo: 'Más profesiones', sentido: 'persona retirada del trabajo',
+      es: { t: 'el jubilado', gen: 'm', alt: [{ t: 'la jubilada', gen: 'f' }, { t: 'el pensionista', gen: 'mf', nota: 'el que cobra pensión; el/la pensionista' }] },
+      en: { t: 'retiree', nota: 'No hay sustantivo tan corriente como "jubilado"; también se dice a retired person.' },
+      fr: { t: 'le retraité', gen: 'm', alt: [{ t: 'la retraitée', gen: 'f' }] },
+      it: { t: 'il pensionato', gen: 'm', alt: [{ t: 'la pensionata', gen: 'f' }] },
+      de: { t: 'der Rentner', gen: 'm', pl: 'die Rentner', nota: 'De die Rente, la pensión.', alt: [{ t: 'die Rentnerin', gen: 'f', pl: 'die Rentnerinnen', nota: 'si es mujer' }, { t: 'der Pensionär', gen: 'm', pl: 'die Pensionäre', nota: 'en Austria lo normal' }] },
+      ja: { t: '定年退職者', lec: 'ていねんたいしょくしゃ', rom: 'teinen taishokusha', aprox: true, lit: 'persona retirada a la edad oficial', nota: 'Suena a documento; en la conversación se dice 定年を迎えた人 o, más simple, 退職した人 (alguien que se ha retirado).' },
+      ko: { t: '퇴직자', rom: 'toejikja', aprox: true, lit: 'persona retirada', nota: 'Más natural contarlo con verbo: 퇴직하셨어요 (se ha jubilado). El respeto por la edad hace raro etiquetar a alguien así en su cara.' },
+      zh: { t: '退休人员', rom: 'tuìxiū rényuán', lit: 'personal retirado', nota: 'En la conversación se dice 退休了 (ya está jubilado), con el verbo.' }
+    },
+    {
+      id: 'parado', nivel: 2, grupo: 'Más profesiones', sentido: 'persona en paro/desempleada',
+      es: { t: 'el parado', gen: 'm', alt: [{ t: 'la parada', gen: 'f' }, { t: 'el desempleado', gen: 'm', nota: 'más formal; también lo normal en Latinoamérica' }] },
+      en: { t: 'unemployed person', nota: 'No hay un sustantivo corriente: se dice "he\'s unemployed" (está en paro).' },
+      fr: { t: 'le chômeur', gen: 'm', nota: 'Estar en paro: être au chômage.', alt: [{ t: 'la chômeuse', gen: 'f' }] },
+      it: { t: 'il disoccupato', gen: 'm', alt: [{ t: 'la disoccupata', gen: 'f' }] },
+      de: { t: 'der Arbeitslose', gen: 'm', pl: 'die Arbeitslosen', nota: 'Es adjetivo sustantivado: cambia como adjetivo (ein Arbeitsloser). Estar en paro: arbeitslos sein.', alt: [{ t: 'die Arbeitslose', gen: 'f', pl: 'die Arbeitslosen', nota: 'si es mujer; misma palabra' }] },
+      ja: { t: '失業者', lec: 'しつぎょうしゃ', rom: 'shitsugyōsha', nota: 'En formularios y noticias. En la vida real se dice 無職 (mushoku, sin empleo) al rellenar papeles.', alt: [{ t: '無職', lec: 'むしょく', rom: 'mushoku', nota: 'sin empleo: lo que se marca en formularios' }] },
+      ko: { t: '실업자', rom: 'sireopja', alt: [{ t: '백수', rom: 'baeksu', reg: 'informal', nota: 'el que no trabaja, dicho en broma o de uno mismo; muy coreano' }] },
+      zh: { t: '失业人员', rom: 'shīyè rényuán', nota: 'En la conversación se dice 失业了 (se ha quedado en paro), con el verbo.' }
+    },
+    {
+      id: 'autonomo', nivel: 2, grupo: 'Más profesiones',
+      es: { t: 'el autónomo', gen: 'm', alt: [{ t: 'la autónoma', gen: 'f' }, { t: 'el freelance', gen: 'mf', nota: 'préstamo muy usado para el trabajo por proyectos' }] },
+      en: { t: 'self-employed person', nota: 'Lo natural es el adjetivo: "she\'s self-employed".', alt: [{ t: 'freelancer', nota: 'el que trabaja por proyectos' }] },
+      fr: { t: 'le travailleur indépendant', gen: 'm', nota: 'El estatus oficial francés se llama auto-entrepreneur (hoy micro-entrepreneur): palabra que oirás mucho.', alt: [{ t: 'le freelance', gen: 'm', nota: 'préstamo muy usado' }] },
+      it: { t: 'il lavoratore autonomo', gen: 'm', alt: [{ t: 'la lavoratrice autonoma', gen: 'f' }, { t: 'il freelance', gen: 'mf', nota: 'préstamo muy usado' }] },
+      de: { t: 'der Selbstständige', gen: 'm', pl: 'die Selbstständigen', nota: 'Adjetivo sustantivado: ein Selbstständiger. Ser autónomo: selbstständig sein.', alt: [{ t: 'die Selbstständige', gen: 'f', pl: 'die Selbstständigen', nota: 'si es mujer' }, { t: 'der Freiberufler', gen: 'm', pl: 'die Freiberufler', nota: 'las profesiones liberales: médicos, abogados, artistas…' }] },
+      ja: { t: '自営業', lec: 'じえいぎょう', rom: 'jieigyō', lit: 'negocio propio', alt: [{ t: 'フリーランス', rom: 'furīransu', nota: 'el freelance moderno, de freelance' }] },
+      ko: { t: '자영업자', rom: 'jayeongeopja', lit: 'persona de negocio propio', alt: [{ t: '프리랜서', rom: 'peuriraenseo', nota: 'el freelance' }] },
+      zh: { t: '个体户', rom: 'gètǐhù', lit: 'hogar individual', nota: 'El clásico autónomo con pequeño negocio; muy dicho desde los años 80.', alt: [{ t: '自由职业者', rom: 'zìyóu zhíyèzhě', nota: 'el freelance por profesión' }] }
+    },
+    {
+      id: 'empresario', nivel: 2, grupo: 'Más profesiones',
+      es: { t: 'el empresario', gen: 'm', alt: [{ t: 'la empresaria', gen: 'f' }] },
+      en: { t: 'businessperson', alt: [{ t: 'businessman' }, { t: 'businesswoman' }, { t: 'entrepreneur', nota: 'el que crea empresas' }] },
+      fr: { t: 'le chef d\'entreprise', gen: 'm', nota: 'Mismo término para hombre y mujer en uso común.', alt: [{ t: 'l\'entrepreneur', gen: 'm', nota: 'el que emprende' }] },
+      it: { t: 'l\'imprenditore', gen: 'm', alt: [{ t: 'l\'imprenditrice', gen: 'f' }] },
+      de: { t: 'der Unternehmer', gen: 'm', pl: 'die Unternehmer', alt: [{ t: 'die Unternehmerin', gen: 'f', pl: 'die Unternehmerinnen', nota: 'si es mujer' }] },
+      ja: { t: '経営者', lec: 'けいえいしゃ', rom: 'keieisha', lit: 'persona que dirige', alt: [{ t: '実業家', lec: 'じつぎょうか', rom: 'jitsugyōka', nota: 'el empresario de peso, de negocios serios' }] },
+      ko: { t: '사업가', rom: 'saeopga', lit: 'persona de negocios', alt: [{ t: '기업가', rom: 'gieopga', nota: 'el empresario-emprendedor' }] },
+      zh: { t: '企业家', rom: 'qǐyèjiā', lit: 'experto en empresas', nota: 'En la conversación, al dueño se le llama 老板 (lǎobǎn).' }
+    },
+    {
+      id: 'funcionario', nivel: 2, grupo: 'Más profesiones',
+      es: { t: 'el funcionario', gen: 'm', alt: [{ t: 'la funcionaria', gen: 'f' }] },
+      en: 'civil servant',
+      fr: { t: 'le fonctionnaire', gen: 'm', nota: 'Misma palabra para hombre y mujer: la fonctionnaire.', alt: [{ t: 'la fonctionnaire', gen: 'f' }] },
+      it: { t: 'il dipendente pubblico', gen: 'm', nota: 'Coloquialmente también lo statale.', alt: [{ t: 'la dipendente pubblica', gen: 'f' }, { t: 'il funzionario', gen: 'm', nota: 'funcionario con cargo o responsabilidad, más alto que un empleado' }] },
+      de: { t: 'der Beamte', gen: 'm', pl: 'die Beamten', nota: 'Adjetivo sustantivado: ein Beamter. Ser Beamter es un estatus legal especial en Alemania: casi inamovible y con buena pensión.', alt: [{ t: 'die Beamtin', gen: 'f', pl: 'die Beamtinnen', nota: 'si es mujer' }] },
+      ja: { t: '公務員', lec: 'こうむいん', rom: 'kōmuin', nota: 'Carrera muy respetada en Japón, con examen duro: estabilidad para toda la vida.' },
+      ko: { t: '공무원', rom: 'gongmuwon', nota: 'Mismos caracteres que en Japón y mismo prestigio: el examen de acceso es de los más competidos de Corea.' },
+      zh: { t: '公务员', rom: 'gōngwùyuán', nota: 'El examen de acceso (考公) mueve a millones de candidatos cada año: es la salida estable por excelencia.' }
+    },
+    {
+      id: 'artista', nivel: 2, grupo: 'Más profesiones',
+      es: { t: 'el artista', gen: 'mf', nota: 'Misma forma: el/la artista.' },
+      en: 'artist',
+      fr: { t: 'l\'artiste', gen: 'mf', nota: 'Misma palabra: un artiste, une artiste.' },
+      it: { t: 'l\'artista', gen: 'mf', nota: 'Misma palabra: l\'artista vale para ambos.' },
+      de: { t: 'der Künstler', gen: 'm', pl: 'die Künstler', alt: [{ t: 'die Künstlerin', gen: 'f', pl: 'die Künstlerinnen', nota: 'si es mujer' }] },
+      ja: { t: '芸術家', lec: 'げいじゅつか', rom: 'geijutsuka', nota: 'El artista de bellas artes; el músico o intérprete es アーティスト.', alt: [{ t: 'アーティスト', rom: 'ātisuto', nota: 'cantantes y performers, préstamo' }] },
+      ko: { t: '예술가', rom: 'yesulga', alt: [{ t: '아티스트', rom: 'atiseuteu', nota: 'cantantes y performers, préstamo' }] },
+      zh: { t: '艺术家', rom: 'yìshùjiā', lit: 'experto en arte' }
+    },
+    {
+      id: 'musico', nivel: 2, grupo: 'Más profesiones',
+      es: { t: 'el músico', gen: 'm', alt: [{ t: 'la música', gen: 'f' }] },
+      en: 'musician',
+      fr: { t: 'le musicien', gen: 'm', alt: [{ t: 'la musicienne', gen: 'f' }] },
+      it: { t: 'il musicista', gen: 'mf', nota: 'Femenino: la musicista, misma palabra.' },
+      de: { t: 'der Musiker', gen: 'm', pl: 'die Musiker', alt: [{ t: 'die Musikerin', gen: 'f', pl: 'die Musikerinnen', nota: 'si es mujer' }] },
+      ja: { t: '音楽家', lec: 'おんがくか', rom: 'ongakuka', alt: [{ t: 'ミュージシャン', rom: 'myūjishan', nota: 'el que toca en directo o en grupos, préstamo muy usado' }] },
+      ko: { t: '음악가', rom: 'eumakga', alt: [{ t: '뮤지션', rom: 'myujisyeon', nota: 'préstamo muy usado' }] },
+      zh: { t: '音乐家', rom: 'yīnyuèjiā', lit: 'experto en música' }
+    },
+    {
+      id: 'periodista', nivel: 2, grupo: 'Más profesiones',
+      es: { t: 'el periodista', gen: 'mf', nota: 'Misma forma: el/la periodista.' },
+      en: 'journalist',
+      fr: { t: 'le journaliste', gen: 'mf', nota: 'Misma palabra: le/la journaliste.' },
+      it: { t: 'il giornalista', gen: 'mf', nota: 'Femenino: la giornalista.' },
+      de: { t: 'der Journalist', gen: 'm', pl: 'die Journalisten', alt: [{ t: 'die Journalistin', gen: 'f', pl: 'die Journalistinnen', nota: 'si es mujer' }] },
+      ja: { t: '記者', lec: 'きしゃ', rom: 'kisha', nota: 'La palabra de verdad en Japón: los clubes de prensa (記者クラブ) son institución.', alt: [{ t: 'ジャーナリスト', rom: 'jānarisuto', nota: 'préstamo, más internacional' }] },
+      ko: { t: '기자', rom: 'gija', nota: 'Mismos caracteres que el japonés 記者.' },
+      zh: { t: '记者', rom: 'jìzhě' }
+    },
+    {
+      id: 'recepcionista', nivel: 2, grupo: 'Más profesiones',
+      es: { t: 'el recepcionista', gen: 'mf', nota: 'Misma forma: el/la recepcionista.' },
+      en: 'receptionist',
+      fr: { t: 'le réceptionniste', gen: 'mf', nota: 'Misma palabra: le/la réceptionniste.' },
+      it: { t: 'l\'addetto alla reception', gen: 'm', alt: [{ t: 'l\'addetta alla reception', gen: 'f' }, { t: 'il receptionist', gen: 'm', nota: 'préstamo muy usado en anuncios de trabajo' }] },
+      de: { t: 'der Rezeptionist', gen: 'm', pl: 'die Rezeptionisten', alt: [{ t: 'die Rezeptionistin', gen: 'f', pl: 'die Rezeptionistinnen', nota: 'si es mujer' }, { t: 'der Empfangschef', gen: 'm', pl: 'die Empfangschefs', nota: 'en hoteles clásicos' }] },
+      ja: { t: '受付係', lec: 'うけつけがかり', rom: 'uketsukegakari', lit: 'encargado de recepción', nota: 'La recepción es 受付 (uketsuke); en hoteles se dice フロント.', alt: [{ t: 'フロントスタッフ', rom: 'furonto sutaffu', nota: 'en hoteles' }] },
+      ko: { t: '접수 담당자', rom: 'jeopsu damdangja', lit: 'encargado de recepción', aprox: true, nota: 'No hay un sustantivo único tan asentado como "recepcionista"; en hoteles se dice 프런트 직원.', alt: [{ t: '프런트 직원', rom: 'peureonteu jigwon', nota: 'en hoteles' }] },
+      zh: { t: '接待员', rom: 'jiēdàiyuán', lit: 'personal de recibir', alt: [{ t: '前台', rom: 'qiántái', nota: 'nombra el mostrador y, en la conversación, también a quien está en él' }] }
+    },
+    {
+      id: 'guia-profesion', nivel: 2, grupo: 'Más profesiones', sentido: 'guía turístico como profesión',
+      es: { t: 'el guía', gen: 'mf', nota: 'Misma forma: el/la guía; con adjetivo: el guía turístico.', alt: [{ t: 'el guía turístico', gen: 'm' }] },
+      en: 'tour guide',
+      fr: { t: 'le guide', gen: 'mf', nota: 'Misma palabra: le/la guide; completo: le guide touristique.' },
+      it: { t: 'la guida turistica', gen: 'f', nota: 'La palabra es femenina aunque el guía sea hombre: la guida turistica vale para ambos; el guida se oye pero choca.' },
+      de: { t: 'der Fremdenführer', gen: 'm', pl: 'die Fremdenführer', nota: 'El clásico guía de turistas, algo anticuado; hoy se oye mucho der Stadtführer (guía de ciudad). Der Reiseführer es sobre todo la guía-libro.', alt: [{ t: 'die Fremdenführerin', gen: 'f', pl: 'die Fremdenführerinnen', nota: 'si es mujer' }, { t: 'der Reiseleiter', gen: 'm', pl: 'die Reiseleiter', nota: 'el guía-acompañante de viajes organizados' }] },
+      ja: { t: 'ガイド', rom: 'gaido', alt: [{ t: '観光ガイド', lec: 'かんこうガイド', rom: 'kankō gaido', nota: 'guía turístico, completo' }] },
+      ko: { t: '가이드', rom: 'gaideu', alt: [{ t: '관광 가이드', rom: 'gwangwang gaideu', nota: 'guía turístico, completo' }] },
+      zh: { t: '导游', rom: 'dǎoyóu', lit: 'guiar el viaje', alt: [{ t: '向导', rom: 'xiàngdǎo', nota: 'el guía de montaña o expediciones' }] }
+    }
+  ]
+});
