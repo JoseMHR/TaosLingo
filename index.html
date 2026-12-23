@@ -3,8 +3,46 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TaosLingo</title>
+  <title>TaosLingo · Aprende 8 idiomas comparándolos lado a lado (A1-A2)</title>
+  <meta name="description"
+    content="Frases, vocabulario, gramática, diálogos y alfabetos en español, inglés, francés, italiano, alemán, japonés, coreano y chino, comparados concepto a concepto. Niveles A1 y A2, con audio, romanización y práctica. Gratis y sin registro.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="José Manuel Heredia Reyes">
+  <!-- Vista previa al compartir el enlace -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TaosLingo">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://josemhr.github.io/TaosLingo/">
+  <meta property="og:title" content="TaosLingo · Aprende 8 idiomas comparándolos lado a lado">
+  <meta property="og:description"
+    content="Un concepto, ocho idiomas: frases, vocabulario, gramática, diálogos y alfabetos con audio. Niveles A1 y A2, gratis y sin registro.">
+  <meta property="og:image" content="https://josemhr.github.io/TaosLingo/docs/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt"
+    content="Portada de TaosLingo: el saludo «Hola» y las tarjetas de lección, palabra del día y nivel">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "TaosLingo",
+        "url": "https://josemhr.github.io/TaosLingo/",
+        "description": "Aplicación web gratuita para aprender ocho idiomas comparándolos concepto a concepto, niveles A1 y A2 del MCER.",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Cualquiera (navegador web)",
+        "inLanguage": "es",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+        "educationalLevel": ["A1", "A2"],
+        "teaches": ["Español", "Inglés", "Francés", "Italiano", "Alemán", "Japonés", "Coreano", "Chino mandarín"],
+        "image": "https://josemhr.github.io/TaosLingo/docs/img/og.jpg",
+        "author": { "@type": "Person", "name": "José Manuel Heredia Reyes", "url": "https://github.com/JoseMHR" },
+        "license": "https://opensource.org/licenses/MIT"
+      }
+      </script>
   <link rel="icon" href="app/icono.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="app/icono-192.png">
   <meta name="theme-color" content="#061538">
   <link rel="stylesheet" href="app/app.css">
   <script src="datos/base.js"></script>
@@ -16,7 +54,23 @@
   <header id="cabecera"></header>
   <div class="marco">
     <aside id="lateral" aria-label="Índice de la web"></aside>
-    <main id="vista"></main>
+    <main id="vista">
+      <noscript>
+        <h1>TaosLingo</h1>
+        <p>Aprende español, inglés, francés, italiano, alemán, japonés, coreano y chino comparándolos concepto a concepto:
+          663 frases, 1.710 palabras, 132 estructuras gramaticales, 30 diálogos y 7 alfabetos, para los niveles A1 y A2.
+          TaosLingo necesita JavaScript.</p>
+        <ul>
+          <li><a href="?s=frases">Frases</a></li>
+          <li><a href="?s=vocabulario">Vocabulario</a></li>
+          <li><a href="?s=estructuras">Estructuras</a></li>
+          <li><a href="?s=dialogos">Diálogos</a></li>
+          <li><a href="?s=alfabetos">Alfabetos y sonidos</a></li>
+          <li><a href="?s=idiomas">Los idiomas</a></li>
+          <li><a href="?s=ruta">Ruta A1 · A2</a></li>
+        </ul>
+      </noscript>
+    </main>
   </div>
   <div id="velo" hidden></div>
   <script src="app/voz.js"></script>

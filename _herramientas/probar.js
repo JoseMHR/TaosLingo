@@ -64,6 +64,22 @@ async function manifiesto(p) {
   }
 }
 
+async function seo(p) {
+  const local = BASE.startsWith('file:');
+  const meta = (n) => p.eval(`return document.head.querySelector('meta[name="${n}"]')?.content || ''`);
+  const canon = () => p.eval(`return document.head.querySelector('link[rel="canonical"]')?.href || ''`);
+  await p.ir(url('?t=saludos'));
+  comprobar('SEO: título propio en cada tema', (await p.eval('return document.title')).startsWith('Saludos y despedidas en 8 idiomas'));
+  comprobar('SEO: descripción propia en cada tema', (await meta('description')).includes('Hola, buenos días'));
+  comprobar('SEO: los temas se indexan', (await meta('robots')).startsWith('index'));
+  if (!local) comprobar('SEO: URL canónica del tema', await canon() === 'https://josemhr.github.io/TaosLingo/?t=saludos', await canon());
+  await p.ir(url('?d=en-el-taxi&l=ja&rol=1'));
+  if (!local) comprobar('SEO: la canónica quita los ajustes de la URL', await canon() === 'https://josemhr.github.io/TaosLingo/?d=en-el-taxi', await canon());
+  await p.ir(url('?s=progreso'));
+  comprobar('SEO: las pantallas personales no se indexan', (await meta('robots')).startsWith('noindex') && !(await canon()));
+  if (local) comprobar('SEO: sin URL canónica con file://', !(await canon()));
+}
+
 async function pantallas(p, tam) {
   const rutas = [
     ['portada', '', '.saludo-caja'],
@@ -345,6 +361,7 @@ async function todosLosTemas(p) {
   try {
     await manifiesto(esc);
     await preparar(esc);
+    await seo(esc);
     await pantallas(esc, 'escritorio');
     await comportamiento(esc);
     await niveles(esc);

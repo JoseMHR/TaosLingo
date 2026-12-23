@@ -77,6 +77,7 @@ python3 -m http.server 8642      # o: npm run servir
 ```
 ├── index.html            la web (página única)
 ├── sw.js · manifest      instalación y modo sin conexión
+├── sitemap.xml           mapa del sitio para buscadores (generado)
 ├── app/                  interfaz y lógica (JavaScript sin frameworks)
 ├── datos/                todo el contenido: catálogo, ruta, frases, vocabulario,
 │                         estructuras, diálogos, alfabetos y fichas
@@ -115,7 +116,7 @@ Si encuentras un error, el botón **⚠ Algo está mal aquí** de cada concepto 
 Necesitas **Node.js 22 o superior**. Las pruebas de navegador usan Google Chrome (define `CHROME` si no está en la ruta por defecto de macOS).
 
 ```bash
-npm run revisar        # valida estructura, referencias, duplicados y cobertura
+npm run revisar        # valida estructura y cobertura; regenera la lista de datos y sitemap.xml
 npm run auditar        # consistencia lingüística: géneros, kana, pinyin, puntuación
 npm run probar         # pruebas de navegador en escritorio y móvil (file://)
 npm run probar:todo    # además abre los 135 temas uno a uno

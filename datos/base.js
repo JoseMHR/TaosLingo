@@ -10,6 +10,8 @@
 window.LINGO = {
   nombre: 'TaosLingo',
   lema: 'Lo imprescindible de cada idioma, comparado lado a lado',
+  /* Dirección pública: la usan la URL canónica de cada pantalla y el sitemap.xml (revisar.js) */
+  url: 'https://josemhr.github.io/TaosLingo/',
   /* Idioma de referencia de los DATOS: obligatorio en cada concepto y el de las notas y la interfaz.
      La base de la VISTA (la columna de referencia) la elige el usuario; por defecto, esta. */
   base: 'es',

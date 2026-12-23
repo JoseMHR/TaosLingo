@@ -599,6 +599,42 @@
     vista.classList.toggle('tapar', A.tapar && !!vista.querySelector('[data-tapar]'));
     if (entrada) vista.querySelectorAll('.rejilla > *, .conceptos > *, .etapa').forEach((el, n) => el.style.setProperty('--i', Math.min(n, 14)));
     arrancarSaludo();
+    metadatos(p);
+  }
+
+  /* SEO: título, descripción, robots y URL canónica de cada pantalla.
+     Las pantallas personales (progreso, práctica, búsquedas…) no se indexan. */
+  const OCHO = 'español, inglés, francés, italiano, alemán, japonés, coreano y chino';
+  function metadatos(p) {
+    const s = p.get('s');
+    const t = TEMA[p.get('t')];
+    const d = L.dialogos?.[p.get('d')];
+    const a = L.alfabetos?.[p.get('a')];
+    const f = IDIOMA[p.get('f')];
+    const c = CONCEPTO[p.get('c')]?.c;
+    const privada = p.has('q') || ['practicar', 'progreso', 'mias', 'leccion'].includes(s);
+    let titulo = `${L.nombre} · Aprende 8 idiomas comparándolos lado a lado (A1-A2)`;
+    let desc = `Frases, vocabulario, gramática, diálogos y alfabetos en ${OCHO}, comparados concepto a concepto. Niveles A1 y A2, con audio, romanización y práctica. Gratis y sin registro.`;
+    let canon = '';
+    if (d) [titulo, desc, canon] = [`${d.titulo}: diálogo en 8 idiomas`, `${d.resumen} Conversación ${d.mcer || 'A1'} en ${OCHO}, con modo rol.`, `?d=${p.get('d')}`];
+    else if (a) [titulo, desc, canon] = [a.titulo, a.resumen, `?a=${p.get('a')}`];
+    else if (t) [titulo, desc, canon] = [`${t.titulo} en 8 idiomas`, `${t.resumen} En ${OCHO}, nivel ${t.mcer || 'A1'}.`, `?t=${t.id}`];
+    else if (c) { const b = enBase(c).f.t;[titulo, desc, canon] = [`«${b}» en 8 idiomas`, `Cómo se dice «${b}»${c.sentido ? ` (${c.sentido})` : ''} en ${OCHO}, con pronunciación y notas.`, `?c=${p.get('c')}`]; }
+    else if (f) [titulo, desc, canon] = [`${f.nombre}: la ficha del idioma`, L.fichas[f.id]?.resumen || `Cómo suena y cómo se escribe el ${f.nombre.toLowerCase()}.`, `?f=${f.id}`];
+    else if (s === 'kit') [titulo, desc, canon] = ['Kit de supervivencia en 8 idiomas', `Las frases imprescindibles para viajar, en ${OCHO}.`, '?s=kit'];
+    else if (s && SECCION[s] && !privada) [titulo, desc, canon] = [`${SECCION[s].nombre} en 8 idiomas`, SECCION[s].resumen || desc, `?s=${s}`];
+    document.title = canon ? `${titulo} · ${L.nombre}` : titulo;
+    const meta = (atr, nombre, valor) => {
+      let m = document.head.querySelector(`meta[${atr}="${nombre}"]`);
+      if (!m) { m = document.createElement('meta'); m.setAttribute(atr, nombre); document.head.append(m); }
+      m.content = valor;
+    };
+    meta('name', 'description', desc);
+    meta('name', 'robots', privada ? 'noindex, follow' : 'index, follow');
+    let link = document.head.querySelector('link[rel="canonical"]');
+    if (privada || !/^https?:$/.test(location.protocol)) { link?.remove(); return; }
+    if (!link) { link = document.createElement('link'); link.rel = 'canonical'; document.head.append(link); }
+    link.href = L.url + canon;
   }
   /* Alto real de la cabecera (cambia con el panel de opciones y el ancho): lo usan el menú y los saltos */
   const medirCabecera = () => document.documentElement.style.setProperty('--alto-cab', `${document.getElementById('cabecera').offsetHeight}px`);

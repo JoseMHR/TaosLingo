@@ -256,6 +256,17 @@ Object.entries(L.alfabetos || {}).forEach(([id, a]) => {
   });
 });
 
+/* sitemap.xml: las pantallas públicas e indexables (las personales llevan noindex) */
+const urls = ['', ...['frases', 'vocabulario', 'estructuras', 'dialogos', 'alfabetos', 'idiomas', 'ruta', 'kit'].map((s) => `?s=${s}`),
+  ...cobertura.map((f) => `?t=${f.tema}`),
+  ...Object.keys(L.dialogos || {}).map((id) => `?d=${id}`),
+  ...Object.keys(L.alfabetos || {}).map((id) => `?a=${id}`),
+  ...Object.keys(L.fichas).map((id) => `?f=${id}`),
+  ...Object.keys(CONCEPTO).map((id) => `?c=${id}`)];
+fs.writeFileSync(path.resolve(__dirname, '..', 'sitemap.xml'), '<?xml version="1.0" encoding="UTF-8"?>\n<!-- GENERADO por _herramientas/revisar.js -->\n'
+  + '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+  + urls.map((u) => `  <url><loc>${L.url}${u}</loc></url>`).join('\n') + '\n</urlset>\n');
+
 /* 3. Informe */
 const pct = (a, b) => (b ? Math.round((100 * a) / b) : 0) + '%';
 console.log('TaosLingo · revisión\n');
